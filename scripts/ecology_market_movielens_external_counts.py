@@ -5,7 +5,7 @@ No ratings or user/item IDs exported. No actual market/choice-set inference.
 import hashlib, json, sys
 from pathlib import Path
 import numpy as np
-from ecology_market_independent_replication_gate import check_masked, append_summary, initial_stats, fixtures
+from ecology_market_independent_replication_gate import append_summary, initial_stats, known, add, box, Poly, vec, TOL
 
 DAY=86400; WEEK=7*DAY; BURN=28*DAY; REPS=499; SEED=20261129
 def require(b,msg):
@@ -74,11 +74,50 @@ def permutation(base,inc,users,items,w,observed):
         null.append(fractions(evaluate(base,z)))
     null=np.array(null)
     return {key:{"observed":float(observed[i]),"null_mean":float(null[:,i].mean()),"null_q025_q975":np.quantile(null[:,i],[.025,.975]).tolist(),"upper_tail_mc_p":float((1+np.sum(null[:,i]>=observed[i]-1e-12))/(REPS+1)),"lower_tail_mc_p":float((1+np.sum(null[:,i]<=observed[i]+1e-12))/(REPS+1))} for i,key in enumerate(["equal_week_rank_reversal_fraction","equal_week_absolute_gap_nonalignment_fraction"])}
+def check_masked_external(p,q,T0,T1,meta):
+    mode=meta["mode"];n=len(p);h=T0/(T1-T0)
+    truth=None
+    if mode=="exact_counts":
+        if np.any(p<=0) or np.any(q<=0):return {"status":"HOLD_ZERO_STOCK_FOR_PRICE_MASK"}
+        truth=(q-p)/(T1-T0)
+        factor,tick=.8,.1
+        # Artificial display censoring only. No real price semantics inferred.
+        x=np.floor((factor/(p/T0))/tick+1e-10)*tick;y=np.floor((factor/(q/T1))/tick+1e-10)*tick
+    else:
+        factor,tick=meta["factor"],meta["tick"];x,y=p,q
+    if min(x.min(),y.min())<=1.1:return {"status":"HOLD_SPECIAL_PRICE"}
+    result={};unbounded=[]
+    for label,w in [("floor",0.),("widened",.05)]:
+        P,Q=box(x,factor,tick,w),box(y,factor,tick,w)
+        if truth is not None:
+            require(np.all(p/T0>=P[0]-TOL) and np.all(p/T0<=P[1]+TOL) and np.all(q/T1>=Q[0]-TOL) and np.all(q/T1<=Q[1]+TOL),"HOLD_MASK_TRUTH")
+        m=Poly(P,Q);fixed=known(Poly(P,Q),h)
+        # h=1/(g-1) may be unbounded if quote boxes overlap.
+        # Require the known-stock polytope to be feasible separately.
+        try:
+            require(m.max_h()>=h-TOL,"HOLD_TOTAL_INFEASIBLE")
+        except ValueError as exc:
+            if str(exc)!="HOLD_LP:3":raise
+            unbounded.append(label)
+        fixed.solve(np.zeros(fixed.k))
+        result[label]={k:initial_stats() for k in ("individual_share","pair_mass","pair_signed_difference","pair_relative")}
+        for i in range(n):
+            v=vec(n,i);add(result[label]["individual_share"],m.bounds(v),fixed.bounds(v),None if truth is None else float(truth@v))
+        for i,j in itertools.combinations(range(n),2):
+            v=vec(n,i,j);b,k=m.bounds(v),fixed.bounds(v);tm=None if truth is None else float(truth@v)
+            add(result[label]["pair_mass"],b,k,tm)
+            d=vec(n,i,j,-1)
+            add(result[label]["pair_signed_difference"],m.bounds(d),fixed.bounds(d),None if truth is None else float(truth@d))
+            if k[1]>TOL:
+                rr=Poly(P,Q,(i,j));fr=known(Poly(P,Q,(i,j)),h)
+                add(result[label]["pair_relative"],rr.bounds(d),fr.bounds(d),None if tm is None or tm<=TOL else float(truth@d/tm))
+    return {"status":"ELIGIBLE_CONDITIONAL_BOUNDS","measurement":"artificial_mask" if truth is not None else "documented_quote_assumptions","models":result,"unbounded_h_models":unbounded}
+
 def mask_validation(base,inc):
     # Six disjoint baseline-rank octets, four-week nonoverlapping increments.
     # Same real events; artificially rounded quotes, not real displayed odds.
     blocks=len(inc)//4;meta={"mode":"exact_counts"}
-    aggregate={};nrows=0;holds={};raw_truth_checks=0
+    aggregate={};nrows=0;holds={};raw_truth_checks=0;unbounded={"floor":0,"widened":0}
     for group in range(6):
         sl=slice(group*8,(group+1)*8)
         p=base[sl].copy()
@@ -86,9 +125,10 @@ def mask_validation(base,inc):
             q=p+inc[4*t:4*t+4,sl].sum(axis=0)
             nrows+=1
             if q.sum()<=p.sum():ans={"status":"HOLD_ZERO_INCREMENT"}
-            else:ans=check_masked(p.astype(float),q.astype(float),int(p.sum()),int(q.sum()),meta)
+            else:ans=check_masked_external(p.astype(float),q.astype(float),int(p.sum()),int(q.sum()),meta)
             if ans["status"]!="ELIGIBLE_CONDITIONAL_BOUNDS":holds[ans["status"]]=holds.get(ans["status"],0)+1
             else:
+                for model in ans["unbounded_h_models"]:unbounded[model]+=1
                 for model,metrics in ans["models"].items():
                     for key,s in metrics.items():
                         dest=aggregate.setdefault(model,{}).setdefault(key,initial_stats());append_summary(dest,s)
@@ -97,7 +137,7 @@ def mask_validation(base,inc):
     for m in aggregate.values():
         for s in m.values():
             if s["metrics"]:s["blind_width"]/=s["metrics"];s["known_width"]/=s["metrics"]
-    return {"declared_octet_intervals":nrows,"eligible":nrows-sum(holds.values()),"holds":holds,"truth_checks":raw_truth_checks,"models":aggregate}
+    return {"declared_octet_intervals":nrows,"eligible":nrows-sum(holds.values()),"holds":holds,"truth_checks":raw_truth_checks,"unbounded_h_intervals":unbounded,"models":aggregate}
 def run(path,readme):
     # User-supplied/retrieved original public source; no demographic file read.
     license_text=readme.read_text(encoding="utf-8").lower()
