@@ -1,0 +1,445 @@
+{
+  "status": "SYNTHETIC_INTAKE_QA_ONLY_NO_EXTERNAL_DATA",
+  "source_commit": "8a47b7aa955963e9ecd96b94edb04e65c215ccaa",
+  "run_id": 46268710880,
+  "job_id": 141364487176,
+  "artifact_id": 15313321005,
+  "artifact_digest": "sha256:240f74f65d195e8de299c4388ab29169def4a572f5ede6e2d3afc1e9180bc275",
+  "verification": "Successful CI synthetic-only intake; aggregate extracted from log, upload-log and metadata digest match, ZIP bytes not independently extracted.",
+  "result": {
+    "status": "SYNTHETIC_FIXTURES_ONLY",
+    "exact_counts": {
+      "status": "SYNTHETIC_QA_ONLY",
+      "domain": "cultural_choice",
+      "mode": "exact_counts",
+      "declared_intervals": 4,
+      "valid_intervals": 3,
+      "bound_intervals": 2,
+      "clusters": 2,
+      "hold_counts": {
+        "HOLD_ZERO_STOCK_FOR_PRICE_MASK": 1,
+        "HOLD_DECREASING_COUNT": 1
+      },
+      "exact_count_descriptive": {
+        "runner_intervals": 11,
+        "pair_intervals": 15,
+        "pair_positive_all_three": 15,
+        "absolute_gap_opposite": 0,
+        "stock_order_stable": 8,
+        "observed_incoming_rank_reversal": 3,
+        "observed_pair_attention_vs_internal_opposite": 4,
+        "individual_direction_nonzero": 11
+      },
+      "marginal_bounds": {
+        "floor": {
+          "individual_share": {
+            "metrics": 8,
+            "blind_width": 0.2247383052175883,
+            "known_width": 0.0389705061294678,
+            "truth_checks": 8,
+            "blind_sign_resolved": 6,
+            "known_sign_resolved": 7
+          },
+          "pair_mass": {
+            "metrics": 12,
+            "blind_width": 0.2651523889490588,
+            "known_width": 0.05612427089678229,
+            "truth_checks": 12,
+            "blind_sign_resolved": 12,
+            "known_sign_resolved": 12
+          },
+          "pair_signed_difference": {
+            "metrics": 12,
+            "blind_width": 0.388386873893182,
+            "known_width": 0.07794101225893564,
+            "truth_checks": 12,
+            "blind_sign_resolved": 8,
+            "known_sign_resolved": 11
+          },
+          "pair_relative": {
+            "metrics": 12,
+            "blind_width": 0.8173824580795405,
+            "known_width": 0.2005654231162638,
+            "truth_checks": 12,
+            "blind_sign_resolved": 8,
+            "known_sign_resolved": 11
+          }
+        },
+        "widened": {
+          "individual_share": {
+            "metrics": 8,
+            "blind_width": 0.2922455179500657,
+            "known_width": 0.12006926717847928,
+            "truth_checks": 8,
+            "blind_sign_resolved": 4,
+            "known_sign_resolved": 6
+          },
+          "pair_mass": {
+            "metrics": 12,
+            "blind_width": 0.3488440890005928,
+            "known_width": 0.16095136773565077,
+            "truth_checks": 12,
+            "blind_sign_resolved": 10,
+            "known_sign_resolved": 12
+          },
+          "pair_signed_difference": {
+            "metrics": 12,
+            "blind_width": 0.5054772697597346,
+            "known_width": 0.24013853435695853,
+            "truth_checks": 12,
+            "blind_sign_resolved": 7,
+            "known_sign_resolved": 9
+          },
+          "pair_relative": {
+            "metrics": 12,
+            "blind_width": 1.0411792369657067,
+            "known_width": 0.5615765037202723,
+            "truth_checks": 12,
+            "blind_sign_resolved": 7,
+            "known_sign_resolved": 9
+          }
+        }
+      },
+      "cluster_summaries_anonymous": [
+        {
+          "valid_intervals": 1,
+          "bound_intervals": 1,
+          "actual": {
+            "runner_intervals": 4,
+            "pair_intervals": 6,
+            "pair_positive_all_three": 6,
+            "absolute_gap_opposite": 0,
+            "stock_order_stable": 5,
+            "observed_incoming_rank_reversal": 3,
+            "observed_pair_attention_vs_internal_opposite": 1,
+            "individual_direction_nonzero": 4
+          },
+          "bounds": {
+            "floor": {
+              "individual_share": {
+                "metrics": 4,
+                "blind_width": 0.27068746946861644,
+                "known_width": 0.0388084154650484,
+                "truth_checks": 4,
+                "blind_sign_resolved": 3,
+                "known_sign_resolved": 4
+              },
+              "pair_mass": {
+                "metrics": 6,
+                "blind_width": 0.3042080430917055,
+                "known_width": 0.05390568990232547,
+                "truth_checks": 6,
+                "blind_sign_resolved": 6,
+                "known_sign_resolved": 6
+              },
+              "pair_signed_difference": {
+                "metrics": 6,
+                "blind_width": 0.46078959454414653,
+                "known_width": 0.0776168309300968,
+                "truth_checks": 6,
+                "blind_sign_resolved": 2,
+                "known_sign_resolved": 5
+              },
+              "pair_relative": {
+                "metrics": 6,
+                "blind_width": 0.9564762227078153,
+                "known_width": 0.22771694838414955,
+                "truth_checks": 6,
+                "blind_sign_resolved": 2,
+                "known_sign_resolved": 5
+              }
+            },
+            "widened": {
+              "individual_share": {
+                "metrics": 4,
+                "blind_width": 0.30453021304858746,
+                "known_width": 0.10685360407811648,
+                "truth_checks": 4,
+                "blind_sign_resolved": 2,
+                "known_sign_resolved": 3
+              },
+              "pair_mass": {
+                "metrics": 6,
+                "blind_width": 0.356031102830056,
+                "known_width": 0.14743670397399966,
+                "truth_checks": 6,
+                "blind_sign_resolved": 5,
+                "known_sign_resolved": 6
+              },
+              "pair_signed_difference": {
+                "metrics": 6,
+                "blind_width": 0.5286349005942145,
+                "known_width": 0.21370720815623287,
+                "truth_checks": 6,
+                "blind_sign_resolved": 2,
+                "known_sign_resolved": 4
+              },
+              "pair_relative": {
+                "metrics": 6,
+                "blind_width": 1.0628341327920545,
+                "known_width": 0.587812635307852,
+                "truth_checks": 6,
+                "blind_sign_resolved": 2,
+                "known_sign_resolved": 4
+              }
+            }
+          }
+        },
+        {
+          "valid_intervals": 2,
+          "bound_intervals": 1,
+          "actual": {
+            "runner_intervals": 7,
+            "pair_intervals": 9,
+            "pair_positive_all_three": 9,
+            "absolute_gap_opposite": 0,
+            "stock_order_stable": 3,
+            "observed_incoming_rank_reversal": 0,
+            "observed_pair_attention_vs_internal_opposite": 3,
+            "individual_direction_nonzero": 7
+          },
+          "bounds": {
+            "floor": {
+              "individual_share": {
+                "metrics": 4,
+                "blind_width": 0.17878914096656018,
+                "known_width": 0.0391325967938872,
+                "truth_checks": 4,
+                "blind_sign_resolved": 3,
+                "known_sign_resolved": 3
+              },
+              "pair_mass": {
+                "metrics": 6,
+                "blind_width": 0.22609673480641213,
+                "known_width": 0.05834285189123911,
+                "truth_checks": 6,
+                "blind_sign_resolved": 6,
+                "known_sign_resolved": 6
+              },
+              "pair_signed_difference": {
+                "metrics": 6,
+                "blind_width": 0.31598415324221746,
+                "known_width": 0.07826519358777446,
+                "truth_checks": 6,
+                "blind_sign_resolved": 6,
+                "known_sign_resolved": 6
+              },
+              "pair_relative": {
+                "metrics": 6,
+                "blind_width": 0.6782886934512659,
+                "known_width": 0.17341389784837805,
+                "truth_checks": 6,
+                "blind_sign_resolved": 6,
+                "known_sign_resolved": 6
+              }
+            },
+            "widened": {
+              "individual_share": {
+                "metrics": 4,
+                "blind_width": 0.279960822851544,
+                "known_width": 0.13328493027884208,
+                "truth_checks": 4,
+                "blind_sign_resolved": 2,
+                "known_sign_resolved": 3
+              },
+              "pair_mass": {
+                "metrics": 6,
+                "blind_width": 0.3416570751711297,
+                "known_width": 0.1744660314973019,
+                "truth_checks": 6,
+                "blind_sign_resolved": 5,
+                "known_sign_resolved": 6
+              },
+              "pair_signed_difference": {
+                "metrics": 6,
+                "blind_width": 0.4823196389252548,
+                "known_width": 0.2665698605576842,
+                "truth_checks": 6,
+                "blind_sign_resolved": 5,
+                "known_sign_resolved": 5
+              },
+              "pair_relative": {
+                "metrics": 6,
+                "blind_width": 1.0195243411393589,
+                "known_width": 0.5353403721326927,
+                "truth_checks": 6,
+                "blind_sign_resolved": 5,
+                "known_sign_resolved": 5
+              }
+            }
+          }
+        }
+      ],
+      "limits": [
+        "Source rights and timestamps are supplied assertions, not independently attested by this tool.",
+        "Artificial price masking of exact counts is measurement validation, not an actual market. Quoted totals without exact selection counts yield conditional intervals only.",
+        "All widths marginal, not a joint composition. No individual probabilities, outcomes, prices, selection advice, causal or population inference.",
+        "Intervals and within-cluster pairs dependent; no significance tests based on raw pair count."
+      ]
+    },
+    "quoted_totals": {
+      "status": "SYNTHETIC_QA_ONLY",
+      "domain": "pari_mutuel",
+      "mode": "quoted_totals",
+      "declared_intervals": 1,
+      "valid_intervals": 1,
+      "bound_intervals": 1,
+      "clusters": 1,
+      "hold_counts": {},
+      "exact_count_descriptive": {},
+      "marginal_bounds": {
+        "floor": {
+          "individual_share": {
+            "metrics": 4,
+            "blind_width": 0.27068746946861644,
+            "known_width": 0.0388084154650484,
+            "truth_checks": 0,
+            "blind_sign_resolved": 3,
+            "known_sign_resolved": 4
+          },
+          "pair_mass": {
+            "metrics": 6,
+            "blind_width": 0.3042080430917055,
+            "known_width": 0.05390568990232547,
+            "truth_checks": 0,
+            "blind_sign_resolved": 6,
+            "known_sign_resolved": 6
+          },
+          "pair_signed_difference": {
+            "metrics": 6,
+            "blind_width": 0.46078959454414653,
+            "known_width": 0.0776168309300968,
+            "truth_checks": 0,
+            "blind_sign_resolved": 2,
+            "known_sign_resolved": 5
+          },
+          "pair_relative": {
+            "metrics": 6,
+            "blind_width": 0.9564762227078153,
+            "known_width": 0.22771694838414955,
+            "truth_checks": 0,
+            "blind_sign_resolved": 2,
+            "known_sign_resolved": 5
+          }
+        },
+        "widened": {
+          "individual_share": {
+            "metrics": 4,
+            "blind_width": 0.30453021304858746,
+            "known_width": 0.10685360407811648,
+            "truth_checks": 0,
+            "blind_sign_resolved": 2,
+            "known_sign_resolved": 3
+          },
+          "pair_mass": {
+            "metrics": 6,
+            "blind_width": 0.356031102830056,
+            "known_width": 0.14743670397399966,
+            "truth_checks": 0,
+            "blind_sign_resolved": 5,
+            "known_sign_resolved": 6
+          },
+          "pair_signed_difference": {
+            "metrics": 6,
+            "blind_width": 0.5286349005942145,
+            "known_width": 0.21370720815623287,
+            "truth_checks": 0,
+            "blind_sign_resolved": 2,
+            "known_sign_resolved": 4
+          },
+          "pair_relative": {
+            "metrics": 6,
+            "blind_width": 1.0628341327920545,
+            "known_width": 0.587812635307852,
+            "truth_checks": 0,
+            "blind_sign_resolved": 2,
+            "known_sign_resolved": 4
+          }
+        }
+      },
+      "cluster_summaries_anonymous": [
+        {
+          "valid_intervals": 1,
+          "bound_intervals": 1,
+          "actual": {},
+          "bounds": {
+            "floor": {
+              "individual_share": {
+                "metrics": 4,
+                "blind_width": 0.27068746946861644,
+                "known_width": 0.0388084154650484,
+                "truth_checks": 0,
+                "blind_sign_resolved": 3,
+                "known_sign_resolved": 4
+              },
+              "pair_mass": {
+                "metrics": 6,
+                "blind_width": 0.3042080430917055,
+                "known_width": 0.05390568990232547,
+                "truth_checks": 0,
+                "blind_sign_resolved": 6,
+                "known_sign_resolved": 6
+              },
+              "pair_signed_difference": {
+                "metrics": 6,
+                "blind_width": 0.46078959454414653,
+                "known_width": 0.0776168309300968,
+                "truth_checks": 0,
+                "blind_sign_resolved": 2,
+                "known_sign_resolved": 5
+              },
+              "pair_relative": {
+                "metrics": 6,
+                "blind_width": 0.9564762227078153,
+                "known_width": 0.22771694838414955,
+                "truth_checks": 0,
+                "blind_sign_resolved": 2,
+                "known_sign_resolved": 5
+              }
+            },
+            "widened": {
+              "individual_share": {
+                "metrics": 4,
+                "blind_width": 0.30453021304858746,
+                "known_width": 0.10685360407811648,
+                "truth_checks": 0,
+                "blind_sign_resolved": 2,
+                "known_sign_resolved": 3
+              },
+              "pair_mass": {
+                "metrics": 6,
+                "blind_width": 0.356031102830056,
+                "known_width": 0.14743670397399966,
+                "truth_checks": 0,
+                "blind_sign_resolved": 5,
+                "known_sign_resolved": 6
+              },
+              "pair_signed_difference": {
+                "metrics": 6,
+                "blind_width": 0.5286349005942145,
+                "known_width": 0.21370720815623287,
+                "truth_checks": 0,
+                "blind_sign_resolved": 2,
+                "known_sign_resolved": 4
+              },
+              "pair_relative": {
+                "metrics": 6,
+                "blind_width": 1.0628341327920545,
+                "known_width": 0.587812635307852,
+                "truth_checks": 0,
+                "blind_sign_resolved": 2,
+                "known_sign_resolved": 4
+              }
+            }
+          }
+        }
+      ],
+      "limits": [
+        "Source rights and timestamps are supplied assertions, not independently attested by this tool.",
+        "Artificial price masking of exact counts is measurement validation, not an actual market. Quoted totals without exact selection counts yield conditional intervals only.",
+        "All widths marginal, not a joint composition. No individual probabilities, outcomes, prices, selection advice, causal or population inference.",
+        "Intervals and within-cluster pairs dependent; no significance tests based on raw pair count."
+      ]
+    }
+  }
+}
