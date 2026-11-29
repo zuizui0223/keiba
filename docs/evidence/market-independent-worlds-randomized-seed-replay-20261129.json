@@ -1,0 +1,24 @@
+{
+  "status": "FULL_REPLAY_VERIFIED",
+  "source_commit": "e69b334056db8b5ecc43b6c15fa38d0e8e96ee2f",
+  "run_id": 46275565100,
+  "job_id": 141385925256,
+  "artifact_id": 15316410004,
+  "artifact_digest": "sha256:1401e556d4d7b998f9b2ad8abc1027e032435024bbac90221bb43d1e70a5e1cb",
+  "comparison": {
+    "status": "SYNTHETIC_SHARED_NEWS_REPLAY",
+    "numeric_values": 1396,
+    "max_abs_diff": 7.105427357601002e-15,
+    "rows": 16,
+    "qa": {
+      "hypergeometric_oracle": true,
+      "zero_variance_oracle": true,
+      "exact_no_local_feedback_seed_invariance": true,
+      "conservation": true,
+      "common_utility_logratio_cancellation": true,
+      "deterministic_reproduction": true,
+      "max_logratio_identity_error": 1.0658141036401503e-14
+    }
+  },
+  "verification": "Complete committed synthetic JSON recursively compared, scaled tolerance 1e-9; upload-log and artifact metadata digest match. ZIP bytes not independently extracted."
+}

@@ -1,0 +1,27 @@
+name: "Synthetic shared information and randomized local seed"
+on:
+  push:
+    branches: [analysis/market-independent-worlds-randomized-seed-20261129]
+    paths:
+      - "scripts/ecology_market_independent_worlds_randomized_seed.mjs"
+      - "docs/research/MARKET_INDEPENDENT_WORLDS_RANDOMIZED_SEED_PROTOCOL_20261129.md"
+      - ".github/workflows/ecology-market-independent-worlds-randomized-seed.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node scripts/ecology_market_independent_worlds_randomized_seed.mjs tmp/market-independent-worlds.json docs/evidence/market-independent-worlds-randomized-seed-20261129.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: independent-worlds-synthetic-aggregate
+          path: tmp/market-independent-worlds.json
+          if-no-files-found: error
+          retention-days: 14
