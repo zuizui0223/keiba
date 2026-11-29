@@ -1,0 +1,5 @@
+# Execution-only correction
+
+29 November 2026 JST. First run 46272673136 downloaded both original official files and passed documented schema/identity checks. Stopped in mask-validation LP: maximizing h=1/(g-1) returned HiGHS status 3 (unbounded). This is a valid limit of partially identified growth when earlier and later price boxes can share a stock composition. The original PR129 intake assumed a finite maximum h. Keep previous code intact; add a source-specific copy of its mask function with explicit status-3 handling, separately require known-stock feasibility, record count of unbounded cases. All other LP errors remain fatal; every marginal objective, truth-coverage and subset check retained. No change to cohort, windows, null, seed or quote masks. No analytical output from first run was emitted.
+
+Second run 46272783270 stopped at a missing itertools import in the copied helper. Restore the import; no change to scientific conditions or solver rules. No analytical results emitted.
