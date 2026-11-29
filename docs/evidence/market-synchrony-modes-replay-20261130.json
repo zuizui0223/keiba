@@ -1,0 +1,24 @@
+{
+  "status": "FULL_REPLAY_VERIFIED",
+  "source_commit": "5af0c27517c528496e7057a6768d2c2468f36b49",
+  "run_id": 46280144828,
+  "job_id": 141400241177,
+  "artifact_id": 15317468202,
+  "artifact_digest": "sha256:1d2a01c1d171f03d7beecdc62256dbeb3ccd3081771da0981bb5b79579d64e4e",
+  "comparison": {
+    "status": "SYNTHETIC_COUPLED_MODES_REPLAY",
+    "numeric_values": 14286,
+    "max_abs_diff": 4.204785167719771e-10,
+    "rows": 81,
+    "qa": {
+      "uniform_mode_oracle": true,
+      "finite_difference_tangent": true,
+      "maximum_scaled_tangent_error": 4.411112475288803e-9,
+      "conservation_and_seed_flow_identity": true,
+      "full_sharing_anti_seed_null": true,
+      "common_reference_invariance": true,
+      "parent_PR132_endpoint_parity": true
+    }
+  },
+  "verification": "Full committed aggregate recursively compared, scaled tolerance 1e-8; PR132 two 256-replicate endpoint bridges compared; upload-log and metadata digest match; ZIP bytes not independently extracted."
+}
