@@ -1,0 +1,31 @@
+name: "Independent collective-support replication intake QA"
+on:
+  push:
+    branches: [analysis/market-independent-replication-gate-20261129]
+    paths:
+      - "scripts/ecology_market_independent_replication_gate.py"
+      - "docs/research/MARKET_INDEPENDENT_REPLICATION_PROTOCOL_20261129.md"
+      - ".github/workflows/ecology-market-independent-replication.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fictional-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy==2.2.6 scipy==1.15.3
+      - run: python scripts/ecology_market_independent_replication_gate.py --synthetic-qa --aggregate-out tmp/independent-intake-fixtures.json
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: independent-intake-fictional-qa-only
+          path: tmp/independent-intake-fixtures.json
+          if-no-files-found: error
+          retention-days: 14
