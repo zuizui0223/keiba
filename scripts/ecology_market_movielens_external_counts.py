@@ -2,7 +2,7 @@
 """MovieLens 100K research-only exact-count and artificial-mask validation.
 No ratings or user/item IDs exported. No actual market/choice-set inference.
 """
-import hashlib, json, sys
+import hashlib, itertools, json, sys
 from pathlib import Path
 import numpy as np
 from ecology_market_independent_replication_gate import append_summary, initial_stats, known, add, box, Poly, vec, TOL
