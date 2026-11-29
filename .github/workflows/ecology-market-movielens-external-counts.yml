@@ -1,0 +1,39 @@
+name: "External MovieLens observed count benchmark"
+on:
+  push:
+    branches: [analysis/market-movielens-external-counts-20261129]
+    paths:
+      - "scripts/ecology_market_movielens_external_counts.py"
+      - "docs/research/MARKET_MOVIELENS_EXTERNAL_COUNTS_PROTOCOL_20261129.md"
+      - ".github/workflows/ecology-market-movielens-external-counts.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  observed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy==2.2.6 scipy==1.15.3
+      - name: Retrieve official research source into private temporary folder
+        run: |
+          umask 077
+          mkdir -p tmp/private
+          curl --fail --location --retry 2 --max-time 60 https://files.grouplens.org/datasets/movielens/ml-100k/u.data -o tmp/private/u.data
+          curl --fail --location --retry 2 --max-time 60 https://files.grouplens.org/datasets/movielens/ml-100k/README -o tmp/private/README
+      - run: python scripts/ecology_market_movielens_external_counts.py tmp/private/u.data tmp/private/README tmp/market-movielens-external-counts.json
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+      - if: always()
+        run: rm -rf tmp/private
+      - uses: actions/upload-artifact@v4
+        with:
+          name: movielens-aggregate-only
+          path: tmp/market-movielens-external-counts.json
+          if-no-files-found: error
+          retention-days: 14
