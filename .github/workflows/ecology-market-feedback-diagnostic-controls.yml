@@ -1,0 +1,39 @@
+name: "MovieLens conditional feedback diagnostics"
+on:
+  push:
+    branches: [analysis/market-feedback-diagnostic-positive-controls-20261129]
+    paths:
+      - "scripts/ecology_market_feedback_diagnostic_controls.py"
+      - "docs/research/MARKET_FEEDBACK_DIAGNOSTIC_CONTROLS_PROTOCOL_20261129.md"
+      - ".github/workflows/ecology-market-feedback-diagnostic-controls.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  observed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy==2.2.6 scipy==1.15.3
+      - name: Retrieve pinned official source temporarily
+        run: |
+          umask 077
+          mkdir -p tmp/private
+          curl --fail --location --retry 2 --max-time 60 https://files.grouplens.org/datasets/movielens/ml-100k/u.data -o tmp/private/u.data
+          curl --fail --location --retry 2 --max-time 60 https://files.grouplens.org/datasets/movielens/ml-100k/README -o tmp/private/README
+      - run: python scripts/ecology_market_feedback_diagnostic_controls.py tmp/private/u.data tmp/private/README docs/evidence/market-movielens-external-counts-20261129.json tmp/market-feedback-diagnostic-controls.json
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+      - if: always()
+        run: rm -rf tmp/private
+      - uses: actions/upload-artifact@v4
+        with:
+          name: feedback-diagnostic-aggregate-only
+          path: tmp/market-feedback-diagnostic-controls.json
+          if-no-files-found: error
+          retention-days: 14
