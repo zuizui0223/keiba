@@ -1,0 +1,785 @@
+{
+  "source_commit": "178285bd09a0269dd32e60cc16250a452df01bd7",
+  "run_id": 46274240149,
+  "job_id": 141381772439,
+  "artifact_id": 15315208617,
+  "artifact_digest": "sha256:d1bb87122cf020a8d037618e054497d623253a1cfecf0b64a58405c4d8b37607",
+  "verification": "Successful CI source hashes, PR130 observed totals and prior null mean/quantile parity, exact finite-population covariance oracle and all synthetic timing-margin gates passed. Aggregate extracted from job log; metadata and upload-log digest agree. ZIP bytes not independently extracted.",
+  "result": {
+    "status": "MOVIELENS_TIMING_DIAGNOSTICS_AND_SYNTHETIC_CONTROLS",
+    "source_sha256": "06416e597f82b7342361e41163890c81036900f418ad91315590814211dca490",
+    "design": {
+      "weeks": 26,
+      "roster": 48,
+      "null_reps": 499,
+      "control_reps": 128,
+      "conditions": 7,
+      "null_seed": 20261129,
+      "control_seed": 20261203
+    },
+    "qa": {
+      "source_parity": true,
+      "PR130_totals_and_null_parity": true,
+      "finite_population_score_oracle": true,
+      "user_item_and_week_margins": true
+    },
+    "support": {
+      "movable_events": 2847,
+      "movable_user_weeks": 299,
+      "total_events": 13967,
+      "total_active_user_weeks": 1152,
+      "score_variance": [
+        [
+          36.75666484294585,
+          30.53885082571935
+        ],
+        [
+          30.53885082571935,
+          30.36753739463357
+        ]
+      ],
+      "dynamic_residual_variance": 6.045534149801512
+    },
+    "observed": {
+      "current_stock_score": {
+        "observed": 8.416682507683575,
+        "null_mean": -0.005243607585806509,
+        "null_q025_q975": [
+          -1.8674211172176818,
+          1.8770110165623302
+        ],
+        "upper_tail_mc_p": 0.002,
+        "lower_tail_mc_p": 1
+      },
+      "baseline_stock_score": {
+        "observed": 7.187582035928744,
+        "null_mean": -0.010146075290741628,
+        "null_q025_q975": [
+          -1.9667437514047665,
+          1.841161252775433
+        ],
+        "upper_tail_mc_p": 0.002,
+        "lower_tail_mc_p": 1
+      },
+      "dynamic_orthogonal_score": {
+        "observed": 4.553575635932726,
+        "null_mean": 0.007536983784868222,
+        "null_q025_q975": [
+          -2.0979554442580337,
+          2.056799229371784
+        ],
+        "upper_tail_mc_p": 0.002,
+        "lower_tail_mc_p": 1
+      },
+      "rank_reversal_fraction": {
+        "observed": 0.1932098459162426,
+        "null_mean": 0.19307315878511505,
+        "null_q025_q975": [
+          0.18806950943386974,
+          0.1977664315441954
+        ],
+        "upper_tail_mc_p": 0.472,
+        "lower_tail_mc_p": 0.53
+      },
+      "absolute_gap_nonalignment_fraction": {
+        "observed": 0.03859792689579923,
+        "null_mean": 0.03783849750783618,
+        "null_q025_q975": [
+          0.03537404528096017,
+          0.04049202127659574
+        ],
+        "upper_tail_mc_p": 0.278,
+        "lower_tail_mc_p": 0.742
+      }
+    },
+    "controls": [
+      {
+        "kind": "feedback",
+        "alpha": -1,
+        "replicates": 128,
+        "stats": {
+          "current_stock_score": {
+            "mean": -8.70277108034611,
+            "q025_q975": [
+              -10.615459245278847,
+              -6.8123270237372875
+            ]
+          },
+          "baseline_stock_score": {
+            "mean": -7.963410569524335,
+            "q025_q975": [
+              -9.933962850845209,
+              -6.181138772156376
+            ]
+          },
+          "dynamic_orthogonal_score": {
+            "mean": -3.5139537730778025,
+            "q025_q975": [
+              -5.511636785914736,
+              -1.7233291777985706
+            ]
+          },
+          "rank_reversal_fraction": {
+            "mean": 0.1926692847649622,
+            "q025_q975": [
+              0.18824767998731629,
+              0.1979075628978118
+            ]
+          },
+          "absolute_gap_nonalignment_fraction": {
+            "mean": 0.036686091363202396,
+            "q025_q975": [
+              0.03435965630114566,
+              0.039193773867976
+            ]
+          }
+        },
+        "upper_rejection": {
+          "current_stock_score": 0,
+          "baseline_stock_score": 0,
+          "dynamic_orthogonal_score": 0,
+          "rank_reversal_fraction": 0.03125,
+          "absolute_gap_nonalignment_fraction": 0
+        },
+        "lower_rejection": {
+          "current_stock_score": 1,
+          "baseline_stock_score": 1,
+          "dynamic_orthogonal_score": 0.9375,
+          "rank_reversal_fraction": 0.0078125,
+          "absolute_gap_nonalignment_fraction": 0.1328125
+        }
+      },
+      {
+        "kind": "feedback",
+        "alpha": 0,
+        "replicates": 128,
+        "stats": {
+          "current_stock_score": {
+            "mean": -0.07605035686902911,
+            "q025_q975": [
+              -2.221868585236682,
+              1.85251041895052
+            ]
+          },
+          "baseline_stock_score": {
+            "mean": -0.0568266657085075,
+            "q025_q975": [
+              -2.1177883834901055,
+              1.9126443555169614
+            ]
+          },
+          "dynamic_orthogonal_score": {
+            "mean": -0.06242803121038961,
+            "q025_q975": [
+              -1.760314069777805,
+              1.8046979484298233
+            ]
+          },
+          "rank_reversal_fraction": {
+            "mean": 0.19278403392811966,
+            "q025_q975": [
+              0.1881224637208775,
+              0.19738871002827224
+            ]
+          },
+          "absolute_gap_nonalignment_fraction": {
+            "mean": 0.03791625110815603,
+            "q025_q975": [
+              0.03569711538461539,
+              0.04035904255319149
+            ]
+          }
+        },
+        "upper_rejection": {
+          "current_stock_score": 0.0234375,
+          "baseline_stock_score": 0.03125,
+          "dynamic_orthogonal_score": 0.015625,
+          "rank_reversal_fraction": 0.015625,
+          "absolute_gap_nonalignment_fraction": 0.0234375
+        },
+        "lower_rejection": {
+          "current_stock_score": 0.046875,
+          "baseline_stock_score": 0.0546875,
+          "dynamic_orthogonal_score": 0.0078125,
+          "rank_reversal_fraction": 0.0234375,
+          "absolute_gap_nonalignment_fraction": 0.015625
+        }
+      },
+      {
+        "kind": "feedback",
+        "alpha": 0.5,
+        "replicates": 128,
+        "stats": {
+          "current_stock_score": {
+            "mean": 4.450448252214368,
+            "q025_q975": [
+              2.663631264965572,
+              6.227061074524059
+            ]
+          },
+          "baseline_stock_score": {
+            "mean": 4.059276077657935,
+            "q025_q975": [
+              1.9941569435450883,
+              5.832829070358423
+            ]
+          },
+          "dynamic_orthogonal_score": {
+            "mean": 1.8197910838347302,
+            "q025_q975": [
+              0.15074416389742307,
+              3.8237824829223888
+            ]
+          },
+          "rank_reversal_fraction": {
+            "mean": 0.1932360227550673,
+            "q025_q975": [
+              0.1887941120121263,
+              0.19801611907405484
+            ]
+          },
+          "absolute_gap_nonalignment_fraction": {
+            "mean": 0.038458874624931805,
+            "q025_q975": [
+              0.03594431942171304,
+              0.04091482542280415
+            ]
+          }
+        },
+        "upper_rejection": {
+          "current_stock_score": 0.984375,
+          "baseline_stock_score": 0.984375,
+          "dynamic_orthogonal_score": 0.421875,
+          "rank_reversal_fraction": 0.03125,
+          "absolute_gap_nonalignment_fraction": 0.0546875
+        },
+        "lower_rejection": {
+          "current_stock_score": 0,
+          "baseline_stock_score": 0,
+          "dynamic_orthogonal_score": 0,
+          "rank_reversal_fraction": 0.0078125,
+          "absolute_gap_nonalignment_fraction": 0
+        }
+      },
+      {
+        "kind": "feedback",
+        "alpha": 1,
+        "replicates": 128,
+        "stats": {
+          "current_stock_score": {
+            "mean": 8.884778949258433,
+            "q025_q975": [
+              6.687630165472828,
+              10.650616161088541
+            ]
+          },
+          "baseline_stock_score": {
+            "mean": 8.069749661799326,
+            "q025_q975": [
+              5.851652427748208,
+              9.677319048443861
+            ]
+          },
+          "dynamic_orthogonal_score": {
+            "mean": 3.7150426591306855,
+            "q025_q975": [
+              1.8275599539785303,
+              5.411736292292046
+            ]
+          },
+          "rank_reversal_fraction": {
+            "mean": 0.1940826019819627,
+            "q025_q975": [
+              0.18922378893330516,
+              0.19917119639916298
+            ]
+          },
+          "absolute_gap_nonalignment_fraction": {
+            "mean": 0.039226592334969994,
+            "q025_q975": [
+              0.03685215493726133,
+              0.04173486088379706
+            ]
+          }
+        },
+        "upper_rejection": {
+          "current_stock_score": 1,
+          "baseline_stock_score": 1,
+          "dynamic_orthogonal_score": 0.9609375,
+          "rank_reversal_fraction": 0.078125,
+          "absolute_gap_nonalignment_fraction": 0.1328125
+        },
+        "lower_rejection": {
+          "current_stock_score": 0,
+          "baseline_stock_score": 0,
+          "dynamic_orthogonal_score": 0,
+          "rank_reversal_fraction": 0.0234375,
+          "absolute_gap_nonalignment_fraction": 0
+        }
+      },
+      {
+        "kind": "feedback",
+        "alpha": 2,
+        "replicates": 128,
+        "stats": {
+          "current_stock_score": {
+            "mean": 16.604808414697516,
+            "q025_q975": [
+              14.637080739597264,
+              18.196484117762648
+            ]
+          },
+          "baseline_stock_score": {
+            "mean": 15.00755725273815,
+            "q025_q975": [
+              13.179999887011855,
+              16.660742179440064
+            ]
+          },
+          "dynamic_orthogonal_score": {
+            "mean": 7.106903465437357,
+            "q025_q975": [
+              5.058624149680867,
+              8.696146208844032
+            ]
+          },
+          "rank_reversal_fraction": {
+            "mean": 0.19570231907484742,
+            "q025_q975": [
+              0.19177036982287998,
+              0.20002032319421034
+            ]
+          },
+          "absolute_gap_nonalignment_fraction": {
+            "mean": 0.04009074093016912,
+            "q025_q975": [
+              0.03807027414075286,
+              0.04275777414075287
+            ]
+          }
+        },
+        "upper_rejection": {
+          "current_stock_score": 1,
+          "baseline_stock_score": 1,
+          "dynamic_orthogonal_score": 1,
+          "rank_reversal_fraction": 0.15625,
+          "absolute_gap_nonalignment_fraction": 0.3984375
+        },
+        "lower_rejection": {
+          "current_stock_score": 0,
+          "baseline_stock_score": 0,
+          "dynamic_orthogonal_score": 0,
+          "rank_reversal_fraction": 0,
+          "absolute_gap_nonalignment_fraction": 0
+        }
+      },
+      {
+        "kind": "fixed_baseline",
+        "alpha": 1,
+        "replicates": 128,
+        "stats": {
+          "current_stock_score": {
+            "mean": 7.358317716497671,
+            "q025_q975": [
+              5.4665828943713395,
+              9.051126364311504
+            ]
+          },
+          "baseline_stock_score": {
+            "mean": 8.043269293576003,
+            "q025_q975": [
+              6.281628944507091,
+              9.912712961690488
+            ]
+          },
+          "dynamic_orthogonal_score": {
+            "mean": 0.0050510552530574175,
+            "q025_q975": [
+              -1.7416744896129897,
+              1.8364500907824304
+            ]
+          },
+          "rank_reversal_fraction": {
+            "mean": 0.19380957956406264,
+            "q025_q975": [
+              0.18870881010715695,
+              0.1982459595098747
+            ]
+          },
+          "absolute_gap_nonalignment_fraction": {
+            "mean": 0.03904065653982543,
+            "q025_q975": [
+              0.03620686715766503,
+              0.04175531914893617
+            ]
+          }
+        },
+        "upper_rejection": {
+          "current_stock_score": 1,
+          "baseline_stock_score": 1,
+          "dynamic_orthogonal_score": 0.015625,
+          "rank_reversal_fraction": 0.0625,
+          "absolute_gap_nonalignment_fraction": 0.140625
+        },
+        "lower_rejection": {
+          "current_stock_score": 0,
+          "baseline_stock_score": 0,
+          "dynamic_orthogonal_score": 0,
+          "rank_reversal_fraction": 0.0078125,
+          "absolute_gap_nonalignment_fraction": 0.0078125
+        }
+      },
+      {
+        "kind": "exogenous_news",
+        "alpha": 1,
+        "replicates": 128,
+        "stats": {
+          "current_stock_score": {
+            "mean": 1.6835985861709322,
+            "q025_q975": [
+              -3.0381110142109677,
+              6.482540322623952
+            ]
+          },
+          "baseline_stock_score": {
+            "mean": -0.21494376470805743,
+            "q025_q975": [
+              -5.438803976834673,
+              5.025711286430091
+            ]
+          },
+          "dynamic_orthogonal_score": {
+            "mean": 4.453137128959765,
+            "q025_q975": [
+              -0.30610158634458423,
+              8.859717853866517
+            ]
+          },
+          "rank_reversal_fraction": {
+            "mean": 0.1986840549582224,
+            "q025_q975": [
+              0.19323689980897965,
+              0.20452523700451838
+            ]
+          },
+          "absolute_gap_nonalignment_fraction": {
+            "mean": 0.038614176299099835,
+            "q025_q975": [
+              0.03588209219858156,
+              0.041165439170758315
+            ]
+          }
+        },
+        "upper_rejection": {
+          "current_stock_score": 0.5,
+          "baseline_stock_score": 0.2578125,
+          "dynamic_orthogonal_score": 0.859375,
+          "rank_reversal_fraction": 0.625,
+          "absolute_gap_nonalignment_fraction": 0.0859375
+        },
+        "lower_rejection": {
+          "current_stock_score": 0.1015625,
+          "baseline_stock_score": 0.265625,
+          "dynamic_orthogonal_score": 0,
+          "rank_reversal_fraction": 0,
+          "absolute_gap_nonalignment_fraction": 0.015625
+        }
+      }
+    ],
+    "contrasts": [
+      {
+        "kind": "feedback",
+        "alpha": -1,
+        "paired_change": {
+          "current_stock_score": {
+            "mean": -8.626720723477083,
+            "q025_q975": [
+              -9.95621408932061,
+              -6.959053202732569
+            ]
+          },
+          "baseline_stock_score": {
+            "mean": -7.906583903815828,
+            "q025_q975": [
+              -9.220719208481288,
+              -6.513756983113736
+            ]
+          },
+          "dynamic_orthogonal_score": {
+            "mean": -3.451525741867412,
+            "q025_q975": [
+              -4.819276543747297,
+              -1.995404907127089
+            ]
+          },
+          "rank_reversal_fraction": {
+            "mean": -0.00011474916315742044,
+            "q025_q975": [
+              -0.0027999533019578207,
+              0.0028653095052413335
+            ]
+          },
+          "absolute_gap_nonalignment_fraction": {
+            "mean": -0.0012301597449536285,
+            "q025_q975": [
+              -0.003811204309874522,
+              0.0011874318057828704
+            ]
+          }
+        }
+      },
+      {
+        "kind": "feedback",
+        "alpha": 0,
+        "paired_change": {
+          "current_stock_score": {
+            "mean": 0,
+            "q025_q975": [
+              0,
+              0
+            ]
+          },
+          "baseline_stock_score": {
+            "mean": 0,
+            "q025_q975": [
+              0,
+              0
+            ]
+          },
+          "dynamic_orthogonal_score": {
+            "mean": 0,
+            "q025_q975": [
+              0,
+              0
+            ]
+          },
+          "rank_reversal_fraction": {
+            "mean": 0,
+            "q025_q975": [
+              0,
+              0
+            ]
+          },
+          "absolute_gap_nonalignment_fraction": {
+            "mean": 0,
+            "q025_q975": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "kind": "feedback",
+        "alpha": 0.5,
+        "paired_change": {
+          "current_stock_score": {
+            "mean": 4.526498609083397,
+            "q025_q975": [
+              3.5227938184246637,
+              5.732974614829372
+            ]
+          },
+          "baseline_stock_score": {
+            "mean": 4.116102743366442,
+            "q025_q975": [
+              3.235269811747884,
+              5.342733556325688
+            ]
+          },
+          "dynamic_orthogonal_score": {
+            "mean": 1.8822191150451197,
+            "q025_q975": [
+              0.8406450495499992,
+              3.083892027633237
+            ]
+          },
+          "rank_reversal_fraction": {
+            "mean": 0.00045198882694767,
+            "q025_q975": [
+              -0.0023974672542145434,
+              0.002786617174802146
+            ]
+          },
+          "absolute_gap_nonalignment_fraction": {
+            "mean": 0.0005426235167757768,
+            "q025_q975": [
+              -0.001516468903436988,
+              0.0027499318057828655
+            ]
+          }
+        }
+      },
+      {
+        "kind": "feedback",
+        "alpha": 1,
+        "paired_change": {
+          "current_stock_score": {
+            "mean": 8.960829306127462,
+            "q025_q975": [
+              7.592094407143804,
+              10.388585110108744
+            ]
+          },
+          "baseline_stock_score": {
+            "mean": 8.126576327507834,
+            "q025_q975": [
+              6.792213993879526,
+              9.619840433000274
+            ]
+          },
+          "dynamic_orthogonal_score": {
+            "mean": 3.777470690341075,
+            "q025_q975": [
+              2.3391384246940423,
+              5.0475219055021885
+            ]
+          },
+          "rank_reversal_fraction": {
+            "mean": 0.001298568053843061,
+            "q025_q975": [
+              -0.002197603773512247,
+              0.005289556473701599
+            ]
+          },
+          "absolute_gap_nonalignment_fraction": {
+            "mean": 0.0013103412268139654,
+            "q025_q975": [
+              -0.0011252045826513832,
+              0.0040396549372613165
+            ]
+          }
+        }
+      },
+      {
+        "kind": "feedback",
+        "alpha": 2,
+        "paired_change": {
+          "current_stock_score": {
+            "mean": 16.680858771566548,
+            "q025_q975": [
+              14.858106576014341,
+              18.296765320798063
+            ]
+          },
+          "baseline_stock_score": {
+            "mean": 15.064383918446659,
+            "q025_q975": [
+              13.283830318829915,
+              16.5895117180004
+            ]
+          },
+          "dynamic_orthogonal_score": {
+            "mean": 7.169331496647747,
+            "q025_q975": [
+              5.384295825797924,
+              8.940340483884725
+            ]
+          },
+          "rank_reversal_fraction": {
+            "mean": 0.002918285146727747,
+            "q025_q975": [
+              -0.0010984073189299608,
+              0.006845215841213063
+            ]
+          },
+          "absolute_gap_nonalignment_fraction": {
+            "mean": 0.002174489822013092,
+            "q025_q975": [
+              -0.000800429623567921,
+              0.004954309874522645
+            ]
+          }
+        }
+      },
+      {
+        "kind": "fixed_baseline",
+        "alpha": 1,
+        "paired_change": {
+          "current_stock_score": {
+            "mean": 7.4343680733667,
+            "q025_q975": [
+              6.21800501438943,
+              8.801169170040062
+            ]
+          },
+          "baseline_stock_score": {
+            "mean": 8.10009595928451,
+            "q025_q975": [
+              6.792579823111167,
+              9.53815192977547
+            ]
+          },
+          "dynamic_orthogonal_score": {
+            "mean": 0.067479086463447,
+            "q025_q975": [
+              -0.9493992000876397,
+              1.2651870285805624
+            ]
+          },
+          "rank_reversal_fraction": {
+            "mean": 0.0010255456359430008,
+            "q025_q975": [
+              -0.0013465655108532704,
+              0.004464553238351734
+            ]
+          },
+          "absolute_gap_nonalignment_fraction": {
+            "mean": 0.0011244054316693934,
+            "q025_q975": [
+              -0.0018514729950900215,
+              0.0038751363884342626
+            ]
+          }
+        }
+      },
+      {
+        "kind": "exogenous_news",
+        "alpha": 1,
+        "paired_change": {
+          "current_stock_score": {
+            "mean": 1.759648943039961,
+            "q025_q975": [
+              -3.861723642032813,
+              7.064271169868808
+            ]
+          },
+          "baseline_stock_score": {
+            "mean": -0.1581170989995499,
+            "q025_q975": [
+              -5.856205053091043,
+              5.08120971150755
+            ]
+          },
+          "dynamic_orthogonal_score": {
+            "mean": 4.515565160170155,
+            "q025_q975": [
+              0.033952002322788846,
+              8.978908652352143
+            ]
+          },
+          "rank_reversal_fraction": {
+            "mean": 0.0059000210301027225,
+            "q025_q975": [
+              0.00011174169959601377,
+              0.011611871680758496
+            ]
+          },
+          "absolute_gap_nonalignment_fraction": {
+            "mean": 0.0006979251909438067,
+            "q025_q975": [
+              -0.002250409165302779,
+              0.0033636797599563475
+            ]
+          }
+        }
+      }
+    ],
+    "limits": [
+      "Conditional timing within each user's ultimately rated set; future item membership conditioned on, not actual opportunity or exposure. Ratings are not observed choices from known menus.",
+      "Score is a diagnostic under uniform within-user ordering null, not a fitted causal parameter. Orthogonal score removes linear baseline score covariance only, not every fixed preference or time-varying confound.",
+      "Controls are artificial sequences using same actual item sets and timing counts; current-stock coefficient, fixed baseline attractiveness and exogenous AR1 news are imposed, not estimates. Rejection rates conditional on chosen controls, not population power or independent tests.",
+      "Pairs and weeks dependent; one rating archive, no inference about actual horse-market participants or information display. No independent experimental intervention."
+    ]
+  }
+}
