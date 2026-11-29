@@ -1,0 +1,27 @@
+name: "Synthetic network evaluation eigenmodes"
+on:
+  push:
+    branches: [analysis/market-network-eigenmodes-20261130]
+    paths:
+      - "scripts/ecology_market_network_eigenmodes.mjs"
+      - "docs/research/MARKET_NETWORK_EIGENMODES_PROTOCOL_20261130.md"
+      - ".github/workflows/ecology-market-network-eigenmodes.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node scripts/ecology_market_network_eigenmodes.mjs tmp/market-network-eigenmodes.json docs/evidence/market-independent-worlds-randomized-seed-20261129.json docs/evidence/market-network-eigenmodes-summary-20261130.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: network-eigenmodes-aggregate
+          path: tmp/market-network-eigenmodes.json
+          if-no-files-found: error
+          retention-days: 14
