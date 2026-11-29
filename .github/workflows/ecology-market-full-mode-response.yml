@@ -1,0 +1,27 @@
+name: "Synthetic full network mode response"
+on:
+  push:
+    branches: [analysis/market-full-mode-response-20261130]
+    paths:
+      - "scripts/ecology_market_full_mode_response.mjs"
+      - ".github/workflows/ecology-market-full-mode-response.yml"
+      - "docs/research/MARKET_FULL_MODE_RESPONSE_PROTOCOL_20261130.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node scripts/ecology_market_full_mode_response.mjs tmp/market-full-mode-response.json docs/evidence/market-network-eigenmodes-summary-20261130.json docs/evidence/market-full-mode-response-summary-20261130.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: full-mode-response-aggregate
+          path: tmp/market-full-mode-response.json
+          if-no-files-found: error
+          retention-days: 14
