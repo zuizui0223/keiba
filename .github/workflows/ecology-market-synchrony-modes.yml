@@ -1,0 +1,27 @@
+name: "Synthetic coupled evaluation modes"
+on:
+  push:
+    branches: [analysis/market-synchrony-modes-coupling-20261130]
+    paths:
+      - "scripts/ecology_market_synchrony_modes.mjs"
+      - "docs/research/MARKET_SYNCHRONY_MODES_PROTOCOL_20261130.md"
+      - ".github/workflows/ecology-market-synchrony-modes.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node scripts/ecology_market_synchrony_modes.mjs tmp/market-synchrony-modes.json docs/evidence/market-independent-worlds-randomized-seed-20261129.json docs/evidence/market-synchrony-modes-20261130.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-coupled-modes-aggregate
+          path: tmp/market-synchrony-modes.json
+          if-no-files-found: error
+          retention-days: 14
