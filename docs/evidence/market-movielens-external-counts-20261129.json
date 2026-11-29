@@ -1,0 +1,1125 @@
+{
+  "source_commit": "a9bca85b16158f328fd459fade25e7d02fa5d23b",
+  "run_id": 46272858544,
+  "job_id": 141377444532,
+  "artifact_id": 15315001106,
+  "artifact_digest": "sha256:3b972e2be4d09d4abb6bd1fd2a99a5f541b69d6bba34fe06dee839162620272b",
+  "verification": "Successful CI retrieved original GroupLens research files, checked documented row/user/item counts, unique user-item pairs and source license; stock-flow identities, permutation margins and masked LP truth/subset checks passed. Aggregate JSON from job log, artifact metadata and upload log digest agree; ZIP bytes not independently extracted.",
+  "result": {
+    "status": "MOVIELENS_EXTERNAL_OBSERVED_RATING_COUNTS",
+    "source": {
+      "url": "https://files.grouplens.org/datasets/movielens/ml-100k/u.data",
+      "readme_url": "https://files.grouplens.org/datasets/movielens/ml-100k/README",
+      "data_sha256": "06416e597f82b7342361e41163890c81036900f418ad91315590814211dca490",
+      "readme_sha256": "fc0be8d2cd0f597d904bcf74f792c58ae547f8588286f5f0f794c68578353310",
+      "rows": 100000,
+      "users": 943,
+      "items": 1682,
+      "first_timestamp": "1997-09-20T03:05:10+00:00",
+      "last_timestamp": "1998-04-22T23:10:38+00:00"
+    },
+    "design": {
+      "baseline_start": "1997-09-20T00:00:00+00:00",
+      "analysis_start": "1997-10-18T00:00:00+00:00",
+      "analysis_end_exclusive": "1998-04-18T00:00:00+00:00",
+      "baseline_days": 28,
+      "weeks": 26,
+      "roster_size": 48,
+      "null_reps": 499,
+      "seed": 20261129,
+      "mask_octets": 6,
+      "mask_window_weeks": 4
+    },
+    "panels": {
+      "all_ratings": {
+        "baseline_events": 2632,
+        "heldout_events": 13967,
+        "complete_weeks": 26,
+        "observed_week_count": 26,
+        "totals": {
+          "pairs": 29328,
+          "stable": 28262,
+          "reversal": 5473,
+          "nonaligned": 1132,
+          "all_three_positive": 29328,
+          "oriented_attention_internal_opposed": 14584,
+          "individual_count": 1248,
+          "individual_changed": 1248,
+          "zero_incoming_pair": 0
+        },
+        "equal_week_fractions": [
+          0.1932098459162426,
+          0.03859792689579923
+        ],
+        "weeks": [
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1000,
+              "reversal": 136,
+              "nonaligned": 15,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 634,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 2632,
+            "new_events": 345,
+            "reversal_fraction": 0.136,
+            "nonalignment_fraction": 0.013297872340425532
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1044,
+              "reversal": 211,
+              "nonaligned": 27,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 506,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 2977,
+            "new_events": 326,
+            "reversal_fraction": 0.2021072796934866,
+            "nonalignment_fraction": 0.023936170212765957
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1072,
+              "reversal": 165,
+              "nonaligned": 38,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 613,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 3303,
+            "new_events": 483,
+            "reversal_fraction": 0.15391791044776118,
+            "nonalignment_fraction": 0.03368794326241135
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1011,
+              "reversal": 146,
+              "nonaligned": 45,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 560,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 3786,
+            "new_events": 1593,
+            "reversal_fraction": 0.1444114737883284,
+            "nonalignment_fraction": 0.0398936170212766
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1052,
+              "reversal": 161,
+              "nonaligned": 35,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 512,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 5379,
+            "new_events": 1240,
+            "reversal_fraction": 0.15304182509505704,
+            "nonalignment_fraction": 0.03102836879432624
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1071,
+              "reversal": 265,
+              "nonaligned": 32,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 532,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 6619,
+            "new_events": 727,
+            "reversal_fraction": 0.24743230625583568,
+            "nonalignment_fraction": 0.028368794326241134
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1084,
+              "reversal": 245,
+              "nonaligned": 52,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 649,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 7346,
+            "new_events": 590,
+            "reversal_fraction": 0.22601476014760147,
+            "nonalignment_fraction": 0.04609929078014184
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1088,
+              "reversal": 189,
+              "nonaligned": 34,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 656,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 7936,
+            "new_events": 357,
+            "reversal_fraction": 0.17371323529411764,
+            "nonalignment_fraction": 0.030141843971631204
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1093,
+              "reversal": 243,
+              "nonaligned": 58,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 629,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 8293,
+            "new_events": 552,
+            "reversal_fraction": 0.222323879231473,
+            "nonalignment_fraction": 0.051418439716312055
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1094,
+              "reversal": 217,
+              "nonaligned": 62,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 543,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 8845,
+            "new_events": 386,
+            "reversal_fraction": 0.1983546617915905,
+            "nonalignment_fraction": 0.0549645390070922
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1081,
+              "reversal": 127,
+              "nonaligned": 53,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 576,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 9231,
+            "new_events": 589,
+            "reversal_fraction": 0.11748381128584644,
+            "nonalignment_fraction": 0.04698581560283688
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1092,
+              "reversal": 220,
+              "nonaligned": 46,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 505,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 9820,
+            "new_events": 756,
+            "reversal_fraction": 0.20146520146520147,
+            "nonalignment_fraction": 0.040780141843971635
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1106,
+              "reversal": 172,
+              "nonaligned": 35,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 658,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 10576,
+            "new_events": 478,
+            "reversal_fraction": 0.15551537070524413,
+            "nonalignment_fraction": 0.03102836879432624
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1106,
+              "reversal": 304,
+              "nonaligned": 46,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 560,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 11054,
+            "new_events": 272,
+            "reversal_fraction": 0.27486437613019893,
+            "nonalignment_fraction": 0.040780141843971635
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1103,
+              "reversal": 198,
+              "nonaligned": 58,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 490,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 11326,
+            "new_events": 508,
+            "reversal_fraction": 0.17951042611060744,
+            "nonalignment_fraction": 0.051418439716312055
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1101,
+              "reversal": 184,
+              "nonaligned": 46,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 540,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 11834,
+            "new_events": 380,
+            "reversal_fraction": 0.16712079927338783,
+            "nonalignment_fraction": 0.040780141843971635
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1105,
+              "reversal": 235,
+              "nonaligned": 42,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 537,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 12214,
+            "new_events": 240,
+            "reversal_fraction": 0.21266968325791855,
+            "nonalignment_fraction": 0.03723404255319149
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1097,
+              "reversal": 233,
+              "nonaligned": 41,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 553,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 12454,
+            "new_events": 414,
+            "reversal_fraction": 0.2123974475843209,
+            "nonalignment_fraction": 0.03634751773049645
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1105,
+              "reversal": 238,
+              "nonaligned": 53,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 562,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 12868,
+            "new_events": 456,
+            "reversal_fraction": 0.2153846153846154,
+            "nonalignment_fraction": 0.04698581560283688
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1105,
+              "reversal": 275,
+              "nonaligned": 48,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 510,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 13324,
+            "new_events": 418,
+            "reversal_fraction": 0.248868778280543,
+            "nonalignment_fraction": 0.0425531914893617
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1113,
+              "reversal": 219,
+              "nonaligned": 55,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 548,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 13742,
+            "new_events": 267,
+            "reversal_fraction": 0.1967654986522911,
+            "nonalignment_fraction": 0.04875886524822695
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1118,
+              "reversal": 158,
+              "nonaligned": 30,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 589,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 14009,
+            "new_events": 186,
+            "reversal_fraction": 0.1413237924865832,
+            "nonalignment_fraction": 0.026595744680851064
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1104,
+              "reversal": 206,
+              "nonaligned": 36,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 556,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 14195,
+            "new_events": 456,
+            "reversal_fraction": 0.18659420289855072,
+            "nonalignment_fraction": 0.031914893617021274
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1095,
+              "reversal": 206,
+              "nonaligned": 52,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 503,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 14651,
+            "new_events": 1326,
+            "reversal_fraction": 0.18812785388127853,
+            "nonalignment_fraction": 0.04609929078014184
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1111,
+              "reversal": 266,
+              "nonaligned": 53,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 587,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 15977,
+            "new_events": 295,
+            "reversal_fraction": 0.23942394239423942,
+            "nonalignment_fraction": 0.04698581560283688
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1111,
+              "reversal": 254,
+              "nonaligned": 40,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 476,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 16272,
+            "new_events": 327,
+            "reversal_fraction": 0.22862286228622863,
+            "nonalignment_fraction": 0.03546099290780142
+          }
+        ],
+        "within_user_null": {
+          "equal_week_rank_reversal_fraction": {
+            "observed": 0.1932098459162426,
+            "null_mean": 0.19307315878511505,
+            "null_q025_q975": [
+              0.18806950943386974,
+              0.1977664315441954
+            ],
+            "upper_tail_mc_p": 0.472,
+            "lower_tail_mc_p": 0.53
+          },
+          "equal_week_absolute_gap_nonalignment_fraction": {
+            "observed": 0.03859792689579923,
+            "null_mean": 0.03783849750783618,
+            "null_q025_q975": [
+              0.03537404528096017,
+              0.04049202127659574
+            ],
+            "upper_tail_mc_p": 0.278,
+            "lower_tail_mc_p": 0.742
+          }
+        },
+        "artificial_mask_known_stock_validation": {
+          "declared_octet_intervals": 36,
+          "eligible": 36,
+          "holds": {},
+          "truth_checks": 6624,
+          "unbounded_h_intervals": {
+            "floor": 1,
+            "widened": 12
+          },
+          "models": {
+            "floor": {
+              "individual_share": {
+                "metrics": 288,
+                "blind_width": 0.1851056606865482,
+                "known_width": 0.019887773950326388,
+                "truth_checks": 288,
+                "blind_sign_resolved": 166,
+                "known_sign_resolved": 288
+              },
+              "pair_mass": {
+                "metrics": 1008,
+                "blind_width": 0.2991293727521226,
+                "known_width": 0.039486751328695655,
+                "truth_checks": 1008,
+                "blind_sign_resolved": 819,
+                "known_sign_resolved": 1008
+              },
+              "pair_signed_difference": {
+                "metrics": 1008,
+                "blind_width": 0.33770609554258735,
+                "known_width": 0.03977554790065278,
+                "truth_checks": 1008,
+                "blind_sign_resolved": 387,
+                "known_sign_resolved": 632
+              },
+              "pair_relative": {
+                "metrics": 1008,
+                "blind_width": 1.1283635870750854,
+                "known_width": 0.15600196237800804,
+                "truth_checks": 1008,
+                "blind_sign_resolved": 387,
+                "known_sign_resolved": 632
+              }
+            },
+            "widened": {
+              "individual_share": {
+                "metrics": 288,
+                "blind_width": 0.4715014856719575,
+                "known_width": 0.03978338668916104,
+                "truth_checks": 288,
+                "blind_sign_resolved": 81,
+                "known_sign_resolved": 288
+              },
+              "pair_mass": {
+                "metrics": 1008,
+                "blind_width": 0.6099836994480922,
+                "known_width": 0.07956677337832206,
+                "truth_checks": 1008,
+                "blind_sign_resolved": 447,
+                "known_sign_resolved": 1008
+              },
+              "pair_signed_difference": {
+                "metrics": 1008,
+                "blind_width": 0.9181738096019718,
+                "known_width": 0.07956677337832206,
+                "truth_checks": 1008,
+                "blind_sign_resolved": 191,
+                "known_sign_resolved": 370
+              },
+              "pair_relative": {
+                "metrics": 1008,
+                "blind_width": 1.6075419797258952,
+                "known_width": 0.31234454760623515,
+                "truth_checks": 1008,
+                "blind_sign_resolved": 191,
+                "known_sign_resolved": 370
+              }
+            }
+          }
+        }
+      },
+      "ratings_4_or_5": {
+        "baseline_events": 1840,
+        "heldout_events": 9345,
+        "complete_weeks": 26,
+        "observed_week_count": 26,
+        "totals": {
+          "pairs": 29328,
+          "stable": 28436,
+          "reversal": 5711,
+          "nonaligned": 1563,
+          "all_three_positive": 29303,
+          "oriented_attention_internal_opposed": 14621,
+          "individual_count": 1248,
+          "individual_changed": 1248,
+          "zero_incoming_pair": 25
+        },
+        "equal_week_fractions": [
+          0.20083347888372657,
+          0.053293780687397714
+        ],
+        "weeks": [
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1023,
+              "reversal": 196,
+              "nonaligned": 43,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 563,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 1840,
+            "new_events": 246,
+            "reversal_fraction": 0.19159335288367546,
+            "nonalignment_fraction": 0.038120567375886524
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1048,
+              "reversal": 272,
+              "nonaligned": 55,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 514,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 2086,
+            "new_events": 237,
+            "reversal_fraction": 0.2595419847328244,
+            "nonalignment_fraction": 0.04875886524822695
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1061,
+              "reversal": 223,
+              "nonaligned": 53,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 483,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 2323,
+            "new_events": 326,
+            "reversal_fraction": 0.21017907634307256,
+            "nonalignment_fraction": 0.04698581560283688
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1046,
+              "reversal": 134,
+              "nonaligned": 58,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 482,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 2649,
+            "new_events": 1074,
+            "reversal_fraction": 0.12810707456978968,
+            "nonalignment_fraction": 0.051418439716312055
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1080,
+              "reversal": 120,
+              "nonaligned": 64,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 644,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 3723,
+            "new_events": 846,
+            "reversal_fraction": 0.1111111111111111,
+            "nonalignment_fraction": 0.05673758865248227
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1067,
+              "reversal": 288,
+              "nonaligned": 49,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 608,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 4569,
+            "new_events": 511,
+            "reversal_fraction": 0.26991565135895035,
+            "nonalignment_fraction": 0.04343971631205674
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1087,
+              "reversal": 215,
+              "nonaligned": 48,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 554,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 5080,
+            "new_events": 418,
+            "reversal_fraction": 0.19779208831646733,
+            "nonalignment_fraction": 0.0425531914893617
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1090,
+              "reversal": 264,
+              "nonaligned": 62,
+              "all_three_positive": 1127,
+              "oriented_attention_internal_opposed": 580,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 1
+            },
+            "before_total": 5498,
+            "new_events": 219,
+            "reversal_fraction": 0.24220183486238533,
+            "nonalignment_fraction": 0.0549645390070922
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1102,
+              "reversal": 196,
+              "nonaligned": 59,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 634,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 5717,
+            "new_events": 392,
+            "reversal_fraction": 0.17785843920145192,
+            "nonalignment_fraction": 0.05230496453900709
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1107,
+              "reversal": 196,
+              "nonaligned": 68,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 557,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 6109,
+            "new_events": 272,
+            "reversal_fraction": 0.17705510388437218,
+            "nonalignment_fraction": 0.06028368794326241
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1091,
+              "reversal": 240,
+              "nonaligned": 63,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 607,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 6381,
+            "new_events": 393,
+            "reversal_fraction": 0.21998166819431714,
+            "nonalignment_fraction": 0.05585106382978723
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1087,
+              "reversal": 253,
+              "nonaligned": 57,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 468,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 6774,
+            "new_events": 532,
+            "reversal_fraction": 0.23275068997240111,
+            "nonalignment_fraction": 0.05053191489361702
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1108,
+              "reversal": 202,
+              "nonaligned": 55,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 549,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 7306,
+            "new_events": 288,
+            "reversal_fraction": 0.18231046931407943,
+            "nonalignment_fraction": 0.04875886524822695
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1112,
+              "reversal": 223,
+              "nonaligned": 55,
+              "all_three_positive": 1127,
+              "oriented_attention_internal_opposed": 567,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 1
+            },
+            "before_total": 7594,
+            "new_events": 187,
+            "reversal_fraction": 0.20053956834532374,
+            "nonalignment_fraction": 0.04875886524822695
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1114,
+              "reversal": 171,
+              "nonaligned": 95,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 585,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 7781,
+            "new_events": 317,
+            "reversal_fraction": 0.15350089766606823,
+            "nonalignment_fraction": 0.08421985815602837
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1107,
+              "reversal": 192,
+              "nonaligned": 57,
+              "all_three_positive": 1125,
+              "oriented_attention_internal_opposed": 628,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 3
+            },
+            "before_total": 8098,
+            "new_events": 255,
+            "reversal_fraction": 0.17344173441734417,
+            "nonalignment_fraction": 0.05053191489361702
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1107,
+              "reversal": 206,
+              "nonaligned": 59,
+              "all_three_positive": 1122,
+              "oriented_attention_internal_opposed": 513,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 6
+            },
+            "before_total": 8353,
+            "new_events": 155,
+            "reversal_fraction": 0.1860885275519422,
+            "nonalignment_fraction": 0.05230496453900709
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1109,
+              "reversal": 328,
+              "nonaligned": 52,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 609,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 8508,
+            "new_events": 288,
+            "reversal_fraction": 0.2957619477006312,
+            "nonalignment_fraction": 0.04609929078014184
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1111,
+              "reversal": 201,
+              "nonaligned": 60,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 591,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 8796,
+            "new_events": 265,
+            "reversal_fraction": 0.18091809180918092,
+            "nonalignment_fraction": 0.05319148936170213
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1120,
+              "reversal": 199,
+              "nonaligned": 56,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 523,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 9061,
+            "new_events": 274,
+            "reversal_fraction": 0.17767857142857144,
+            "nonalignment_fraction": 0.04964539007092199
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1118,
+              "reversal": 242,
+              "nonaligned": 48,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 449,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 9335,
+            "new_events": 187,
+            "reversal_fraction": 0.21645796064400716,
+            "nonalignment_fraction": 0.0425531914893617
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1107,
+              "reversal": 216,
+              "nonaligned": 57,
+              "all_three_positive": 1118,
+              "oriented_attention_internal_opposed": 601,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 10
+            },
+            "before_total": 9522,
+            "new_events": 116,
+            "reversal_fraction": 0.1951219512195122,
+            "nonalignment_fraction": 0.05053191489361702
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1112,
+              "reversal": 217,
+              "nonaligned": 82,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 491,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 9638,
+            "new_events": 282,
+            "reversal_fraction": 0.19514388489208634,
+            "nonalignment_fraction": 0.0726950354609929
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1098,
+              "reversal": 160,
+              "nonaligned": 82,
+              "all_three_positive": 1128,
+              "oriented_attention_internal_opposed": 561,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 0
+            },
+            "before_total": 9920,
+            "new_events": 833,
+            "reversal_fraction": 0.14571948998178508,
+            "nonalignment_fraction": 0.0726950354609929
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1112,
+              "reversal": 251,
+              "nonaligned": 66,
+              "all_three_positive": 1125,
+              "oriented_attention_internal_opposed": 660,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 3
+            },
+            "before_total": 10753,
+            "new_events": 192,
+            "reversal_fraction": 0.22571942446043167,
+            "nonalignment_fraction": 0.05851063829787234
+          },
+          {
+            "status": "OBSERVED",
+            "counts": {
+              "pairs": 1128,
+              "stable": 1112,
+              "reversal": 306,
+              "nonaligned": 60,
+              "all_three_positive": 1127,
+              "oriented_attention_internal_opposed": 600,
+              "individual_count": 48,
+              "individual_changed": 48,
+              "zero_incoming_pair": 1
+            },
+            "before_total": 10945,
+            "new_events": 240,
+            "reversal_fraction": 0.2751798561151079,
+            "nonalignment_fraction": 0.05319148936170213
+          }
+        ]
+      }
+    },
+    "limits": [
+      "Observed archived rating-event counts, not viewing decisions, displayed popularity, purchase preferences or actual market shares. Fixed top48 baseline subset, dataset-selected users, cumulative stock only since archive starts.",
+      "Within-user permutation tests timing under exchangeability conditional on user activity and rated items in selected roster; does not model exposure, item release or social information; not a causal social influence test. Weekly intervals and pairs dependent.",
+      "Mask prices are artificial; known-stock coverage tests solver and information loss, not empirical odds rounding. No source identifiers or ratings exported; no race data or betting advice."
+    ]
+  }
+}
