@@ -1,0 +1,38 @@
+name: "Conditional new-arrival support identification"
+on:
+  push:
+    branches: [analysis/market-new-arrival-partial-identification-20261129]
+    paths:
+      - "scripts/ecology_market_new_arrival_boxes.mjs"
+      - "scripts/ecology_market_new_arrival_bounds.py"
+      - "docs/research/MARKET_NEW_ARRIVAL_PARTIAL_ID_PROTOCOL_20261129.md"
+      - ".github/workflows/ecology-market-new-arrival-bounds.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy==2.2.6 scipy==1.15.3
+      - run: node scripts/ecology_market_new_arrival_boxes.mjs tmp/private/new-arrival-boxes.json
+      - run: python scripts/ecology_market_new_arrival_bounds.py tmp/private/new-arrival-boxes.json tmp/market-new-arrival-bounds.json
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+      - if: always()
+        run: rm -rf tmp/private
+      - uses: actions/upload-artifact@v4
+        with:
+          name: market-new-arrival-aggregate-only
+          path: tmp/market-new-arrival-bounds.json
+          if-no-files-found: error
+          retention-days: 14

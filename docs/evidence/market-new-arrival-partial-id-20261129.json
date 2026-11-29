@@ -1,0 +1,700 @@
+{
+  "source_commit": "3699983bf2edc82c722ea363c9e9af59b6efa191",
+  "run_id": 46265229274,
+  "job_id": 141353601792,
+  "artifact_id": 15311930903,
+  "artifact_digest": "sha256:4ce38fe31e76e955c5d8e961b90454d00000a74cabc45f6c400569ee5e8c5975",
+  "verification": "Successful CI verified 20 pinned source blobs, prior PR126 aggregate and 82 numeric PR127 fields, conditional growth bound parity, synthetic oracles and LP primal witness checks; aggregate extracted from job log; upload-log and metadata digests agree, ZIP bytes not independently verified.",
+  "result": {
+    "status": "CONDITIONAL_NEW_ARRIVAL_PARTIAL_IDENTIFICATION",
+    "qa": {
+      "synthetic_oracles": true,
+      "LP_primal_witnesses": true,
+      "PR127_stock_bound_parity": true,
+      "source_blob_integrity": true,
+      "later_share_closure": true
+    },
+    "parent_numeric_parity": 82,
+    "results": {
+      "floor": {
+        "rows": [
+          {
+            "race": 7,
+            "from": "2026-10-12T12:29:00+09:00",
+            "to": "2026-10-12T13:03:00+09:00",
+            "n": 16,
+            "pairs": 120,
+            "conditional_growth_lower": 1.3195876288659796,
+            "individual_arrival_vs_both_stocks": {
+              "positive": 6,
+              "negative": 9,
+              "unresolved": 1
+            },
+            "pair_attention_arrival_vs_both_stocks": {
+              "positive": 60,
+              "negative": 56,
+              "unresolved": 4
+            },
+            "pair_signed_internal_arrival_vs_both_stocks": {
+              "positive": 37,
+              "negative": 81,
+              "unresolved": 2
+            },
+            "new_arrival_pair_signed_rank": {
+              "positive": 39,
+              "negative": 55,
+              "unresolved": 26
+            },
+            "stable_robust_stock_order_pairs": 116,
+            "stable_order_possible_new_rank_inversion": 26,
+            "stable_order_opposed_pair_attention_vs_internal_change": 31,
+            "zero_pair_flow_feasible_in_closure": 0,
+            "pair_relative_bounds_solved": 120,
+            "mean_interval_widths": {
+              "individual_flow": 0.032164136581894,
+              "individual_later": 0.0008124584566474536,
+              "pair_mass_flow": 0.05228817293534152,
+              "pair_mass_later": 0.0016219292444545445,
+              "pair_relative_flow": 0.3352668649861228,
+              "pair_relative_later": 0.005424935407949475
+            },
+            "LP_solves": 753
+          },
+          {
+            "race": 8,
+            "from": "2026-10-12T12:21:00+09:00",
+            "to": "2026-10-12T13:26:00+09:00",
+            "n": 11,
+            "pairs": 55,
+            "conditional_growth_lower": 1.2163742690058479,
+            "individual_arrival_vs_both_stocks": {
+              "positive": 6,
+              "negative": 5,
+              "unresolved": 0
+            },
+            "pair_attention_arrival_vs_both_stocks": {
+              "positive": 26,
+              "negative": 23,
+              "unresolved": 6
+            },
+            "pair_signed_internal_arrival_vs_both_stocks": {
+              "positive": 24,
+              "negative": 28,
+              "unresolved": 3
+            },
+            "new_arrival_pair_signed_rank": {
+              "positive": 15,
+              "negative": 22,
+              "unresolved": 18
+            },
+            "stable_robust_stock_order_pairs": 51,
+            "stable_order_possible_new_rank_inversion": 17,
+            "stable_order_opposed_pair_attention_vs_internal_change": 14,
+            "zero_pair_flow_feasible_in_closure": 0,
+            "pair_relative_bounds_solved": 55,
+            "mean_interval_widths": {
+              "individual_flow": 0.052217002390887564,
+              "individual_later": 0.0013459674160346128,
+              "pair_mass_flow": 0.07729104133650479,
+              "pair_mass_later": 0.002691934832069225,
+              "pair_relative_flow": 0.43140135100440774,
+              "pair_relative_later": 0.009452956225716952
+            },
+            "LP_solves": 353
+          },
+          {
+            "race": 8,
+            "from": "2026-10-12T13:26:00+09:00",
+            "to": "2026-10-12T13:44:00+09:00",
+            "n": 11,
+            "pairs": 55,
+            "conditional_growth_lower": 1.401913875598086,
+            "individual_arrival_vs_both_stocks": {
+              "positive": 5,
+              "negative": 6,
+              "unresolved": 0
+            },
+            "pair_attention_arrival_vs_both_stocks": {
+              "positive": 25,
+              "negative": 27,
+              "unresolved": 3
+            },
+            "pair_signed_internal_arrival_vs_both_stocks": {
+              "positive": 23,
+              "negative": 28,
+              "unresolved": 4
+            },
+            "new_arrival_pair_signed_rank": {
+              "positive": 15,
+              "negative": 30,
+              "unresolved": 10
+            },
+            "stable_robust_stock_order_pairs": 47,
+            "stable_order_possible_new_rank_inversion": 10,
+            "stable_order_opposed_pair_attention_vs_internal_change": 12,
+            "zero_pair_flow_feasible_in_closure": 0,
+            "pair_relative_bounds_solved": 55,
+            "mean_interval_widths": {
+              "individual_flow": 0.047945865421912544,
+              "individual_later": 0.0013431968275651152,
+              "pair_mass_flow": 0.0682463232290892,
+              "pair_mass_later": 0.002496228229465855,
+              "pair_relative_flow": 0.3929711819927032,
+              "pair_relative_later": 0.009013913251824138
+            },
+            "LP_solves": 353
+          },
+          {
+            "race": 9,
+            "from": "2026-10-12T12:32:00+09:00",
+            "to": "2026-10-12T13:26:00+09:00",
+            "n": 12,
+            "pairs": 66,
+            "conditional_growth_lower": 1.1244671781756184,
+            "individual_arrival_vs_both_stocks": {
+              "positive": 4,
+              "negative": 6,
+              "unresolved": 2
+            },
+            "pair_attention_arrival_vs_both_stocks": {
+              "positive": 22,
+              "negative": 26,
+              "unresolved": 18
+            },
+            "pair_signed_internal_arrival_vs_both_stocks": {
+              "positive": 28,
+              "negative": 29,
+              "unresolved": 9
+            },
+            "new_arrival_pair_signed_rank": {
+              "positive": 24,
+              "negative": 26,
+              "unresolved": 16
+            },
+            "stable_robust_stock_order_pairs": 66,
+            "stable_order_possible_new_rank_inversion": 16,
+            "stable_order_opposed_pair_attention_vs_internal_change": 19,
+            "zero_pair_flow_feasible_in_closure": 0,
+            "pair_relative_bounds_solved": 66,
+            "mean_interval_widths": {
+              "individual_flow": 0.047549485301462004,
+              "individual_later": 0.0014891237507534511,
+              "pair_mass_flow": 0.07772319420175908,
+              "pair_mass_later": 0.0028231724094725475,
+              "pair_relative_flow": 0.37789727795552136,
+              "pair_relative_later": 0.007235886773677579
+            },
+            "LP_solves": 421
+          },
+          {
+            "race": 10,
+            "from": "2026-10-12T12:18:00+09:00",
+            "to": "2026-10-12T13:27:00+09:00",
+            "n": 10,
+            "pairs": 45,
+            "conditional_growth_lower": 1.1616161616161618,
+            "individual_arrival_vs_both_stocks": {
+              "positive": 2,
+              "negative": 6,
+              "unresolved": 2
+            },
+            "pair_attention_arrival_vs_both_stocks": {
+              "positive": 14,
+              "negative": 19,
+              "unresolved": 12
+            },
+            "pair_signed_internal_arrival_vs_both_stocks": {
+              "positive": 21,
+              "negative": 19,
+              "unresolved": 5
+            },
+            "new_arrival_pair_signed_rank": {
+              "positive": 17,
+              "negative": 17,
+              "unresolved": 11
+            },
+            "stable_robust_stock_order_pairs": 44,
+            "stable_order_possible_new_rank_inversion": 11,
+            "stable_order_opposed_pair_attention_vs_internal_change": 14,
+            "zero_pair_flow_feasible_in_closure": 0,
+            "pair_relative_bounds_solved": 45,
+            "mean_interval_widths": {
+              "individual_flow": 0.053883522936333306,
+              "individual_later": 0.0021650485194848884,
+              "pair_mass_flow": 0.08226905918622887,
+              "pair_mass_later": 0.0038489751457509306,
+              "pair_relative_flow": 0.39808707641292096,
+              "pair_relative_later": 0.007633104864888329
+            },
+            "LP_solves": 291
+          },
+          {
+            "race": 11,
+            "from": "2026-10-12T12:27:00+09:00",
+            "to": "2026-10-12T13:26:00+09:00",
+            "n": 18,
+            "pairs": 153,
+            "conditional_growth_lower": 1.0757238307349664,
+            "individual_arrival_vs_both_stocks": {
+              "positive": 2,
+              "negative": 10,
+              "unresolved": 6
+            },
+            "pair_attention_arrival_vs_both_stocks": {
+              "positive": 21,
+              "negative": 79,
+              "unresolved": 53
+            },
+            "pair_signed_internal_arrival_vs_both_stocks": {
+              "positive": 51,
+              "negative": 62,
+              "unresolved": 40
+            },
+            "new_arrival_pair_signed_rank": {
+              "positive": 56,
+              "negative": 76,
+              "unresolved": 21
+            },
+            "stable_robust_stock_order_pairs": 151,
+            "stable_order_possible_new_rank_inversion": 21,
+            "stable_order_opposed_pair_attention_vs_internal_change": 41,
+            "zero_pair_flow_feasible_in_closure": 0,
+            "pair_relative_bounds_solved": 153,
+            "mean_interval_widths": {
+              "individual_flow": 0.026017575286767076,
+              "individual_later": 0.000641687205205813,
+              "pair_mass_flow": 0.04603879803877306,
+              "pair_mass_later": 0.0012300590226345242,
+              "pair_relative_flow": 0.2617299337826341,
+              "pair_relative_later": 0.004981084020646508
+            },
+            "LP_solves": 955
+          },
+          {
+            "race": 12,
+            "from": "2026-10-12T12:36:00+09:00",
+            "to": "2026-10-12T13:27:00+09:00",
+            "n": 16,
+            "pairs": 120,
+            "conditional_growth_lower": 1.0818713450292397,
+            "individual_arrival_vs_both_stocks": {
+              "positive": 6,
+              "negative": 7,
+              "unresolved": 3
+            },
+            "pair_attention_arrival_vs_both_stocks": {
+              "positive": 48,
+              "negative": 44,
+              "unresolved": 28
+            },
+            "pair_signed_internal_arrival_vs_both_stocks": {
+              "positive": 36,
+              "negative": 64,
+              "unresolved": 20
+            },
+            "new_arrival_pair_signed_rank": {
+              "positive": 39,
+              "negative": 51,
+              "unresolved": 30
+            },
+            "stable_robust_stock_order_pairs": 117,
+            "stable_order_possible_new_rank_inversion": 29,
+            "stable_order_opposed_pair_attention_vs_internal_change": 30,
+            "zero_pair_flow_feasible_in_closure": 0,
+            "pair_relative_bounds_solved": 120,
+            "mean_interval_widths": {
+              "individual_flow": 0.03686784625800496,
+              "individual_later": 0.0007359203345921114,
+              "pair_mass_flow": 0.05748303974514399,
+              "pair_mass_later": 0.001471840669184222,
+              "pair_relative_flow": 0.4397727833326742,
+              "pair_relative_later": 0.00591143445652007
+            },
+            "LP_solves": 753
+          }
+        ],
+        "totals": {
+          "individual_arrival_vs_both_stocks": {
+            "positive": 31,
+            "negative": 49,
+            "unresolved": 14
+          },
+          "pair_attention_arrival_vs_both_stocks": {
+            "positive": 216,
+            "negative": 274,
+            "unresolved": 124
+          },
+          "pair_signed_internal_arrival_vs_both_stocks": {
+            "positive": 220,
+            "negative": 311,
+            "unresolved": 83
+          },
+          "new_arrival_pair_signed_rank": {
+            "positive": 205,
+            "negative": 277,
+            "unresolved": 132
+          },
+          "n": 94,
+          "pairs": 614,
+          "stable_robust_stock_order_pairs": 592,
+          "stable_order_possible_new_rank_inversion": 130,
+          "stable_order_opposed_pair_attention_vs_internal_change": 161,
+          "zero_pair_flow_feasible_in_closure": 0,
+          "pair_relative_bounds_solved": 614,
+          "LP_solves": 3879,
+          "mean_interval_widths": {
+            "individual_flow": 0.040255837016190094,
+            "individual_later": 0.0011215447578406914,
+            "pair_mass_flow": 0.06034670220422575,
+            "pair_mass_later": 0.0019614554545083775,
+            "pair_relative_flow": 0.3603339833314098,
+            "pair_relative_later": 0.006448218739646117
+          }
+        }
+      },
+      "widened": {
+        "rows": [
+          {
+            "race": 7,
+            "from": "2026-10-12T12:29:00+09:00",
+            "to": "2026-10-12T13:03:00+09:00",
+            "n": 16,
+            "pairs": 120,
+            "conditional_growth_lower": 1.3076923076923077,
+            "individual_arrival_vs_both_stocks": {
+              "positive": 6,
+              "negative": 9,
+              "unresolved": 1
+            },
+            "pair_attention_arrival_vs_both_stocks": {
+              "positive": 54,
+              "negative": 54,
+              "unresolved": 12
+            },
+            "pair_signed_internal_arrival_vs_both_stocks": {
+              "positive": 36,
+              "negative": 80,
+              "unresolved": 4
+            },
+            "new_arrival_pair_signed_rank": {
+              "positive": 37,
+              "negative": 51,
+              "unresolved": 32
+            },
+            "stable_robust_stock_order_pairs": 115,
+            "stable_order_possible_new_rank_inversion": 31,
+            "stable_order_opposed_pair_attention_vs_internal_change": 27,
+            "zero_pair_flow_feasible_in_closure": 0,
+            "pair_relative_bounds_solved": 120,
+            "mean_interval_widths": {
+              "individual_flow": 0.03668458598418889,
+              "individual_later": 0.0016252392957992095,
+              "pair_mass_flow": 0.060984169267726145,
+              "pair_mass_later": 0.003250478591598419,
+              "pair_relative_flow": 0.4058616558477433,
+              "pair_relative_later": 0.010849870815898987
+            },
+            "LP_solves": 753
+          },
+          {
+            "race": 8,
+            "from": "2026-10-12T12:21:00+09:00",
+            "to": "2026-10-12T13:26:00+09:00",
+            "n": 11,
+            "pairs": 55,
+            "conditional_growth_lower": 1.2099125364431487,
+            "individual_arrival_vs_both_stocks": {
+              "positive": 6,
+              "negative": 4,
+              "unresolved": 1
+            },
+            "pair_attention_arrival_vs_both_stocks": {
+              "positive": 22,
+              "negative": 19,
+              "unresolved": 14
+            },
+            "pair_signed_internal_arrival_vs_both_stocks": {
+              "positive": 23,
+              "negative": 26,
+              "unresolved": 6
+            },
+            "new_arrival_pair_signed_rank": {
+              "positive": 14,
+              "negative": 20,
+              "unresolved": 21
+            },
+            "stable_robust_stock_order_pairs": 51,
+            "stable_order_possible_new_rank_inversion": 20,
+            "stable_order_opposed_pair_attention_vs_internal_change": 10,
+            "zero_pair_flow_feasible_in_closure": 0,
+            "pair_relative_bounds_solved": 55,
+            "mean_interval_widths": {
+              "individual_flow": 0.061414595091528995,
+              "individual_later": 0.0026925359491522735,
+              "pair_mass_flow": 0.09816893557939028,
+              "pair_mass_later": 0.005385071898304543,
+              "pair_relative_flow": 0.5419918228989654,
+              "pair_relative_later": 0.01890591245143399
+            },
+            "LP_solves": 353
+          },
+          {
+            "race": 8,
+            "from": "2026-10-12T13:26:00+09:00",
+            "to": "2026-10-12T13:44:00+09:00",
+            "n": 11,
+            "pairs": 55,
+            "conditional_growth_lower": 1.3961813842482096,
+            "individual_arrival_vs_both_stocks": {
+              "positive": 5,
+              "negative": 6,
+              "unresolved": 0
+            },
+            "pair_attention_arrival_vs_both_stocks": {
+              "positive": 23,
+              "negative": 26,
+              "unresolved": 6
+            },
+            "pair_signed_internal_arrival_vs_both_stocks": {
+              "positive": 19,
+              "negative": 28,
+              "unresolved": 8
+            },
+            "new_arrival_pair_signed_rank": {
+              "positive": 15,
+              "negative": 28,
+              "unresolved": 12
+            },
+            "stable_robust_stock_order_pairs": 47,
+            "stable_order_possible_new_rank_inversion": 11,
+            "stable_order_opposed_pair_attention_vs_internal_change": 8,
+            "zero_pair_flow_feasible_in_closure": 0,
+            "pair_relative_bounds_solved": 55,
+            "mean_interval_widths": {
+              "individual_flow": 0.05373464416861115,
+              "individual_later": 0.0028223636664384925,
+              "pair_mass_flow": 0.07996364558372555,
+              "pair_mass_later": 0.005459133592480046,
+              "pair_relative_flow": 0.4518949897574638,
+              "pair_relative_later": 0.01850565090177897
+            },
+            "LP_solves": 353
+          },
+          {
+            "race": 9,
+            "from": "2026-10-12T12:32:00+09:00",
+            "to": "2026-10-12T13:26:00+09:00",
+            "n": 12,
+            "pairs": 66,
+            "conditional_growth_lower": 1.1235619940349382,
+            "individual_arrival_vs_both_stocks": {
+              "positive": 3,
+              "negative": 6,
+              "unresolved": 3
+            },
+            "pair_attention_arrival_vs_both_stocks": {
+              "positive": 18,
+              "negative": 22,
+              "unresolved": 26
+            },
+            "pair_signed_internal_arrival_vs_both_stocks": {
+              "positive": 26,
+              "negative": 25,
+              "unresolved": 15
+            },
+            "new_arrival_pair_signed_rank": {
+              "positive": 24,
+              "negative": 24,
+              "unresolved": 18
+            },
+            "stable_robust_stock_order_pairs": 66,
+            "stable_order_possible_new_rank_inversion": 18,
+            "stable_order_opposed_pair_attention_vs_internal_change": 13,
+            "zero_pair_flow_feasible_in_closure": 0,
+            "pair_relative_bounds_solved": 66,
+            "mean_interval_widths": {
+              "individual_flow": 0.07014678125806909,
+              "individual_later": 0.0029796189150579425,
+              "pair_mass_flow": 0.11891574095636559,
+              "pair_mass_later": 0.0056520911757097815,
+              "pair_relative_flow": 0.5218451606310088,
+              "pair_relative_later": 0.014471773547355196
+            },
+            "LP_solves": 421
+          },
+          {
+            "race": 10,
+            "from": "2026-10-12T12:18:00+09:00",
+            "to": "2026-10-12T13:27:00+09:00",
+            "n": 10,
+            "pairs": 45,
+            "conditional_growth_lower": 1.1507537688442209,
+            "individual_arrival_vs_both_stocks": {
+              "positive": 2,
+              "negative": 6,
+              "unresolved": 2
+            },
+            "pair_attention_arrival_vs_both_stocks": {
+              "positive": 11,
+              "negative": 17,
+              "unresolved": 17
+            },
+            "pair_signed_internal_arrival_vs_both_stocks": {
+              "positive": 19,
+              "negative": 17,
+              "unresolved": 9
+            },
+            "new_arrival_pair_signed_rank": {
+              "positive": 17,
+              "negative": 16,
+              "unresolved": 12
+            },
+            "stable_robust_stock_order_pairs": 44,
+            "stable_order_possible_new_rank_inversion": 12,
+            "stable_order_opposed_pair_attention_vs_internal_change": 8,
+            "zero_pair_flow_feasible_in_closure": 0,
+            "pair_relative_bounds_solved": 45,
+            "mean_interval_widths": {
+              "individual_flow": 0.08212635722880346,
+              "individual_later": 0.004331368679408918,
+              "pair_mass_flow": 0.1290951415892917,
+              "pair_mass_later": 0.007700210985615858,
+              "pair_relative_flow": 0.47401767826933155,
+              "pair_relative_later": 0.015272387871344455
+            },
+            "LP_solves": 291
+          },
+          {
+            "race": 11,
+            "from": "2026-10-12T12:27:00+09:00",
+            "to": "2026-10-12T13:26:00+09:00",
+            "n": 18,
+            "pairs": 153,
+            "conditional_growth_lower": 1.0745687256538674,
+            "individual_arrival_vs_both_stocks": {
+              "positive": 2,
+              "negative": 9,
+              "unresolved": 7
+            },
+            "pair_attention_arrival_vs_both_stocks": {
+              "positive": 14,
+              "negative": 67,
+              "unresolved": 72
+            },
+            "pair_signed_internal_arrival_vs_both_stocks": {
+              "positive": 32,
+              "negative": 45,
+              "unresolved": 76
+            },
+            "new_arrival_pair_signed_rank": {
+              "positive": 49,
+              "negative": 67,
+              "unresolved": 37
+            },
+            "stable_robust_stock_order_pairs": 151,
+            "stable_order_possible_new_rank_inversion": 37,
+            "stable_order_opposed_pair_attention_vs_internal_change": 22,
+            "zero_pair_flow_feasible_in_closure": 0,
+            "pair_relative_bounds_solved": 153,
+            "mean_interval_widths": {
+              "individual_flow": 0.041863072308314354,
+              "individual_later": 0.001293772773006193,
+              "pair_mass_flow": 0.07815818682621781,
+              "pair_mass_later": 0.002563370971901204,
+              "pair_relative_flow": 0.3877339778978477,
+              "pair_relative_later": 0.009997187508868036
+            },
+            "LP_solves": 955
+          },
+          {
+            "race": 12,
+            "from": "2026-10-12T12:36:00+09:00",
+            "to": "2026-10-12T13:27:00+09:00",
+            "n": 16,
+            "pairs": 120,
+            "conditional_growth_lower": 1.0788321167883215,
+            "individual_arrival_vs_both_stocks": {
+              "positive": 5,
+              "negative": 7,
+              "unresolved": 4
+            },
+            "pair_attention_arrival_vs_both_stocks": {
+              "positive": 28,
+              "negative": 36,
+              "unresolved": 56
+            },
+            "pair_signed_internal_arrival_vs_both_stocks": {
+              "positive": 29,
+              "negative": 57,
+              "unresolved": 34
+            },
+            "new_arrival_pair_signed_rank": {
+              "positive": 34,
+              "negative": 45,
+              "unresolved": 41
+            },
+            "stable_robust_stock_order_pairs": 116,
+            "stable_order_possible_new_rank_inversion": 40,
+            "stable_order_opposed_pair_attention_vs_internal_change": 18,
+            "zero_pair_flow_feasible_in_closure": 1,
+            "pair_relative_bounds_solved": 120,
+            "mean_interval_widths": {
+              "individual_flow": 0.05159099333234666,
+              "individual_later": 0.001472108941116823,
+              "pair_mass_flow": 0.08899002073724546,
+              "pair_mass_later": 0.002944217882233647,
+              "pair_relative_flow": 0.6110471956285822,
+              "pair_relative_later": 0.011822868913040225
+            },
+            "LP_solves": 753
+          }
+        ],
+        "totals": {
+          "individual_arrival_vs_both_stocks": {
+            "positive": 29,
+            "negative": 47,
+            "unresolved": 18
+          },
+          "pair_attention_arrival_vs_both_stocks": {
+            "positive": 170,
+            "negative": 241,
+            "unresolved": 203
+          },
+          "pair_signed_internal_arrival_vs_both_stocks": {
+            "positive": 184,
+            "negative": 278,
+            "unresolved": 152
+          },
+          "new_arrival_pair_signed_rank": {
+            "positive": 190,
+            "negative": 251,
+            "unresolved": 173
+          },
+          "n": 94,
+          "pairs": 614,
+          "stable_robust_stock_order_pairs": 590,
+          "stable_order_possible_new_rank_inversion": 169,
+          "stable_order_opposed_pair_attention_vs_internal_change": 106,
+          "zero_pair_flow_feasible_in_closure": 1,
+          "pair_relative_bounds_solved": 614,
+          "LP_solves": 3879,
+          "mean_interval_widths": {
+            "individual_flow": 0.054208629253836516,
+            "individual_later": 0.0022614733111813927,
+            "pair_mass_flow": 0.08698716225344878,
+            "pair_mass_later": 0.003992733142513752,
+            "pair_relative_flow": 0.47522591468306175,
+            "pair_relative_later": 0.01294841848386347
+          }
+        }
+      }
+    },
+    "limits": [
+      "Same one-date archived quotes and seven intervals. No actual vote counts, external news clocks or participants.",
+      "Conditional .8 single-winner floor quote box; widened sensitivity extends both endpoints by .05. Neither is a verified measurement model. No cancellation, refund, revision, exceptional payout or negative cumulative stock assumed.",
+      "Continuous relaxation including h=0 (g tends to infinity). Strict rank inversion possible means existence, not actual or likely. No finite upper stock ratio.",
+      "Signed internal comparison conditional on positive pair flow; when robust change holds, positive pair flow follows from nonzero relative change. Positive/negative pair signs refer to arbitrary fixed numbering, not ability or preference of evaluator.",
+      "All LP bounds are separate marginal extrema; cannot combine extrema across individuals/pairs as a joint feasible composition. Numeric tolerance 1e-8 for strict classifications, no sampling CI, pairs dependent. No raw individual outputs, outcome or betting advice."
+    ]
+  }
+}
