@@ -1,0 +1,27 @@
+name: "Synthetic equal-stock history and memory crossover"
+on:
+  push:
+    branches: [analysis/market-equal-stock-history-memory-20261130]
+    paths:
+      - "scripts/ecology_market_equal_stock_history.mjs"
+      - ".github/workflows/ecology-market-equal-stock-history.yml"
+      - "docs/research/MARKET_EQUAL_STOCK_HISTORY_PROTOCOL_20261130.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node scripts/ecology_market_equal_stock_history.mjs tmp/market-equal-stock-history.json docs/evidence/market-temporal-network-order-summary-20261130.json docs/evidence/market-equal-stock-history-summary-20261130.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: equal-stock-history-aggregate
+          path: tmp/market-equal-stock-history.json
+          if-no-files-found: error
+          retention-days: 14

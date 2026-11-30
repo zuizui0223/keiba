@@ -1,0 +1,22 @@
+{
+  "status": "COMPACT_REPLAY_VERIFIED",
+  "source_commit": "03a2d2dc9a3b6f801f09ab89d8336bd05219df70",
+  "run_id": 46438730498,
+  "job_id": 141917671704,
+  "artifact_id": 15388217404,
+  "artifact_digest": "sha256:ab1f37cef7e15287fc79105772b1809216ace01a9a28ebf376eb469f1140b8a2",
+  "comparison": {
+    "status": "EQUAL_STOCK_HISTORY_REPLAY",
+    "rows": 24,
+    "numeric_values": 9812,
+    "max_abs_diff": 2.7755575615628914e-17,
+    "qa": {
+      "parent_numeric_parity": 192,
+      "exact_stock_only_trace_swap_path_nulls": 2048,
+      "exact_decomposition_checks": 24576,
+      "positive_immediate_news_oracle": 12288,
+      "full_state_probability_invariance": true
+    }
+  },
+  "verification": "Full committed compact aggregate recursively compared (scaled tolerance 1e-8); full result generated in CI, no independently compared complete original JSON. Artifact metadata and upload log digest agree; ZIP bytes not independently extracted."
+}
