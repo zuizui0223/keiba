@@ -1,0 +1,23 @@
+name: "Public network experiment schema audit"
+on:
+  push:
+    branches: [analysis/market-network-experiment-20261201]
+    paths:
+      - "scripts/ecology_market_network_experiment_schema.py"
+      - ".github/workflows/ecology-market-network-experiment-schema.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          umask 077
+          mkdir -p tmp/private
+          curl --fail --location --retry 1 --max-time 60 'https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0237978.s012&type=supplementary' -o tmp/private/source.zip
+          python scripts/ecology_market_network_experiment_schema.py tmp/private/source.zip
+      - if: always()
+        run: rm -rf tmp/private
