@@ -4,8 +4,8 @@ import argparse,json,tempfile,zipfile
 from pathlib import Path
 import numpy as np
 import pandas as pd
-from scipy.sparse import csr_matrix, hstack
-from scipy.sparse.linalg import cg, LinearOperator
+from scipy.sparse import csr_matrix, hstack, diags
+from scipy.sparse.linalg import spsolve
 from ecology_japan_context_representation import load,representation
 from ecology_japan_context_entry_intensity import encode
 from ecology_japan_selection_speed_stability import (
@@ -29,13 +29,13 @@ def add_class(s,path):
 def fit(X,T,p,y):
     mu=float(y.mean()); b=np.asarray(X.T@(y-mu)).ravel()
     def mv(v):return np.asarray(X.T@(X@v)).ravel()+p*v
-    A=LinearOperator((X.shape[1],X.shape[1]),matvec=mv,dtype=float)
-    diag=np.asarray(X.power(2).sum(axis=0)).ravel()+p
-    M=LinearOperator(A.shape,matvec=lambda v:v/diag,dtype=float)
-    c,info=cg(A,b,M=M,rtol=1e-8,atol=0,maxiter=400)
+    # Same strictly convex ridge objective; direct sparse solve avoids the
+    # ill-conditioned iterative stopping rule in the original attempt.
+    normal=(X.T@X).tocsc()+diags(p,format="csc")
+    c=spsolve(normal,b)
     err=float(np.linalg.norm(mv(c)-b)/max(np.linalg.norm(b),1e-12))
-    if info or err>1e-6 or not np.isfinite(c).all():raise ValueError("HOLD_SPEED_RIDGE")
-    return mu+np.asarray(T@c).ravel(),{"columns":int(X.shape[1]),"residual":err}
+    if err>1e-6 or not np.isfinite(c).all():raise ValueError("HOLD_SPEED_RIDGE")
+    return mu+np.asarray(T@c).ravel(),{"columns":int(X.shape[1]),"residual":err,"solver":"sparse_direct"}
 def support(tr,te,keys):
     g=tr.groupby(keys,observed=True).agg(n=("v","size"),r=("raceid","nunique"))
     g=g.loc[g.n.ge(20)&g.r.ge(5)]
@@ -148,6 +148,8 @@ def self_test():
     tr=pd.DataFrame({"h":["a","b","a","b"]});te=pd.DataFrame({"h":["a","b"]})
     X,T,p=encode(tr,te,[(("h",),1.)]);v,d=fit(X,T,p,np.array([2.,0.,2.,0.]))
     assert v[0]>v[1] and np.isclose(v.mean(),1)
+    dense=np.linalg.solve((X.T@X).toarray()+np.diag(p),np.asarray(X.T@np.array([1.,-1.,1.,-1.])).ravel())
+    assert np.allclose(v,1+T@dense,atol=1e-12,rtol=0)
     c=pd.DataFrame({"horse":["a","b"],"n":[3,5],"W":[1,0],"perf":[.5,.5]})
     x=pd.DataFrame({"horse":["a"]*3+["b"]*4,"y":[.4]*7,"evaluation":[0.]*7,"context_key":["c"]*7})
     assert aggregate(x,c,None,True)[1].tolist()==[True,False]
