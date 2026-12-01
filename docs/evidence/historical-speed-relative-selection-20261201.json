@@ -1,0 +1,1375 @@
+{
+  "source_commit": "d00f2653cfdae0b8e268770803c71e5653bf6538",
+  "run_id": 46582966554,
+  "job_id": 142421834893,
+  "artifact_id": 15455494091,
+  "artifact_digest": "sha256:3235daf481460f747abcb1ee74e5bcdaad9947989c8e797b9a7217068f156201",
+  "verification": "Job output and upload-log/metadata digest agree; ZIP bytes not independently extracted.",
+  "result": {
+    "status": "DESCRIPTIVE_HISTORICAL_RACE_SPEED",
+    "source_zip_sha256": "39c429f8dcb864664029d53b046ddc75200bfb8f43bcb1381eb9f2a5288e23ed",
+    "source_csv_sha256": "f3f585bf3ed7822e6a0a8d7d4bc6cb41c08c1026c17b210aaaba12e810c03f4e",
+    "audit": {
+      "rows": 1626811,
+      "date_patterns": {
+        "DDDD-DD-DD": 1626811
+      },
+      "time_patterns": {
+        "D:DD.D": 1612227,
+        "": 14584
+      },
+      "course": {
+        "東京": 240740,
+        "京都": 237133,
+        "中山": 234305,
+        "阪神": 218290,
+        "中京": 149559,
+        "新潟": 143409,
+        "小倉": 135302,
+        "福島": 125527,
+        "札幌": 73195,
+        "函館": 69351
+      },
+      "surface1": {
+        "芝": 847364,
+        "ダート": 779447
+      },
+      "surface2": {
+        "": 1593502,
+        "ダート": 33309
+      },
+      "obstacle": {
+        "": 1572791,
+        "障害": 54020
+      },
+      "going": {
+        "良": 1182014,
+        "稍重": 225383,
+        "重": 131383,
+        "不良": 88031
+      },
+      "age": {
+        "2": 151684,
+        "3": 509956,
+        "4": 502193,
+        "5": 262339,
+        "6": 129870,
+        "7": 51208,
+        "8": 15213,
+        "9": 3492,
+        "10": 684,
+        "11": 134,
+        "12": 23,
+        "13": 9,
+        "14": 4,
+        "15": 2
+      },
+      "parsed_dates": 1626811,
+      "obstacle_surface_cells": [
+        {
+          "obstacle": "",
+          "first": "ダート",
+          "second": "",
+          "rows": 779447
+        },
+        {
+          "obstacle": "",
+          "first": "芝",
+          "second": "",
+          "rows": 793344
+        },
+        {
+          "obstacle": "障害",
+          "first": "芝",
+          "second": "",
+          "rows": 20711
+        },
+        {
+          "obstacle": "障害",
+          "first": "芝",
+          "second": "ダート",
+          "rows": 33309
+        }
+      ],
+      "flat_rows": 1572791,
+      "flat_nonempty_secondary": 0,
+      "flat_unknown_primary": 0,
+      "race_mixed_obstacle_labels": 0,
+      "classified_scope_rows": 1533969,
+      "valid_time_fraction": 0.9999980442890306,
+      "classified_races": 115150,
+      "eligible_races": 111627
+    },
+    "results": {
+      "primary/all": {
+        "turf/short": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            2935,
+            2507
+          ],
+          "matched_contexts": 16,
+          "matched_races": [
+            594,
+            555
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": 0.012034184391590513,
+                "median": 0.014234810673390774,
+                "gap": -0.002200626281800402,
+                "iqr": -0.0012132535561616476
+              },
+              "winner_percent": 1.2106886532864984,
+              "median_percent": 1.4336608039401397,
+              "gap_log_percent": -0.2200626281800402,
+              "iqr_log_percent": -0.12132535561616477
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": 0.011002543405767423,
+                "median": 0.013131972078923464,
+                "gap": -0.002129428673156151,
+                "iqr": -0.0012064272909669941
+              },
+              "winner_percent": 1.1063293985662472,
+              "median_percent": 1.3218575098530594,
+              "gap_log_percent": -0.2129428673156151,
+              "iqr_log_percent": -0.12064272909669942
+            }
+          }
+        },
+        "turf/middle": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            4170,
+            4656
+          ],
+          "matched_contexts": 9,
+          "matched_races": [
+            239,
+            241
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": 0.00559166959100827,
+                "median": 0.005930634732294295,
+                "gap": -0.00033896514128611946,
+                "iqr": 0.00004160720070724647
+              },
+              "winner_percent": 0.5607332155101886,
+              "median_percent": 0.5948255763869441,
+              "gap_log_percent": -0.03389651412861194,
+              "iqr_log_percent": 0.004160720070724646
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": 0.005235265620159303,
+                "median": 0.005505657611772808,
+                "gap": -0.00027039199161360853,
+                "iqr": 0.0001245524206233608
+              },
+              "winner_percent": 0.5248993569247552,
+              "median_percent": 0.5520841597794865,
+              "gap_log_percent": -0.027039199161360855,
+              "iqr_log_percent": 0.012455242062336079
+            }
+          }
+        },
+        "turf/long": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            731,
+            933
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/short": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            4103,
+            3682
+          ],
+          "matched_contexts": 15,
+          "matched_races": [
+            645,
+            585
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": 0.009321095826999552,
+                "median": 0.011591343805044415,
+                "gap": -0.0022702479780447597,
+                "iqr": -0.0009680883094980177
+              },
+              "winner_percent": 0.9364672529680946,
+              "median_percent": 1.1658783751957629,
+              "gap_log_percent": -0.227024797804476,
+              "iqr_log_percent": -0.09680883094980176
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": 0.010073877077407324,
+                "median": 0.012715063397297338,
+                "gap": -0.0026411863198898817,
+                "iqr": -0.0011367758120800794
+              },
+              "winner_percent": 1.0124789394952192,
+              "median_percent": 1.2796243521154953,
+              "gap_log_percent": -0.26411863198898816,
+              "iqr_log_percent": -0.11367758120800794
+            }
+          }
+        },
+        "dirt/middle": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            3980,
+            4104
+          ],
+          "matched_contexts": 28,
+          "matched_races": [
+            1241,
+            1165
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": 0.0044556567906806855,
+                "median": 0.005430593195078611,
+                "gap": -0.0009749364043979192,
+                "iqr": 0.00009318752443704819
+              },
+              "winner_percent": 0.4465597988770558,
+              "median_percent": 0.5445365595162964,
+              "gap_log_percent": -0.09749364043979192,
+              "iqr_log_percent": 0.009318752443704819
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": 0.005300256875299601,
+                "median": 0.006328331329858638,
+                "gap": -0.0010280744545589893,
+                "iqr": 0.00003385260817393762
+              },
+              "winner_percent": 0.531432808613127,
+              "median_percent": 0.6348397524746986,
+              "gap_log_percent": -0.10280744545589893,
+              "iqr_log_percent": 0.0033852608173937622
+            }
+          }
+        },
+        "dirt/long": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            147,
+            285
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        }
+      },
+      "primary/class_matched": {
+        "turf/short": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            2935,
+            2507
+          ],
+          "matched_contexts": 3,
+          "matched_races": [
+            84,
+            70
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": 0.007488527858289906,
+                "median": 0.009988760691054624,
+                "gap": -0.002500232832764972,
+                "iqr": -0.001772613477941147
+              },
+              "winner_percent": 0.7516637004599042,
+              "median_percent": 1.0038814882085443,
+              "gap_log_percent": -0.2500232832764972,
+              "iqr_log_percent": -0.1772613477941147
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": 0.007865788999228534,
+                "median": 0.010346168323356377,
+                "gap": -0.0024803793241281115,
+                "iqr": -0.0016532885162266362
+              },
+              "winner_percent": 0.7896805587497724,
+              "median_percent": 1.0399874982419617,
+              "gap_log_percent": -0.24803793241281116,
+              "iqr_log_percent": -0.16532885162266361
+            }
+          }
+        },
+        "turf/middle": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            4170,
+            4656
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "turf/long": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            731,
+            933
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/short": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            4103,
+            3682
+          ],
+          "matched_contexts": 3,
+          "matched_races": [
+            78,
+            82
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": 0.011570400850513382,
+                "median": 0.015418773014178674,
+                "gap": -0.0038483721636653734,
+                "iqr": -0.0020736877967066497
+              },
+              "winner_percent": 1.1637596849907528,
+              "median_percent": 1.5538255596560737,
+              "gap_log_percent": -0.38483721636653734,
+              "iqr_log_percent": -0.20736877967066497
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": 0.012126561110316451,
+                "median": 0.01564514891618603,
+                "gap": -0.0035185878058696554,
+                "iqr": -0.002112813784469154
+              },
+              "winner_percent": 1.2200385964561677,
+              "median_percent": 1.576817500831963,
+              "gap_log_percent": -0.3518587805869655,
+              "iqr_log_percent": -0.21128137844691539
+            }
+          }
+        },
+        "dirt/middle": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            3980,
+            4104
+          ],
+          "matched_contexts": 6,
+          "matched_races": [
+            215,
+            160
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": 0.005835583015522117,
+                "median": 0.006571102930589119,
+                "gap": -0.0007355199150667655,
+                "iqr": 0.0002131506591722653
+              },
+              "winner_percent": 0.5852643199316298,
+              "median_percent": 0.6592739994612802,
+              "gap_log_percent": -0.07355199150667656,
+              "iqr_log_percent": 0.021315065917226532
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": 0.00555917862078571,
+                "median": 0.006775544066969183,
+                "gap": -0.001216365446183251,
+                "iqr": -0.0001837432904896497
+              },
+              "winner_percent": 0.5574659528002799,
+              "median_percent": 0.6798549995547618,
+              "gap_log_percent": -0.1216365446183251,
+              "iqr_log_percent": -0.01837432904896497
+            }
+          }
+        },
+        "dirt/long": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            147,
+            285
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        }
+      },
+      "primary/age3": {
+        "turf/short": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            775,
+            533
+          ],
+          "matched_contexts": 2,
+          "matched_races": [
+            59,
+            50
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": 0.008082217399496994,
+                "median": 0.011119844893593855,
+                "gap": -0.0030376274940971063,
+                "iqr": -0.0023833793343157822
+              },
+              "winner_percent": 0.8114966688044135,
+              "median_percent": 1.1181900170538661,
+              "gap_log_percent": -0.30376274940971065,
+              "iqr_log_percent": -0.23833793343157822
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": 0.008165915213841895,
+                "median": 0.011220585527884856,
+                "gap": -0.0030546703140432075,
+                "iqr": -0.0023776586039912805
+              },
+              "winner_percent": 0.8199347238548873,
+              "median_percent": 1.1283772407796162,
+              "gap_log_percent": -0.30546703140432074,
+              "iqr_log_percent": -0.23776586039912806
+            }
+          }
+        },
+        "turf/middle": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            1436,
+            1367
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "turf/long": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            196,
+            292
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/short": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            1732,
+            1306
+          ],
+          "matched_contexts": 3,
+          "matched_races": [
+            112,
+            99
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": 0.011572329871563388,
+                "median": 0.01558717387249405,
+                "gap": -0.004014844000930897,
+                "iqr": -0.00234256478653661
+              },
+              "winner_percent": 1.1639548322009043,
+              "median_percent": 1.5709287511011707,
+              "gap_log_percent": -0.40148440009308967,
+              "iqr_log_percent": -0.23425647865366098
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": 0.01122817797414125,
+                "median": 0.01545906504208345,
+                "gap": -0.00423088706794245,
+                "iqr": -0.002337549436242914
+              },
+              "winner_percent": 1.1291450554636053,
+              "median_percent": 1.55791745166412,
+              "gap_log_percent": -0.42308870679424504,
+              "iqr_log_percent": -0.23375494362429142
+            }
+          }
+        },
+        "dirt/middle": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            1698,
+            1594
+          ],
+          "matched_contexts": 9,
+          "matched_races": [
+            255,
+            247
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": 0.010084845902999727,
+                "median": 0.010506325715186924,
+                "gap": -0.0004214798121869561,
+                "iqr": 0.0008340220885474223
+              },
+              "winner_percent": 1.01358693383605,
+              "median_percent": 1.0561710950370047,
+              "gap_log_percent": -0.04214798121869561,
+              "iqr_log_percent": 0.08340220885474224
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": 0.010068349077036553,
+                "median": 0.010684110556495253,
+                "gap": -0.0006157614794585093,
+                "iqr": 0.0008399193163168287
+              },
+              "winner_percent": 1.0119205440175958,
+              "median_percent": 1.0741389475369394,
+              "gap_log_percent": -0.06157614794585093,
+              "iqr_log_percent": 0.08399193163168286
+            }
+          }
+        },
+        "dirt/long": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            8,
+            75
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        }
+      },
+      "early/all": {
+        "turf/short": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            2627,
+            2896
+          ],
+          "matched_contexts": 4,
+          "matched_races": [
+            139,
+            138
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": 0.018507128005697426,
+                "median": 0.018527622754134998,
+                "gap": -0.000020494748437535713,
+                "iqr": -0.0014489848009345179
+              },
+              "winner_percent": 1.8679446296593434,
+              "median_percent": 1.870032408952563,
+              "gap_log_percent": -0.0020494748437535713,
+              "iqr_log_percent": -0.1448984800934518
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": 0.01853758721704802,
+                "median": 0.01877975320413856,
+                "gap": -0.00024216598709048647,
+                "iqr": -0.001206911156287745
+              },
+              "winner_percent": 1.8710474941698314,
+              "median_percent": 1.8957201842648037,
+              "gap_log_percent": -0.024216598709048645,
+              "iqr_log_percent": -0.1206911156287745
+            }
+          }
+        },
+        "turf/middle": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            4787,
+            4097
+          ],
+          "matched_contexts": 8,
+          "matched_races": [
+            296,
+            203
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": 0.004102484079876012,
+                "median": 0.0048173394164438554,
+                "gap": -0.0007148553365678275,
+                "iqr": -0.000492069987813277
+              },
+              "winner_percent": 0.41109107872257616,
+              "median_percent": 0.48289614509043594,
+              "gap_log_percent": -0.07148553365678274,
+              "iqr_log_percent": -0.0492069987813277
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": 0.002030141292801321,
+                "median": 0.0027010632488050704,
+                "gap": -0.0006709219560036993,
+                "iqr": -0.0008377649420860504
+              },
+              "winner_percent": 0.203220342487273,
+              "median_percent": 0.27047144067381873,
+              "gap_log_percent": -0.06709219560036993,
+              "iqr_log_percent": -0.08377649420860504
+            }
+          }
+        },
+        "turf/long": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            740,
+            760
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/short": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            3104,
+            4286
+          ],
+          "matched_contexts": 13,
+          "matched_races": [
+            325,
+            434
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": 0.006389131196838123,
+                "median": 0.005858605572259163,
+                "gap": 0.0005305256245788874,
+                "iqr": 0.0010003627485181464
+              },
+              "winner_percent": 0.6409585233534937,
+              "median_percent": 0.5875800765435628,
+              "gap_log_percent": 0.053052562457888745,
+              "iqr_log_percent": 0.10003627485181464
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": 0.006638273322058121,
+                "median": 0.0062163204163328415,
+                "gap": 0.0004219529057252204,
+                "iqr": 0.0008027940496874592
+              },
+              "winner_percent": 0.6660355493862449,
+              "median_percent": 0.6235681834226597,
+              "gap_log_percent": 0.04219529057252204,
+              "iqr_log_percent": 0.08027940496874593
+            }
+          }
+        },
+        "dirt/middle": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            4050,
+            3869
+          ],
+          "matched_contexts": 17,
+          "matched_races": [
+            556,
+            550
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": -0.0011617963644293355,
+                "median": -0.001462130586365717,
+                "gap": 0.0003003342219363514,
+                "iqr": 0.0006753802242319189
+              },
+              "winner_percent": -0.11611217403170407,
+              "median_percent": -0.1461062194212978,
+              "gap_log_percent": 0.030033422193635136,
+              "iqr_log_percent": 0.06753802242319189
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": -0.0011796824297859235,
+                "median": -0.0013795741189728404,
+                "gap": 0.0001998916891868889,
+                "iqr": 0.0005145904376733211
+              },
+              "winner_percent": -0.1178986878005308,
+              "median_percent": -0.1378622944053686,
+              "gap_log_percent": 0.01998916891868889,
+              "iqr_log_percent": 0.05145904376733211
+            }
+          }
+        },
+        "dirt/long": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            66,
+            132
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        }
+      },
+      "early/class_matched": {
+        "turf/short": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            2627,
+            2896
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "turf/middle": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            4787,
+            4097
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "turf/long": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            740,
+            760
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/short": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            3104,
+            4286
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/middle": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            4050,
+            3869
+          ],
+          "matched_contexts": 1,
+          "matched_races": [
+            24,
+            57
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": 0.0036126996317569215,
+                "median": 0.0025008751733959222,
+                "gap": 0.001111824458361459,
+                "iqr": 0.0009325400278662171
+              },
+              "winner_percent": 0.36192332967586377,
+              "median_percent": 0.25040049702456174,
+              "gap_log_percent": 0.1111824458361459,
+              "iqr_log_percent": 0.09325400278662171
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": 0.0036126996317569215,
+                "median": 0.0025008751733959222,
+                "gap": 0.001111824458361459,
+                "iqr": 0.0009325400278662171
+              },
+              "winner_percent": 0.36192332967586377,
+              "median_percent": 0.25040049702456174,
+              "gap_log_percent": 0.1111824458361459,
+              "iqr_log_percent": 0.09325400278662171
+            }
+          }
+        },
+        "dirt/long": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            66,
+            132
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        }
+      },
+      "long/all": {
+        "turf/short": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            2627,
+            2507
+          ],
+          "matched_contexts": 2,
+          "matched_races": [
+            87,
+            74
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": 0.031059795024477088,
+                "median": 0.03275568785363259,
+                "gap": -0.0016958928291552055,
+                "iqr": 0.00024374453722689204
+              },
+              "winner_percent": 3.154718343152194,
+              "median_percent": 3.3298061133674257,
+              "gap_log_percent": -0.16958928291552056,
+              "iqr_log_percent": 0.024374453722689204
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": 0.031176693427592137,
+                "median": 0.03285996524718634,
+                "gap": -0.0016832718195938943,
+                "iqr": 0.0002951638378660369
+              },
+              "winner_percent": 3.1667776698445755,
+              "median_percent": 3.3405816380373916,
+              "gap_log_percent": -0.16832718195938942,
+              "iqr_log_percent": 0.02951638378660369
+            }
+          }
+        },
+        "turf/middle": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            4787,
+            4656
+          ],
+          "matched_contexts": 3,
+          "matched_races": [
+            85,
+            70
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": 0.022152788089376596,
+                "median": 0.0236255223967321,
+                "gap": -0.0014727343073553563,
+                "iqr": -0.0012008267224192964
+              },
+              "winner_percent": 2.239998307748408,
+              "median_percent": 2.390681591825872,
+              "gap_log_percent": -0.14727343073553562,
+              "iqr_log_percent": -0.12008267224192963
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": 0.02316378870425068,
+                "median": 0.024793071488101285,
+                "gap": -0.001629282783850596,
+                "iqr": -0.0015047766467231056
+              },
+              "winner_percent": 2.3434152774034898,
+              "median_percent": 2.5102975542491173,
+              "gap_log_percent": -0.1629282783850596,
+              "iqr_log_percent": -0.15047766467231055
+            }
+          }
+        },
+        "turf/long": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            740,
+            933
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/short": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            3104,
+            3682
+          ],
+          "matched_contexts": 1,
+          "matched_races": [
+            22,
+            63
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": 0.014734584379497484,
+                "median": 0.021573649768527936,
+                "gap": -0.006839065389030036,
+                "iqr": -0.004784037400141123
+              },
+              "winner_percent": 1.4843673503679817,
+              "median_percent": 2.180804349204244,
+              "gap_log_percent": -0.6839065389030036,
+              "iqr_log_percent": -0.4784037400141123
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": 0.014734584379497484,
+                "median": 0.021573649768527936,
+                "gap": -0.006839065389030036,
+                "iqr": -0.004784037400141123
+              },
+              "winner_percent": 1.4843673503679817,
+              "median_percent": 2.180804349204244,
+              "gap_log_percent": -0.6839065389030036,
+              "iqr_log_percent": -0.4784037400141123
+            }
+          }
+        },
+        "dirt/middle": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            4050,
+            4104
+          ],
+          "matched_contexts": 11,
+          "matched_races": [
+            302,
+            360
+          ],
+          "status": "DESCRIPTIVE",
+          "results": {
+            "equal_context": {
+              "log_changes": {
+                "winner": -0.0010996311127490928,
+                "median": -0.0009280442999579641,
+                "gap": -0.00017158681279115233,
+                "iqr": 0.00121407367765376
+              },
+              "winner_percent": -0.10990267400063523,
+              "median_percent": -0.09276138000312549,
+              "gap_log_percent": -0.017158681279115233,
+              "iqr_log_percent": 0.12140736776537599
+            },
+            "baseline_race": {
+              "log_changes": {
+                "winner": -0.0007645123088868129,
+                "median": -0.0005537526559941763,
+                "gap": -0.00021075965289261232,
+                "iqr": 0.0010773323626673892
+              },
+              "winner_percent": -0.07642201438109353,
+              "median_percent": -0.055359936328888595,
+              "gap_log_percent": -0.02107596528926123,
+              "iqr_log_percent": 0.10773323626673892
+            }
+          }
+        },
+        "dirt/long": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            66,
+            285
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        }
+      },
+      "long/class_matched": {
+        "turf/short": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            2627,
+            2507
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "turf/middle": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            4787,
+            4656
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "turf/long": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            740,
+            933
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/short": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            3104,
+            3682
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/middle": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            4050,
+            4104
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/long": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            66,
+            285
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        }
+      }
+    },
+    "limits": [
+      "Realized race speed, not genetic gain or physiological maximum.",
+      "No control for unobserved environmental change, cohort-age-period confounding, or selection into racing.",
+      "No inferred reproductive success, market causality, or forecasts. Aggregate-only descriptive contrasts."
+    ]
+  }
+}
