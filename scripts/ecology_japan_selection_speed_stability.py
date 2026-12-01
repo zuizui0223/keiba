@@ -19,7 +19,7 @@ def integer(s,lo,hi):
     return v.where(v.between(lo,hi)&v.mod(1).eq(0))
 def fold(s):
     return int(hashlib.sha256(str(s).encode()).hexdigest()[:8],16)%5
-def read_new(path):
+def read_new(path,year_lo=2010,year_hi=2014):
     if sha(path)!=ZIP:raise ValueError("HOLD_ZIP_HASH")
     with tempfile.TemporaryDirectory() as tmp:
         p=Path(tmp)/"source.csv"
@@ -29,7 +29,7 @@ def read_new(path):
     if len(raw)!=1626811:raise ValueError("HOLD_SOURCE_ROWS")
     for k in raw:raw[k]=raw[k].str.strip()
     dt=date_parse(raw["レース日付"])
-    raw=raw.loc[dt.dt.year.between(2010,2014)].copy();dt=dt.loc[raw.index]
+    raw=raw.loc[dt.dt.year.between(year_lo,year_hi)].copy();dt=dt.loc[raw.index]
     obs=raw["障害区分"];flat=obs.eq("")
     surf=raw["芝・ダート区分"].map(SURF)
     if not obs.isin(["","障害"]).all() or (flat&(raw["芝・ダート区分2"].ne("")|surf.isna())).any():
@@ -72,17 +72,17 @@ def read_new(path):
         qa[name+"_supported_rows"]=int(s[name].notna().sum())
     return s,qa
 
-def join_candidates(old,candidates,archive,new):
-    h=old.loc[old.circuit.eq("JRA")&old.horse.isin(candidates.horse)&old.age.between(2,4)].copy()
+def join_candidates(old,candidates,archive,new,age_lo=2,age_hi=4,birth_lo=2008,birth_hi=2010,year_lo=2010,year_hi=2014):
+    h=old.loc[old.circuit.eq("JRA")&old.horse.isin(candidates.horse)&old.age.between(age_lo,age_hi)].copy()
     h["birth"]=h.year-h.age
-    h=h.loc[h.birth.between(2008,2010)].copy()
+    h=h.loc[h.birth.between(birth_lo,birth_hi)].copy()
     cnt=h.groupby("horse",observed=True).size()
     if not np.array_equal(candidates.horse.map(cnt).to_numpy(),candidates.n.to_numpy()):raise ValueError("HOLD_EARLY_DENOMINATOR")
     with zipfile.ZipFile(archive) as z,z.open("2010-2021.csv") as f:
         raw=pd.read_csv(f,usecols=OLD,dtype=str,keep_default_na=False)
     day=pd.to_datetime(raw.date,format="mixed",errors="coerce")
     rno=integer(raw.race_number,1,20)
-    ok=day.dt.year.between(2010,2014)&rno.notna()
+    ok=day.dt.year.between(year_lo,year_hi)&rno.notna()
     raw=raw.loc[ok].copy();day=day.loc[ok];rno=rno.loc[ok]
     course=raw.racecourse.str.strip()
     q=pd.DataFrame({"horse":clean_id(raw.horse_id),"race":day.dt.strftime("%Y-%m-%d")+"|"+course+"|"+rno.astype(int).astype(str),
