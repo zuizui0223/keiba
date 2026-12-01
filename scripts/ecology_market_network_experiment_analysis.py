@@ -169,7 +169,10 @@ def tests():
 def run(path):
     tests();p=read(path);tr,f,audit=panel_stats(p)
     return {"status":"OBSERVED_RANDOMIZED_NETWORK_EXPERIMENT_REANALYSIS","source":{"doi":"10.1371/journal.pone.0237978.s012","archive_sha256":HASH,"csv_sha256":CSV_HASH,"data_rows":2566},"qa":{"source_hashes":True,"unique_rows":True,"baseline_roster_and_multiset":True,"analytic_oracles":True,"past_only_predictors":True},"audit":audit,"paired_trial_summaries":summaries(tr),"copy_prediction":predict(f),"trial_round_aggregates":tr,"limits":["Randomized static network packages (global top4 vs lattice local4), not network switching or actual current display exposure logs; no evidence for causal individual memory.","Observed round states, not cumulative vote stocks. Repeated adopted solutions count as repeated states; cumulative distinct counts are observed lower bounds, not total attempted solutions.","Missing participant-round states retained in coverage, available-case summaries and HHI bounds. Complete-case sensitivity is post-treatment selection. Trial-paired sign p-values assume independent symmetric signs, not exact participant assignment randomization; multiple endpoints exploratory.","Prediction uses retrospective data and complete own prefix; conditioning on prior observed behavior, group BIC and actual group composition (not known to all subjects). LOTO fits overlap; predictive increment not causal memory identification, no independence-based pair-level p-values.","No actual horse market, wagering or race prediction; only anonymous trial-level aggregates."]}
+def json_scalar(x):
+    if isinstance(x,np.generic):return x.item()
+    raise TypeError(type(x).__name__)
 if __name__=="__main__":
-    z=run(Path(sys.argv[1]));out=Path(sys.argv[2]);out.parent.mkdir(parents=True,exist_ok=True);out.write_text(json.dumps(z,indent=2,allow_nan=False)+"\n")
+    z=run(Path(sys.argv[1]));out=Path(sys.argv[2]);out.parent.mkdir(parents=True,exist_ok=True);out.write_text(json.dumps(z,indent=2,allow_nan=False,default=json_scalar)+"\n")
     # Keep logs compact and avoid raw source records.
-    print(json.dumps({k:v for k,v in z.items() if k!="trial_round_aggregates"},separators=(",",":"),allow_nan=False))
+    print(json.dumps({k:v for k,v in z.items() if k!="trial_round_aggregates"},separators=(",",":"),allow_nan=False,default=json_scalar))
