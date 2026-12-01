@@ -23,7 +23,7 @@ def standard_child(a):
     a["child_bin"]=pd.cut(a.n,[0,2,5,10,np.inf],labels=["1-2","3-5","6-10","11+"])
     keys=["birth","sex","child_bin"]
     g=a.groupby(keys,observed=True)
-    n=g.rank.transform("size")
+    n=g["rank"].transform("size")
     keep=n.ge(20)
     for k in ("rank","speed"):
         m=g[k].transform("mean");s=g[k].transform(lambda x:x.std(ddof=0))
@@ -155,7 +155,13 @@ def self_test():
     assert x["status"]=="OBSERVED_CONDITIONAL_CONTINUITY"
     for k in ("rank_rank","speed_speed","speed_residual_speed_residual"):
         assert np.isclose(x["traits"][k]["r"],1)
-    print("Same-family joint rank/speed/residual continuity oracle passed")
+    # Exercise the actual child standardization path, including rank column.
+    child=pd.DataFrame({"horse":[f"c{i}" for i in range(20)],"birth":2014,
+                        "sex":"牝","n":3,"rank":np.arange(20,dtype=float)/20,
+                        "speed":np.arange(20,dtype=float)**2})
+    z=standard_child(child)
+    assert len(z)==20 and np.isclose(z.z_rank.mean(),0.) and np.isclose(z.z_speed.std(ddof=0),1.)
+    print("Same-family joint rank/speed/residual continuity and child standardization oracles passed")
 
 def main():
     p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true")
