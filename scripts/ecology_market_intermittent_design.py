@@ -3,7 +3,7 @@ from collections import Counter
 from pathlib import Path
 from pypdf import PdfReader
 def get(i,h):
-    b=urllib.request.urlopen("https://dataverse.harvard.edu/api/access/datafile/"+str(i)+"?format=original",timeout=60).read()
+    b=urllib.request.urlopen(urllib.request.Request("https://dataverse.harvard.edu/api/access/datafile/"+str(i)+"?format=original",headers={"User-Agent":"ResearchReplication/1.0"}),timeout=60).read()
     if hashlib.sha256(b).hexdigest()!=h:raise ValueError("HOLD_SHA256")
     return b
 doc=get(3201484,"cf1d66d308c0406e21b638733dcddc39e4324240014453609160e467f4459fc3")
