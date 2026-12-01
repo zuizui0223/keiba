@@ -1,0 +1,21 @@
+name: "Intermittent experiment codebook and design gate"
+on:
+  push:
+    branches: [analysis/market-intermittent-network-experiment-20261201]
+    paths:
+      - "scripts/ecology_market_intermittent_design.py"
+      - ".github/workflows/ecology-market-intermittent-design.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pypdf==5.1.0
+      - run: python scripts/ecology_market_intermittent_design.py

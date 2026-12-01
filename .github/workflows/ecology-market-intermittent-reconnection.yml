@@ -1,0 +1,30 @@
+name: "Observed intermittent network reconnection analysis"
+on:
+  push:
+    branches: [analysis/market-intermittent-network-experiment-20261201]
+    paths:
+      - "scripts/ecology_market_intermittent_reconnection.py"
+      - "docs/research/MARKET_INTERMITTENT_RECONNECTION_PROTOCOL_20261201.md"
+      - ".github/workflows/ecology-market-intermittent-reconnection.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  observed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy==2.2.6 scipy==1.15.3
+      - run: python scripts/ecology_market_intermittent_reconnection.py tmp/intermittent-reconnection.json
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: intermittent-reconnection-aggregate
+          path: tmp/intermittent-reconnection.json
+          if-no-files-found: error
+          retention-days: 14
