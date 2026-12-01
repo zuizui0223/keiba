@@ -1,0 +1,1021 @@
+{
+  "source_commit": "4b63e619fdf99ed3f3dde5da70ab89dce7fc3a8a",
+  "run_id": 46546285788,
+  "job_id": 142297765633,
+  "artifact_id": 15439086943,
+  "artifact_digest": "sha256:e8a5a34d1efdd972f03ad2f423c9cec98552c732d89e9ed38388817bfd5b2700",
+  "verification": "Pinned source bytes SHA256, pre-run tour and contrast oracles, full group roster and duplicate gates passed. Complete aggregate JSON extracted from successful job log; upload-log and artifact metadata digest agree; ZIP bytes not independently extracted.",
+  "result": {
+    "status": "OBSERVED_INTERMITTENT_EXPERIMENT_EDGE_REANALYSIS",
+    "source_doi": "10.7910/DVN/TSSQLY",
+    "source_sha256": "6ab6d67ba7b64b4a46760cee3217001830e6888ab1ee8504976596915937f69f",
+    "audit": {
+      "rows": 26214,
+      "groups": 514,
+      "unique_people": 309,
+      "route_status": {
+        "complete": 25422,
+        "incomplete_or_excess": 792
+      },
+      "first_all_order1_groups": 78,
+      "first_groups_people": 234,
+      "repeated_people": 309,
+      "participant_overlap_components": 22,
+      "component_sizes": [
+        35,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        25,
+        25,
+        25,
+        25,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        10,
+        10,
+        9
+      ],
+      "mixed_treatment_components": 22
+    },
+    "panels": {
+      "first_trial": {
+        "treatments": {
+          "soloPlayers 0": {
+            "groups": 11,
+            "diversity_contraction": {
+              "pulse": {
+                "n": 11,
+                "mean": 0.019999999999999997,
+                "sd": 0.04966057631065284
+              },
+              "off": {
+                "n": 11,
+                "mean": 0.0031313131313131268,
+                "sd": 0.025862018395915315
+              },
+              "difference": {
+                "n": 11,
+                "mean": 0.01686868686868687,
+                "sd": 0.06959994710835614
+              },
+              "cycles": 30,
+              "all5_groups": 0
+            },
+            "peer_edge_acquisition": {
+              "pulse": {
+                "n": 11,
+                "mean": 0.18606060606060607,
+                "sd": 0.030353325265243807
+              },
+              "off": {
+                "n": 11,
+                "mean": 0.19085858585858587,
+                "sd": 0.03745397474857496
+              },
+              "difference": {
+                "n": 11,
+                "mean": -0.0047979797979798,
+                "sd": 0.04112182497576953
+              },
+              "cycles": 30,
+              "all5_groups": 0
+            },
+            "previously_unseen_edge_acquisition": {
+              "pulse": {
+                "n": 4,
+                "mean": 0.035555555555555556,
+                "sd": 0.015396007178390021
+              },
+              "off": {
+                "n": 4,
+                "mean": 0.1338888888888889,
+                "sd": 0.04757061028579476
+              },
+              "difference": {
+                "n": 4,
+                "mean": -0.09833333333333333,
+                "sd": 0.055075705472861024
+              },
+              "cycles": 6,
+              "all5_groups": 0
+            },
+            "mean_diversity_bound": [
+              -0.15406060606060606,
+              0.18836363636363637
+            ]
+          },
+          "soloPlayers 1": {
+            "groups": 20,
+            "diversity_contraction": {
+              "pulse": {
+                "n": 20,
+                "mean": 0.020633333333333333,
+                "sd": 0.04855271312621809
+              },
+              "off": {
+                "n": 20,
+                "mean": 0.00032777777777777216,
+                "sd": 0.049717309698843415
+              },
+              "difference": {
+                "n": 20,
+                "mean": 0.020305555555555563,
+                "sd": 0.08656210422719122
+              },
+              "cycles": 58,
+              "all5_groups": 1
+            },
+            "peer_edge_acquisition": {
+              "pulse": {
+                "n": 20,
+                "mean": 0.1783,
+                "sd": 0.06865075895904592
+              },
+              "off": {
+                "n": 20,
+                "mean": 0.15084999999999998,
+                "sd": 0.03768658196280191
+              },
+              "difference": {
+                "n": 20,
+                "mean": 0.027449999999999995,
+                "sd": 0.05143753474367548
+              },
+              "cycles": 58,
+              "all5_groups": 1
+            },
+            "previously_unseen_edge_acquisition": {
+              "pulse": {
+                "n": 6,
+                "mean": 0.027518518518518515,
+                "sd": 0.024115121700920478
+              },
+              "off": {
+                "n": 6,
+                "mean": 0.06698148148148148,
+                "sd": 0.02632844930485565
+              },
+              "difference": {
+                "n": 6,
+                "mean": -0.03946296296296297,
+                "sd": 0.041133352342072965
+              },
+              "cycles": 16,
+              "all5_groups": 1
+            },
+            "mean_diversity_bound": [
+              -0.1236666666666667,
+              0.12966666666666665
+            ]
+          },
+          "fullVisibility 0": {
+            "groups": 8,
+            "diversity_contraction": {
+              "pulse": {
+                "n": 8,
+                "mean": -0.008555555555555565,
+                "sd": 0.08235527629964905
+              },
+              "off": {
+                "n": 8,
+                "mean": 0.009069444444444446,
+                "sd": 0.040421410565426405
+              },
+              "difference": {
+                "n": 8,
+                "mean": -0.017625000000000016,
+                "sd": 0.11417658493973659
+              },
+              "cycles": 27,
+              "all5_groups": 2
+            },
+            "peer_edge_acquisition": {
+              "pulse": {
+                "n": 8,
+                "mean": 0.1388888888888889,
+                "sd": 0.06573861983314024
+              },
+              "off": {
+                "n": 8,
+                "mean": 0.1640416666666667,
+                "sd": 0.049269726530405594
+              },
+              "difference": {
+                "n": 8,
+                "mean": -0.02515277777777778,
+                "sd": 0.0807401811482477
+              },
+              "cycles": 27,
+              "all5_groups": 2
+            },
+            "previously_unseen_edge_acquisition": {
+              "pulse": {
+                "n": 2,
+                "mean": 0.021333333333333336,
+                "sd": 0
+              },
+              "off": {
+                "n": 2,
+                "mean": 0.026666666666666665,
+                "sd": 0.0018856180831641227
+              },
+              "difference": {
+                "n": 2,
+                "mean": -0.005333333333333333,
+                "sd": 0.001885618083164125
+              },
+              "cycles": 10,
+              "all5_groups": 2
+            },
+            "mean_diversity_bound": [
+              -0.13966666666666666,
+              0.14366666666666664
+            ]
+          },
+          "fullVisibility 1": {
+            "groups": 16,
+            "diversity_contraction": {
+              "pulse": {
+                "n": 15,
+                "mean": 0.07068148148148148,
+                "sd": 0.08883400951395637
+              },
+              "off": {
+                "n": 15,
+                "mean": 0.014525925925925921,
+                "sd": 0.056497435859261515
+              },
+              "difference": {
+                "n": 15,
+                "mean": 0.05615555555555555,
+                "sd": 0.11775558940440507
+              },
+              "cycles": 42,
+              "all5_groups": 1
+            },
+            "peer_edge_acquisition": {
+              "pulse": {
+                "n": 15,
+                "mean": 0.10168888888888887,
+                "sd": 0.06997680643722919
+              },
+              "off": {
+                "n": 15,
+                "mean": 0.11057777777777779,
+                "sd": 0.06947629999519928
+              },
+              "difference": {
+                "n": 15,
+                "mean": -0.008888888888888884,
+                "sd": 0.046760581991873176
+              },
+              "cycles": 42,
+              "all5_groups": 1
+            },
+            "previously_unseen_edge_acquisition": {
+              "pulse": {
+                "n": 5,
+                "mean": 0.019200000000000002,
+                "sd": 0.019632173140593026
+              },
+              "off": {
+                "n": 5,
+                "mean": 0.07306666666666667,
+                "sd": 0.07972396823484836
+              },
+              "difference": {
+                "n": 5,
+                "mean": -0.05386666666666666,
+                "sd": 0.08122178142455248
+              },
+              "cycles": 12,
+              "all5_groups": 1
+            },
+            "mean_diversity_bound": [
+              -0.10916666666666668,
+              0.17833333333333332
+            ]
+          },
+          "punctuatedVisibility 0": {
+            "groups": 9,
+            "diversity_contraction": {
+              "pulse": {
+                "n": 8,
+                "mean": 0.042055555555555554,
+                "sd": 0.13045440864028346
+              },
+              "off": {
+                "n": 8,
+                "mean": 0.010986111111111108,
+                "sd": 0.045718463557439346
+              },
+              "difference": {
+                "n": 8,
+                "mean": 0.03106944444444445,
+                "sd": 0.1729753521247486
+              },
+              "cycles": 24,
+              "all5_groups": 1
+            },
+            "peer_edge_acquisition": {
+              "pulse": {
+                "n": 8,
+                "mean": 0.156,
+                "sd": 0.05152653808460382
+              },
+              "off": {
+                "n": 8,
+                "mean": 0.15580555555555556,
+                "sd": 0.06628107404089127
+              },
+              "difference": {
+                "n": 8,
+                "mean": 0.00019444444444444067,
+                "sd": 0.07118524781282172
+              },
+              "cycles": 24,
+              "all5_groups": 1
+            },
+            "previously_unseen_edge_acquisition": {
+              "pulse": {
+                "n": 2,
+                "mean": 0.032,
+                "sd": 0.01131370849898476
+              },
+              "off": {
+                "n": 2,
+                "mean": 0.05066666666666667,
+                "sd": 0.032055507413790166
+              },
+              "difference": {
+                "n": 2,
+                "mean": -0.018666666666666675,
+                "sd": 0.020741798914805404
+              },
+              "cycles": 7,
+              "all5_groups": 1
+            },
+            "mean_diversity_bound": [
+              -0.1342222222222222,
+              0.20651851851851855
+            ]
+          },
+          "punctuatedVisibility 1": {
+            "groups": 14,
+            "diversity_contraction": {
+              "pulse": {
+                "n": 14,
+                "mean": 0.12595238095238098,
+                "sd": 0.08663006803703908
+              },
+              "off": {
+                "n": 14,
+                "mean": -0.03761904761904762,
+                "sd": 0.038106556112777835
+              },
+              "difference": {
+                "n": 14,
+                "mean": 0.16357142857142856,
+                "sd": 0.12113673262381917
+              },
+              "cycles": 40,
+              "all5_groups": 0
+            },
+            "peer_edge_acquisition": {
+              "pulse": {
+                "n": 14,
+                "mean": 0.16007936507936507,
+                "sd": 0.057414148776393205
+              },
+              "off": {
+                "n": 14,
+                "mean": 0.08904761904761904,
+                "sd": 0.031440886944593426
+              },
+              "difference": {
+                "n": 14,
+                "mean": 0.07103174603174603,
+                "sd": 0.03499481520602385
+              },
+              "cycles": 40,
+              "all5_groups": 0
+            },
+            "previously_unseen_edge_acquisition": {
+              "pulse": {
+                "n": 1,
+                "mean": 0.006666666666666667,
+                "sd": null
+              },
+              "off": {
+                "n": 1,
+                "mean": 0.065,
+                "sd": null
+              },
+              "difference": {
+                "n": 1,
+                "mean": -0.058333333333333334,
+                "sd": null
+              },
+              "cycles": 4,
+              "all5_groups": 0
+            },
+            "mean_diversity_bound": [
+              -0.011619047619047628,
+              0.2431428571428572
+            ]
+          }
+        },
+        "contrasts": [
+          {
+            "memory": 0,
+            "comparison": "punctuatedVisibility 0 minus fullVisibility 0",
+            "diversity_contraction": {
+              "difference": 0.04869444444444447,
+              "descriptive_welch95": [
+                -0.11077892668058599,
+                0.20816781556947495
+              ],
+              "df": 12.126580038705733
+            },
+            "peer_edge_acquisition": {
+              "difference": 0.025347222222222222,
+              "descriptive_welch95": [
+                -0.05639600389271739,
+                0.10709044833716183
+              ],
+              "df": 13.78363389376379
+            },
+            "previously_unseen_edge_acquisition": {
+              "difference": -0.013333333333333343,
+              "descriptive_welch95": [
+                -0.19342068029307685,
+                0.16675401362641018
+              ],
+              "df": 1.0165277967490778
+            },
+            "all_declared_group_missing_bounds": [
+              -0.27788888888888885,
+              0.3461851851851852
+            ]
+          },
+          {
+            "memory": 0,
+            "comparison": "punctuatedVisibility 0 minus soloPlayers 0",
+            "diversity_contraction": {
+              "difference": 0.014200757575757589,
+              "descriptive_welch95": [
+                -0.13293810662700578,
+                0.16133962177852096
+              ],
+              "df": 8.66143657648822
+            },
+            "peer_edge_acquisition": {
+              "difference": 0.004992424242424242,
+              "descriptive_welch95": [
+                -0.057210104113429444,
+                0.06719495259827793
+              ],
+              "df": 10.381989867013514
+            },
+            "previously_unseen_edge_acquisition": {
+              "difference": 0.07966666666666665,
+              "descriptive_welch95": [
+                -0.007112286498967793,
+                0.1664456198323011
+              ],
+              "df": 3.9821134361239765
+            },
+            "all_declared_group_missing_bounds": [
+              -0.32258585858585853,
+              0.3605791245791246
+            ]
+          },
+          {
+            "memory": 1,
+            "comparison": "punctuatedVisibility 1 minus fullVisibility 1",
+            "diversity_contraction": {
+              "difference": 0.10741587301587302,
+              "descriptive_welch95": [
+                0.016243996425626323,
+                0.19858774960611972
+              ],
+              "df": 26.733581710493432
+            },
+            "peer_edge_acquisition": {
+              "difference": 0.07992063492063492,
+              "descriptive_welch95": [
+                0.04851770680311062,
+                0.11132356303815921
+              ],
+              "df": 25.82772836981796
+            },
+            "previously_unseen_edge_acquisition": null,
+            "all_declared_group_missing_bounds": [
+              -0.18995238095238096,
+              0.35230952380952385
+            ]
+          },
+          {
+            "memory": 1,
+            "comparison": "punctuatedVisibility 1 minus soloPlayers 1",
+            "diversity_contraction": {
+              "difference": 0.143265873015873,
+              "descriptive_welch95": [
+                0.06504522438502941,
+                0.22148652164671662
+              ],
+              "df": 22.028659149011762
+            },
+            "peer_edge_acquisition": {
+              "difference": 0.04358174603174602,
+              "descriptive_welch95": [
+                0.013384945989212041,
+                0.07377854607428
+              ],
+              "df": 31.99104837913552
+            },
+            "previously_unseen_edge_acquisition": null,
+            "all_declared_group_missing_bounds": [
+              -0.1412857142857143,
+              0.3668095238095239
+            ]
+          }
+        ]
+      },
+      "all_trials": {
+        "treatments": {
+          "soloPlayers 0": {
+            "groups": 59,
+            "diversity_contraction": {
+              "pulse": {
+                "n": 59,
+                "mean": 0.012998116760828626,
+                "sd": 0.042489863021291104
+              },
+              "off": {
+                "n": 59,
+                "mean": 0.006316384180790957,
+                "sd": 0.033506566543220304
+              },
+              "difference": {
+                "n": 59,
+                "mean": 0.00668173258003767,
+                "sd": 0.06509947020292255
+              },
+              "cycles": 198,
+              "all5_groups": 14
+            },
+            "peer_edge_acquisition": {
+              "pulse": {
+                "n": 59,
+                "mean": 0.13063653483992466,
+                "sd": 0.05707114987025569
+              },
+              "off": {
+                "n": 59,
+                "mean": 0.14106214689265537,
+                "sd": 0.056812547073468465
+              },
+              "difference": {
+                "n": 59,
+                "mean": -0.010425612052730697,
+                "sd": 0.040334231292276486
+              },
+              "cycles": 198,
+              "all5_groups": 14
+            },
+            "previously_unseen_edge_acquisition": {
+              "pulse": {
+                "n": 32,
+                "mean": 0.024375,
+                "sd": 0.018313908466773304
+              },
+              "off": {
+                "n": 32,
+                "mean": 0.05763194444444445,
+                "sd": 0.04355598015208888
+              },
+              "difference": {
+                "n": 32,
+                "mean": -0.03325694444444444,
+                "sd": 0.039709041726321975
+              },
+              "cycles": 103,
+              "all5_groups": 14
+            },
+            "mean_diversity_bound": [
+              -0.10379661016949152,
+              0.10524293785310737
+            ]
+          },
+          "soloPlayers 1": {
+            "groups": 113,
+            "diversity_contraction": {
+              "pulse": {
+                "n": 112,
+                "mean": 0.0030753968253968275,
+                "sd": 0.04082880158243327
+              },
+              "off": {
+                "n": 112,
+                "mean": 0.007980158730158728,
+                "sd": 0.029132606412324718
+              },
+              "difference": {
+                "n": 112,
+                "mean": -0.0049047619047619,
+                "sd": 0.06374228443393445
+              },
+              "cycles": 407,
+              "all5_groups": 29
+            },
+            "peer_edge_acquisition": {
+              "pulse": {
+                "n": 112,
+                "mean": 0.11621230158730159,
+                "sd": 0.06144376030907463
+              },
+              "off": {
+                "n": 112,
+                "mean": 0.12068749999999999,
+                "sd": 0.04813090520054982
+              },
+              "difference": {
+                "n": 112,
+                "mean": -0.004475198412698412,
+                "sd": 0.03843109701878511
+              },
+              "cycles": 407,
+              "all5_groups": 29
+            },
+            "previously_unseen_edge_acquisition": {
+              "pulse": {
+                "n": 59,
+                "mean": 0.02160075329566855,
+                "sd": 0.018904603769900104
+              },
+              "off": {
+                "n": 59,
+                "mean": 0.04337099811676083,
+                "sd": 0.02912214708606313
+              },
+              "difference": {
+                "n": 59,
+                "mean": -0.02177024482109228,
+                "sd": 0.029151494790733735
+              },
+              "cycles": 202,
+              "all5_groups": 29
+            },
+            "mean_diversity_bound": [
+              -0.08726843657817109,
+              0.0776283185840708
+            ]
+          },
+          "fullVisibility 0": {
+            "groups": 57,
+            "diversity_contraction": {
+              "pulse": {
+                "n": 57,
+                "mean": -0.0009785575048732952,
+                "sd": 0.08011886957619763
+              },
+              "off": {
+                "n": 57,
+                "mean": 0.0187056530214425,
+                "sd": 0.0364637391531402
+              },
+              "difference": {
+                "n": 57,
+                "mean": -0.01968421052631579,
+                "sd": 0.10820531261402302
+              },
+              "cycles": 202,
+              "all5_groups": 16
+            },
+            "peer_edge_acquisition": {
+              "pulse": {
+                "n": 57,
+                "mean": 0.09483430799220272,
+                "sd": 0.05249328974840304
+              },
+              "off": {
+                "n": 57,
+                "mean": 0.1124795321637427,
+                "sd": 0.04940899905669286
+              },
+              "difference": {
+                "n": 57,
+                "mean": -0.01764522417153996,
+                "sd": 0.04785490930991492
+              },
+              "cycles": 202,
+              "all5_groups": 16
+            },
+            "previously_unseen_edge_acquisition": {
+              "pulse": {
+                "n": 30,
+                "mean": 0.0292,
+                "sd": 0.04047738122463702
+              },
+              "off": {
+                "n": 30,
+                "mean": 0.03466666666666667,
+                "sd": 0.03239500510720945
+              },
+              "difference": {
+                "n": 30,
+                "mean": -0.0054666666666666665,
+                "sd": 0.017194487617472526
+              },
+              "cycles": 113,
+              "all5_groups": 16
+            },
+            "mean_diversity_bound": [
+              -0.09740350877192981,
+              0.06341520467836258
+            ]
+          },
+          "fullVisibility 1": {
+            "groups": 115,
+            "diversity_contraction": {
+              "pulse": {
+                "n": 112,
+                "mean": 0.029509920634920635,
+                "sd": 0.0774342715575587
+              },
+              "off": {
+                "n": 112,
+                "mean": 0.016506944444444442,
+                "sd": 0.04541042528737576
+              },
+              "difference": {
+                "n": 112,
+                "mean": 0.013002976190476192,
+                "sd": 0.11012450003378099
+              },
+              "cycles": 425,
+              "all5_groups": 39
+            },
+            "peer_edge_acquisition": {
+              "pulse": {
+                "n": 112,
+                "mean": 0.07288293650793651,
+                "sd": 0.053994331151767085
+              },
+              "off": {
+                "n": 112,
+                "mean": 0.09222916666666667,
+                "sd": 0.049943291790738975
+              },
+              "difference": {
+                "n": 112,
+                "mean": -0.01934623015873016,
+                "sd": 0.04287124779312728
+              },
+              "cycles": 425,
+              "all5_groups": 39
+            },
+            "previously_unseen_edge_acquisition": {
+              "pulse": {
+                "n": 63,
+                "mean": 0.0148994708994709,
+                "sd": 0.017020026088313715
+              },
+              "off": {
+                "n": 63,
+                "mean": 0.026686067019400354,
+                "sd": 0.03037176094460708
+              },
+              "difference": {
+                "n": 63,
+                "mean": -0.011786596119929453,
+                "sd": 0.03181573604320742
+              },
+              "cycles": 242,
+              "all5_groups": 39
+            },
+            "mean_diversity_bound": [
+              -0.07234782608695652,
+              0.08765217391304347
+            ]
+          },
+          "punctuatedVisibility 0": {
+            "groups": 58,
+            "diversity_contraction": {
+              "pulse": {
+                "n": 57,
+                "mean": 0.05539961013645225,
+                "sd": 0.08357337876556903
+              },
+              "off": {
+                "n": 57,
+                "mean": -0.006600389863547758,
+                "sd": 0.035345827752760746
+              },
+              "difference": {
+                "n": 57,
+                "mean": 0.062000000000000006,
+                "sd": 0.11364499436520764
+              },
+              "cycles": 212,
+              "all5_groups": 18
+            },
+            "peer_edge_acquisition": {
+              "pulse": {
+                "n": 57,
+                "mean": 0.1313918128654971,
+                "sd": 0.05913563947346927
+              },
+              "off": {
+                "n": 57,
+                "mean": 0.11236257309941519,
+                "sd": 0.05871145599040391
+              },
+              "difference": {
+                "n": 57,
+                "mean": 0.01902923976608187,
+                "sd": 0.043341938127734174
+              },
+              "cycles": 212,
+              "all5_groups": 18
+            },
+            "previously_unseen_edge_acquisition": {
+              "pulse": {
+                "n": 30,
+                "mean": 0.018355555555555556,
+                "sd": 0.019907713859056812
+              },
+              "off": {
+                "n": 30,
+                "mean": 0.048192592592592585,
+                "sd": 0.029192902753324052
+              },
+              "difference": {
+                "n": 30,
+                "mean": -0.029837037037037037,
+                "sd": 0.020495266943325947
+              },
+              "cycles": 115,
+              "all5_groups": 18
+            },
+            "mean_diversity_bound": [
+              -0.0018160919540229801,
+              0.15910344827586212
+            ]
+          },
+          "punctuatedVisibility 1": {
+            "groups": 112,
+            "diversity_contraction": {
+              "pulse": {
+                "n": 111,
+                "mean": 0.08088488488488488,
+                "sd": 0.07532525198441628
+              },
+              "off": {
+                "n": 111,
+                "mean": -0.01025825825825826,
+                "sd": 0.03650920017550414
+              },
+              "difference": {
+                "n": 111,
+                "mean": 0.09114314314314313,
+                "sd": 0.10502331245387879
+              },
+              "cycles": 401,
+              "all5_groups": 37
+            },
+            "peer_edge_acquisition": {
+              "pulse": {
+                "n": 111,
+                "mean": 0.11994794794794794,
+                "sd": 0.06425989566406416
+              },
+              "off": {
+                "n": 111,
+                "mean": 0.0826186186186186,
+                "sd": 0.04204518872433042
+              },
+              "difference": {
+                "n": 111,
+                "mean": 0.03732932932932933,
+                "sd": 0.05294439818524892
+              },
+              "cycles": 401,
+              "all5_groups": 37
+            },
+            "previously_unseen_edge_acquisition": {
+              "pulse": {
+                "n": 58,
+                "mean": 0.010229885057471265,
+                "sd": 0.017691112612937394
+              },
+              "off": {
+                "n": 58,
+                "mean": 0.04087164750957855,
+                "sd": 0.033101008452124256
+              },
+              "difference": {
+                "n": 58,
+                "mean": -0.03064176245210728,
+                "sd": 0.0293127182795506
+              },
+              "cycles": 223,
+              "all5_groups": 37
+            },
+            "mean_diversity_bound": [
+              -0.00479761904761905,
+              0.15948809523809523
+            ]
+          }
+        },
+        "contrasts": [
+          {
+            "memory": 0,
+            "comparison": "punctuatedVisibility 0 minus fullVisibility 0",
+            "diversity_contraction": {
+              "difference": 0.0816842105263158
+            },
+            "peer_edge_acquisition": {
+              "difference": 0.03667446393762183
+            },
+            "previously_unseen_edge_acquisition": {
+              "difference": -0.024370370370370376
+            },
+            "all_declared_group_missing_bounds": [
+              -0.06523129663238555,
+              0.2565069570477919
+            ]
+          },
+          {
+            "memory": 0,
+            "comparison": "punctuatedVisibility 0 minus soloPlayers 0",
+            "diversity_contraction": {
+              "difference": 0.05531826741996233
+            },
+            "peer_edge_acquisition": {
+              "difference": 0.029454851818812564
+            },
+            "previously_unseen_edge_acquisition": {
+              "difference": 0.0034199074074074062
+            },
+            "all_declared_group_missing_bounds": [
+              -0.10705902980713035,
+              0.26290005844535363
+            ]
+          },
+          {
+            "memory": 1,
+            "comparison": "punctuatedVisibility 1 minus fullVisibility 1",
+            "diversity_contraction": {
+              "difference": 0.07814016695266697
+            },
+            "peer_edge_acquisition": {
+              "difference": 0.056675559488059496
+            },
+            "previously_unseen_edge_acquisition": {
+              "difference": -0.018855166332177827
+            },
+            "all_declared_group_missing_bounds": [
+              -0.09244979296066252,
+              0.23183592132505176
+            ]
+          },
+          {
+            "memory": 1,
+            "comparison": "punctuatedVisibility 1 minus soloPlayers 1",
+            "diversity_contraction": {
+              "difference": 0.09604790504790506
+            },
+            "peer_edge_acquisition": {
+              "difference": 0.041804527742027746
+            },
+            "previously_unseen_edge_acquisition": {
+              "difference": -0.008871517631015
+            },
+            "all_declared_group_missing_bounds": [
+              -0.08242593763168984,
+              0.24675653181626633
+            ]
+          }
+        ]
+      }
+    },
+    "limits": [
+      "Round-state routes, not actual observed cognitive memory or cumulative vote stocks. Peer-compatible acquisition does not prove copying, unseen edges do not prove independent invention.",
+      "Exposure windows fixed by documented assignment. Contrast intermittent pulse versus adjacent off transitions and same rounds in controls; does not isolate order at equal total exposure or state. Own recall availability manipulated, not memory content.",
+      "Complete-route cycle eligibility post-treatment, possible missingness bias; conservative bounds for all declared groups over all cycles. First trial triads disjoint by participant, session clustering unknown; Welch intervals descriptive conditional on treating triads independent. All-trial means descriptive only due repeated persons, no participant-level inference.",
+      "Codebook optimum score not used here. No real market data, actual wagering or causal extrapolation to animals."
+    ]
+  }
+}
