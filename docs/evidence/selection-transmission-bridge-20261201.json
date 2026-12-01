@@ -1,0 +1,168 @@
+{
+  "source_commit": "0054b5a75ea8c779b8471f42a86df395abaabbb3",
+  "run_id": 46636256052,
+  "job_id": 142603416177,
+  "artifact_id": 15480364083,
+  "artifact_digest": "sha256:27f17841ecd5951f3f3c440328e1369b005bdcd04897fd8155430447c20ecc23",
+  "verification": "Successful job output and upload-log/metadata digest agree; ZIP not independently extracted.",
+  "result": {
+    "status": "PARENT_OFFSPRING_CONTINUITY_DIAGNOSTIC",
+    "source_sha256": "c72d280ce82b583686caca6773fd1a7589917f9b10b96a25f8d4e96f9b7a4a8f",
+    "PR143_parity": true,
+    "results": {
+      "1": {
+        "child_reference": {
+          "all_age_2_3_JRA_horses": 58013,
+          "eligible_before_reference": 22943,
+          "reference_supported_children": 22749,
+          "reference_cells": 42
+        },
+        "sex": {
+          "male": {
+            "status": "OBSERVED_CONDITIONAL_CONTINUITY",
+            "qa": {
+              "all_candidates": 5846,
+              "all_observed_positive": 37,
+              "all_W": 2726,
+              "JRA_eligible_child_links": 2237,
+              "birth_disagreement": 0,
+              "parents_with_eligible_children": 35,
+              "supported_parents": 35,
+              "supported_cells": 6,
+              "supported_children": 2237
+            },
+            "equal_parent_within_cell_correlation": 0.3422472466137816,
+            "child_count_weighted_product": 0.8237252384227756,
+            "null_95": [
+              -0.3783823138461898,
+              0.39193878186831627
+            ],
+            "null_mean": 0.0055307722956603154,
+            "p_positive": 0.042,
+            "p_two_sided": 0.08,
+            "cohorts": {
+              "2008": 0.25629753621615936,
+              "2009": 0.2958798681205081,
+              "2010": 0.5630584383731465
+            },
+            "leave_one_parent_fixed_standardization_range": [
+              0.23128579061346666,
+              0.3888982448891447
+            ]
+          },
+          "female": {
+            "status": "OBSERVED_CONDITIONAL_CONTINUITY",
+            "qa": {
+              "all_candidates": 4981,
+              "all_observed_positive": 1863,
+              "all_W": 3460,
+              "JRA_eligible_child_links": 2636,
+              "birth_disagreement": 0,
+              "parents_with_eligible_children": 1604,
+              "supported_parents": 1604,
+              "supported_cells": 9,
+              "supported_children": 2636
+            },
+            "equal_parent_within_cell_correlation": 0.2160171750138446,
+            "child_count_weighted_product": 0.232307874565743,
+            "null_95": [
+              -0.0466661318058711,
+              0.04483100331816127
+            ],
+            "null_mean": -0.0006033251730875396,
+            "p_positive": 0.001,
+            "p_two_sided": 0.001,
+            "cohorts": {
+              "2008": 0.20549781107546872,
+              "2009": 0.16048206627864184,
+              "2010": 0.28406984664044677
+            },
+            "leave_one_parent_fixed_standardization_range": [
+              0.21133344479663488,
+              0.21924922311925238
+            ]
+          }
+        }
+      },
+      "3": {
+        "child_reference": {
+          "all_age_2_3_JRA_horses": 58013,
+          "eligible_before_reference": 19059,
+          "reference_supported_children": 18924,
+          "reference_cells": 31
+        },
+        "sex": {
+          "male": {
+            "status": "OBSERVED_CONDITIONAL_CONTINUITY",
+            "qa": {
+              "all_candidates": 5846,
+              "all_observed_positive": 37,
+              "all_W": 2726,
+              "JRA_eligible_child_links": 1894,
+              "birth_disagreement": 0,
+              "parents_with_eligible_children": 33,
+              "supported_parents": 33,
+              "supported_cells": 6,
+              "supported_children": 1894
+            },
+            "equal_parent_within_cell_correlation": 0.34384725230026747,
+            "child_count_weighted_product": 0.8452228831892632,
+            "null_95": [
+              -0.40357955584497573,
+              0.38709696939728766
+            ],
+            "null_mean": 0.0023101321648079276,
+            "p_positive": 0.046,
+            "p_two_sided": 0.104,
+            "cohorts": {
+              "2008": 0.455338221584603,
+              "2009": 0.13876773446969418,
+              "2010": 0.5494363257378094
+            },
+            "leave_one_parent_fixed_standardization_range": [
+              0.25305257228856654,
+              0.38584247893465085
+            ]
+          },
+          "female": {
+            "status": "OBSERVED_CONDITIONAL_CONTINUITY",
+            "qa": {
+              "all_candidates": 4981,
+              "all_observed_positive": 1863,
+              "all_W": 3460,
+              "JRA_eligible_child_links": 2201,
+              "birth_disagreement": 0,
+              "parents_with_eligible_children": 1443,
+              "supported_parents": 1443,
+              "supported_cells": 9,
+              "supported_children": 2201
+            },
+            "equal_parent_within_cell_correlation": 0.19517189107659508,
+            "child_count_weighted_product": 0.21683198408626855,
+            "null_95": [
+              -0.04936652155007936,
+              0.05168381234386079
+            ],
+            "null_mean": 0.0012608886225192217,
+            "p_positive": 0.001,
+            "p_two_sided": 0.001,
+            "cohorts": {
+              "2008": 0.19388443745837805,
+              "2009": 0.13771464027402433,
+              "2010": 0.2572033450136316
+            },
+            "leave_one_parent_fixed_standardization_range": [
+              0.19189561681696338,
+              0.19872233041550647
+            ]
+          }
+        }
+      }
+    },
+    "limits": [
+      "Relative-rank continuity conditional on observed JRA racing, not absolute-speed change.",
+      "Selection into represented parents and JRA children, shared management and assortative mating remain.",
+      "Conditional parent-label permutation is not genetic drift or a heritability estimate. No genetic or reproductive causal claim."
+    ]
+  }
+}
