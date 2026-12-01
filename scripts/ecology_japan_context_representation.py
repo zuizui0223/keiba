@@ -60,7 +60,7 @@ def sequence_candidates(t,axis,strict):
     use=(lev[0].ne(lev[1])&lev[1].eq(lev[2])&lev[0].eq(lev[3]))
     use &= dates[0].lt(dates[1])&dates[1].lt(dates[2])&dates[2].lt(dates[3])
     use &= (dates[1]-dates[0]).dt.days.le(90)&(dates[3]-dates[2]).dt.days.le(90)&(dates[3]-dates[0]).dt.days.le(365)
-    lo=lev[0].lt(lev[1]);sgn=np.where(lo,1.,-1.)
+    lo=lev[0].lt(lev[1].fillna(''));sgn=np.where(lo,1.,-1.)
     out=d.loc[use,["horse"]+fixed].copy()
     out["lo"]=np.where(lo,lev[0],lev[1])[use]
     out["hi"]=np.where(lo,lev[1],lev[0])[use]
