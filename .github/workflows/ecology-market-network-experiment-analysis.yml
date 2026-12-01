@@ -1,0 +1,37 @@
+name: "Observed network experiment reanalysis"
+on:
+  push:
+    branches: [analysis/market-network-experiment-20261201]
+    paths:
+      - "scripts/ecology_market_network_experiment_analysis.py"
+      - "docs/research/MARKET_NETWORK_EXPERIMENT_PROTOCOL_20261201.md"
+      - ".github/workflows/ecology-market-network-experiment-analysis.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  observed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy==2.2.6 scipy==1.15.3 scikit-learn==1.6.1
+      - run: |
+          umask 077
+          mkdir -p tmp/private
+          curl --fail --location --retry 1 --max-time 60 'https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0237978.s012&type=supplementary' -o tmp/private/source.zip
+          python scripts/ecology_market_network_experiment_analysis.py tmp/private/source.zip tmp/market-network-experiment.json
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+      - if: always()
+        run: rm -rf tmp/private
+      - uses: actions/upload-artifact@v4
+        with:
+          name: observed-network-experiment-aggregate
+          path: tmp/market-network-experiment.json
+          if-no-files-found: error
+          retention-days: 14
