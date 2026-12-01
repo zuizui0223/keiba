@@ -33,7 +33,7 @@ def audit_csv(p):
         try:
             # Incremental decoding avoids a split multibyte character at chunk end.
             import codecs
-            sample=codecs.getincrementaldecoder(enc)()(first,final=False)
+            sample=codecs.getincrementaldecoder(enc)().decode(first,final=False)
             cols=next(csv.reader(io.StringIO(sample)))
             if len(cols)>=5 and len(set(cols))==len(cols):
                 chosen=enc;break
