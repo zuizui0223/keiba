@@ -103,7 +103,7 @@ def unique_profile(t,k,cols):
     count=q.groupby(k,observed=True).size()
     return q.loc[q[k].isin(count.index[count.eq(1)])].copy()
 
-def representation(t):
+def representation(t, candidate_hook=None):
     d=t.copy()
     d["birth"]=d.year-d.age
     birth_ok=d.age.between(2,30)&d.age.mod(1).eq(0)
@@ -157,6 +157,7 @@ def representation(t):
         count=q.groupby("parent",observed=True).horse.nunique()
         ix=s.sex.eq(sex);s.loc[ix,"W"]=s.loc[ix,"horse"].map(count).fillna(0).astype(int)
     s["perf"]=1-s.mean_rank;s["bin"]=pd.cut(s.n,[2,5,10,np.inf],labels=["3-5","6-10","11+"])
+    if candidate_hook is not None: candidate_hook(s.copy())
     out={}
     for sex in ("male","female"):
         a=s.loc[s.sex.eq(sex)].copy()
