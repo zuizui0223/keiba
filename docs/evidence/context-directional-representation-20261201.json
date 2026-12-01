@@ -1,0 +1,261 @@
+{
+  "source_commit": "ec1dc558b67e7d7022f6f59b4394a91a2138d782",
+  "run_id": 46584096950,
+  "job_id": 142425614227,
+  "artifact_id": 15456511551,
+  "artifact_digest": "sha256:551dd8f8e5730534857c53f87798548ac7e803ad955db383dfc2975946d6d3a5",
+  "verification": "Successful job output; upload digest and artifact metadata agree, ZIP not independently extracted.",
+  "result": {
+    "source_sha256": "c72d280ce82b583686caca6773fd1a7589917f9b10b96a25f8d4e96f9b7a4a8f",
+    "status": "RESEARCH_DIAGNOSTICS",
+    "JRA_starts": 550062,
+    "JRA_horses": 62199,
+    "switch": {
+      "course": {
+        "main": {
+          "status": "HOLD_SWITCH_SUPPORT",
+          "qa": {
+            "source_rows": 550062,
+            "complete_control_rows": 550062,
+            "candidate_sequences": 1094,
+            "selected_horses": 987,
+            "first_order_low_to_high": 466,
+            "train_horses": 456,
+            "test_horses": 531,
+            "supported_train": 0,
+            "supported_test": 0,
+            "supported_train_cells": 0,
+            "supported_test_cells": 0
+          }
+        },
+        "strict": {
+          "status": "HOLD_SWITCH_SUPPORT",
+          "qa": {
+            "source_rows": 550062,
+            "complete_control_rows": 550062,
+            "candidate_sequences": 187,
+            "selected_horses": 177,
+            "first_order_low_to_high": 73,
+            "train_horses": 83,
+            "test_horses": 94,
+            "supported_train": 0,
+            "supported_test": 0,
+            "supported_train_cells": 0,
+            "supported_test_cells": 0
+          }
+        }
+      },
+      "weather": {
+        "main": {
+          "status": "HOLD_SWITCH_SUPPORT",
+          "qa": {
+            "source_rows": 550062,
+            "complete_control_rows": 550062,
+            "candidate_sequences": 197,
+            "selected_horses": 189,
+            "first_order_low_to_high": 88,
+            "train_horses": 108,
+            "test_horses": 81,
+            "supported_train": 0,
+            "supported_test": 0,
+            "supported_train_cells": 0,
+            "supported_test_cells": 0
+          }
+        },
+        "strict": {
+          "status": "HOLD_SWITCH_SUPPORT",
+          "qa": {
+            "source_rows": 550062,
+            "complete_control_rows": 550062,
+            "candidate_sequences": 34,
+            "selected_horses": 33,
+            "first_order_low_to_high": 20,
+            "train_horses": 15,
+            "test_horses": 18,
+            "supported_train": 0,
+            "supported_test": 0,
+            "supported_train_cells": 0,
+            "supported_test_cells": 0
+          }
+        }
+      },
+      "rider": {
+        "main": {
+          "status": "HOLD_SWITCH_SUPPORT",
+          "qa": {
+            "source_rows": 550062,
+            "complete_control_rows": 550062,
+            "candidate_sequences": 31,
+            "selected_horses": 31,
+            "first_order_low_to_high": 17,
+            "train_horses": 18,
+            "test_horses": 13,
+            "supported_train": 0,
+            "supported_test": 0,
+            "supported_train_cells": 0,
+            "supported_test_cells": 0
+          }
+        },
+        "strict": {
+          "status": "HOLD_SWITCH_SUPPORT",
+          "qa": {
+            "source_rows": 550062,
+            "complete_control_rows": 550062,
+            "candidate_sequences": 10,
+            "selected_horses": 10,
+            "first_order_low_to_high": 7,
+            "train_horses": 8,
+            "test_horses": 2,
+            "supported_train": 0,
+            "supported_test": 0,
+            "supported_train_cells": 0,
+            "supported_test_cells": 0
+          }
+        }
+      }
+    },
+    "representation": {
+      "status": "OBSERVED_REPRESENTATION_DIAGNOSTIC",
+      "qa": {
+        "consistent_unique_name_birth_horses": 89226,
+        "ambiguous_names": 868,
+        "sex_labels": {
+          "牡": 1034866,
+          "牝": 962003,
+          "セン": 95967
+        },
+        "sire": {
+          "observed_nonblank_child_parent_name_rows": 90962,
+          "ambiguous_child_roles": 0,
+          "comparable_name_id_links": 17289,
+          "exact_agreement": 17289,
+          "verified_link_rows": 16844,
+          "self_links": 0,
+          "parent_birth_not_earlier": 0
+        },
+        "dam": {
+          "observed_nonblank_child_parent_name_rows": 90962,
+          "ambiguous_child_roles": 0,
+          "comparable_name_id_links": 20368,
+          "exact_agreement": 20368,
+          "verified_link_rows": 19890,
+          "self_links": 0,
+          "parent_birth_not_earlier": 0
+        },
+        "candidate_before_gates": 13665,
+        "excluded_link_conflict_parent_ids": 0
+      },
+      "results": {
+        "male": {
+          "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+          "qa": {
+            "candidates": 5846,
+            "positive": 37,
+            "observed_children_links": 2726,
+            "by_birth": [
+              {
+                "birth": 2008,
+                "candidates": 1945,
+                "positive": 13,
+                "child_links": 889
+              },
+              {
+                "birth": 2009,
+                "candidates": 2028,
+                "positive": 15,
+                "child_links": 1072
+              },
+              {
+                "birth": 2010,
+                "candidates": 1873,
+                "positive": 9,
+                "child_links": 765
+              }
+            ],
+            "supported_candidates": 4102,
+            "supported_cells": 6
+          },
+          "standardized_differential": 1.8707151471417847,
+          "null_mean": 0.004598638601120476,
+          "null_95": [
+            -0.5206901972926408,
+            0.5566233680857737
+          ],
+          "p_positive": 0.001,
+          "p_two_sided": 0.001,
+          "raw_cohort_sensitivity": [
+            {
+              "birth": 2008,
+              "raw_weighted_difference": 0.3906847919909169
+            },
+            {
+              "birth": 2009,
+              "raw_weighted_difference": 0.3737960382735206
+            },
+            {
+              "birth": 2010,
+              "raw_weighted_difference": 0.3593555947184747
+            }
+          ]
+        },
+        "female": {
+          "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+          "qa": {
+            "candidates": 4981,
+            "positive": 1863,
+            "observed_children_links": 3460,
+            "by_birth": [
+              {
+                "birth": 2008,
+                "candidates": 1656,
+                "positive": 598,
+                "child_links": 1103
+              },
+              {
+                "birth": 2009,
+                "candidates": 1679,
+                "positive": 638,
+                "child_links": 1188
+              },
+              {
+                "birth": 2010,
+                "candidates": 1646,
+                "positive": 627,
+                "child_links": 1169
+              }
+            ],
+            "supported_candidates": 4981,
+            "supported_cells": 9
+          },
+          "standardized_differential": 0.3175459337472189,
+          "null_mean": 0.0008801261948030081,
+          "null_95": [
+            -0.04221106536476549,
+            0.045106449413812824
+          ],
+          "p_positive": 0.001,
+          "p_two_sided": 0.001,
+          "raw_cohort_sensitivity": [
+            {
+              "birth": 2008,
+              "raw_weighted_difference": 0.08193712973882822
+            },
+            {
+              "birth": 2009,
+              "raw_weighted_difference": 0.07967377112751123
+            },
+            {
+              "birth": 2010,
+              "raw_weighted_difference": 0.06865985406370995
+            }
+          ]
+        }
+      }
+    },
+    "limits": [
+      "Nonrandom context assignment, relative rank not absolute speed, repeated response not causal interaction.",
+      "Observed racing offspring representation not fertility or genetic fitness; permutation not genetic drift.",
+      "No actual causal evolutionary response or market link; aggregate research only."
+    ]
+  }
+}
