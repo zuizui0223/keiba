@@ -1,0 +1,312 @@
+{
+  "source_commit": "2c441a13cb556b4c53afd6545a654c2042a3fd4f",
+  "run_id": 46642034189,
+  "job_id": 142623383782,
+  "artifact_id": 15484274892,
+  "artifact_digest": "sha256:f6507d1ee7c15d9706042447cd27d9b262bbb59e42eb4b076975ded9df817aed",
+  "verification": "Successful job output and upload-log/metadata digest agree; ZIP not independently extracted.",
+  "result": {
+    "status": "CONDITIONAL_NEUTRAL_TRANSMISSION",
+    "source_sha256": "c72d280ce82b583686caca6773fd1a7589917f9b10b96a25f8d4e96f9b7a4a8f",
+    "PR143_parity": true,
+    "founder_allele_probability": 0.5,
+    "source_group_audit": {
+      "sire": {
+        "candidate_missing_or_conflicting": 0,
+        "relevant_parent_ids": 432,
+        "parent_id_name_conflicts": 0,
+        "candidate_parent_overlap": 0
+      },
+      "dam": {
+        "candidate_missing_or_conflicting": 0,
+        "relevant_parent_ids": 7308,
+        "parent_id_name_conflicts": 0,
+        "candidate_parent_overlap": 0
+      },
+      "cross_role_id_overlap": 0
+    },
+    "results": {
+      "male": {
+        "candidates": 5846,
+        "observed_positive": 37,
+        "observed_child_links": 2726,
+        "cells": 9,
+        "positive_total_cells": 6,
+        "inverse_hhi_observed": 13.935967593721283,
+        "models": {
+          "unrelated": {
+            "status": "SYNTHETIC_CONDITIONAL_TRANSMISSION",
+            "observed": {
+              "representation_variance": 0.008932417810501102,
+              "segregation_variance": 0.000045854732208363906,
+              "total_variance": 0.008978272542709465,
+              "sd": 0.09475374685314278,
+              "candidate_delta_square": 0.07145934248400881
+            },
+            "fixed_balanced": {
+              "representation_variance": 0.000011569739508429,
+              "segregation_variance": 0.000045854732208363906,
+              "total_variance": 0.0000574244717167929,
+              "sd": 0.007577893620049895,
+              "candidate_delta_square": 0.000092557916067432
+            },
+            "observed_to_balanced_variance": 156.34924056399996,
+            "observed_representation_fraction": 0.9948926999052176,
+            "conditional_allocation_null": {
+              "draws": 999,
+              "observed_representation_variance": 0.008932417810501102,
+              "permuted_representation_mean": 0.008932417810501102,
+              "permuted_representation_central_95": [
+                0.008932417810501098,
+                0.008932417810501109
+              ],
+              "positive_tail": 1,
+              "two_sided_about_null_median": 1,
+              "random_balanced_total_variance_mean": 0.00005742447171679291,
+              "random_balanced_total_variance_central_95": [
+                0.0000574244717167929,
+                0.0000574244717167929
+              ],
+              "observed_to_random_balanced_variance": 156.34924056399993
+            },
+            "simulation": {
+              "observed": {
+                "replicates": 8192,
+                "mean": 0.0003672330522195153,
+                "sd": 0.09450996482592347,
+                "central_95": [
+                  -0.1810044834781269,
+                  0.18587211253250038
+                ],
+                "variance_ratio_to_exact": 0.9948610279881025,
+                "mean_abs_mc_se": 0.35078445693073845
+              },
+              "balanced": {
+                "replicates": 8192,
+                "mean": 0.00007164019352087262,
+                "sd": 0.007647099095890349,
+                "central_95": [
+                  -0.014961624505046038,
+                  0.014933973946936116
+                ],
+                "variance_ratio_to_exact": 1.0183484990644844,
+                "mean_abs_mc_se": 0.8556639160639713
+              }
+            }
+          },
+          "one_level_source_groups": {
+            "status": "SYNTHETIC_CONDITIONAL_TRANSMISSION",
+            "observed": {
+              "representation_variance": 0.011656519301446823,
+              "segregation_variance": 0.000045854732208363906,
+              "total_variance": 0.011702374033655186,
+              "sd": 0.10817751168175013,
+              "candidate_delta_square": 0.07145934248400881,
+              "sire_group_delta_square": 0.15738706747394174,
+              "dam_group_delta_square": 0.07270286520433898
+            },
+            "fixed_balanced": {
+              "representation_variance": 0.0000120740266144551,
+              "segregation_variance": 0.000045854732208363906,
+              "total_variance": 0.000057928758822819005,
+              "sd": 0.007611094456306465,
+              "candidate_delta_square": 0.000092557916067432,
+              "sire_group_delta_square": 0.0001095085229979277,
+              "dam_group_delta_square": 0.0000917444965297715
+            },
+            "observed_to_balanced_variance": 202.01320158521065,
+            "observed_representation_fraction": 0.9960815871996154,
+            "conditional_allocation_null": {
+              "draws": 999,
+              "observed_representation_variance": 0.011656519301446823,
+              "permuted_representation_mean": 0.008907270912914968,
+              "permuted_representation_central_95": [
+                0.00843792566666707,
+                0.009760756363521013
+              ],
+              "positive_tail": 0.001,
+              "two_sided_about_null_median": 0.001,
+              "random_balanced_total_variance_mean": 0.00005737199218055517,
+              "random_balanced_total_variance_central_95": [
+                0.00005656512779145055,
+                0.00005839175026465281
+              ],
+              "observed_to_random_balanced_variance": 203.97363920755427
+            },
+            "simulation": {
+              "observed": {
+                "replicates": 8192,
+                "mean": 0.0004061331337832209,
+                "sd": 0.1079702923549333,
+                "central_95": [
+                  -0.2069559144494099,
+                  0.2115889860808388
+                ],
+                "variance_ratio_to_exact": 0.9961725712819806,
+                "mean_abs_mc_se": 0.33980237230231725
+              },
+              "balanced": {
+                "replicates": 8192,
+                "mean": 0.0002729125983145855,
+                "sd": 0.007634966152881688,
+                "central_95": [
+                  -0.014705476325469204,
+                  0.015161556294298105
+                ],
+                "variance_ratio_to_exact": 1.006282705520123,
+                "mean_abs_mc_se": 3.245424006502345
+              }
+            }
+          }
+        },
+        "source_parent_groups": {
+          "sire": 375,
+          "dam": 4823
+        }
+      },
+      "female": {
+        "candidates": 4981,
+        "observed_positive": 1863,
+        "observed_child_links": 3460,
+        "cells": 9,
+        "positive_total_cells": 9,
+        "inverse_hhi_observed": 1611.2516823687743,
+        "models": {
+          "unrelated": {
+            "status": "SYNTHETIC_CONDITIONAL_TRANSMISSION",
+            "observed": {
+              "representation_variance": 0.000050484758782490175,
+              "segregation_variance": 0.000036127167630057806,
+              "total_variance": 0.00008661192641254798,
+              "sd": 0.009306552874859089,
+              "candidate_delta_square": 0.0004038780702599214
+            },
+            "fixed_balanced": {
+              "representation_variance": 0.00000938749525881749,
+              "segregation_variance": 0.000036127167630057806,
+              "total_variance": 0.0000455146628888753,
+              "sd": 0.006746455579700744,
+              "candidate_delta_square": 0.00007509996207053993
+            },
+            "observed_to_balanced_variance": 1.9029455765499623,
+            "observed_representation_fraction": 0.582884608085292,
+            "conditional_allocation_null": {
+              "draws": 999,
+              "observed_representation_variance": 0.000050484758782490175,
+              "permuted_representation_mean": 0.00005048475878249018,
+              "permuted_representation_central_95": [
+                0.000050484758782490175,
+                0.00005048475878249019
+              ],
+              "positive_tail": 1,
+              "two_sided_about_null_median": 1,
+              "random_balanced_total_variance_mean": 0.000045514662888875286,
+              "random_balanced_total_variance_central_95": [
+                0.00004551466288887529,
+                0.0000455146628888753
+              ],
+              "observed_to_random_balanced_variance": 1.9029455765499628
+            },
+            "simulation": {
+              "observed": {
+                "replicates": 8192,
+                "mean": -0.0002152856423544523,
+                "sd": 0.009306844117140658,
+                "central_95": [
+                  -0.018339550495467503,
+                  0.018172402049238198
+                ],
+                "variance_ratio_to_exact": 1.0000625896274593,
+                "mean_abs_mc_se": 2.0937324780647866
+              },
+              "balanced": {
+                "replicates": 8192,
+                "mean": -0.000019796740168758368,
+                "sd": 0.00676760910169074,
+                "central_95": [
+                  -0.01348267362892499,
+                  0.013194797008742454
+                ],
+                "variance_ratio_to_exact": 1.0062808344886571,
+                "mean_abs_mc_se": 0.26559077708702206
+              }
+            }
+          },
+          "one_level_source_groups": {
+            "status": "SYNTHETIC_CONDITIONAL_TRANSMISSION",
+            "observed": {
+              "representation_variance": 0.00018060705376258295,
+              "segregation_variance": 0.000036127167630057806,
+              "total_variance": 0.00021673422139264077,
+              "sd": 0.014721895984982395,
+              "candidate_delta_square": 0.0004038780702599214,
+              "sire_group_delta_square": 0.0045214634997481126,
+              "dam_group_delta_square": 0.00045020608013469877
+            },
+            "fixed_balanced": {
+              "representation_variance": 0.000009582478362308658,
+              "segregation_variance": 0.000036127167630057806,
+              "total_variance": 0.000045709645992366464,
+              "sd": 0.006760890917058673,
+              "candidate_delta_square": 0.00007509996207053993,
+              "sire_group_delta_square": 0.00008159903371564456,
+              "dam_group_delta_square": 0.00007484034973715263
+            },
+            "observed_to_balanced_variance": 4.741542330667699,
+            "observed_representation_fraction": 0.8333111983981109,
+            "conditional_allocation_null": {
+              "draws": 999,
+              "observed_representation_variance": 0.00018060705376258295,
+              "permuted_representation_mean": 0.00005032799438427139,
+              "permuted_representation_central_95": [
+                0.000046738531844189395,
+                0.00005521249666784163
+              ],
+              "positive_tail": 0.001,
+              "two_sided_about_null_median": 0.001,
+              "random_balanced_total_variance_mean": 0.00004548085520204311,
+              "random_balanced_total_variance_central_95": [
+                0.000044853359309655385,
+                0.000046311752828889184
+              ],
+              "observed_to_random_balanced_variance": 4.765394591412708
+            },
+            "simulation": {
+              "observed": {
+                "replicates": 8192,
+                "mean": 0.00017111255805855847,
+                "sd": 0.014593154475476662,
+                "central_95": [
+                  -0.028260305900299137,
+                  0.028833157276492292
+                ],
+                "variance_ratio_to_exact": 0.9825866731000498,
+                "mean_abs_mc_se": 1.0519936314534157
+              },
+              "balanced": {
+                "replicates": 8192,
+                "mean": -0.00003305533166326294,
+                "sd": 0.006779332627563155,
+                "central_95": [
+                  -0.013230373179778227,
+                  0.0132533983014063
+                ],
+                "variance_ratio_to_exact": 1.0054628487566406,
+                "mean_abs_mc_se": 0.4425196517598807
+              }
+            }
+          }
+        },
+        "source_parent_groups": {
+          "sire": 321,
+          "dam": 4089
+        }
+      }
+    },
+    "limits": [
+      "Synthetic p=.5 alleles; no genotype or complete pedigree; observed racing offspring not fertility.",
+      "Fixed observed counts; conditional variance not actual genetic drift or effective population size.",
+      "One source parent level, hypothetical unrelated founders, no deeper relatedness/linkage/selection on loci."
+    ]
+  }
+}
