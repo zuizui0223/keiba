@@ -1,0 +1,70 @@
+{
+  "source_commit": "d1e89ce25b0e1b244028e868c321d0c80c85565e",
+  "run_id": 46580123458,
+  "job_id": 142412260903,
+  "artifact_id": 15455205116,
+  "artifact_digest": "sha256:e7d977c1851d3c313f5ac5d62de7ae36bbacae7c6772ed0433edfa39d8e36644",
+  "verification": "Job output and upload-log/metadata digest agreement; ZIP not independently extracted.",
+  "result": {
+    "status": "HOLD_SURFACE_DISAGREEMENT",
+    "source_zip_sha256": "39c429f8dcb864664029d53b046ddc75200bfb8f43bcb1381eb9f2a5288e23ed",
+    "source_csv_sha256": "f3f585bf3ed7822e6a0a8d7d4bc6cb41c08c1026c17b210aaaba12e810c03f4e",
+    "audit": {
+      "rows": 1626811,
+      "date_patterns": {
+        "AAAA-AA-AA": 1626811
+      },
+      "time_patterns": {
+        "A:AA.A": 1612227,
+        "": 14584
+      },
+      "course": {
+        "東京": 240740,
+        "京都": 237133,
+        "中山": 234305,
+        "阪神": 218290,
+        "中京": 149559,
+        "新潟": 143409,
+        "小倉": 135302,
+        "福島": 125527,
+        "札幌": 73195,
+        "函館": 69351
+      },
+      "surface1": {
+        "芝": 847364,
+        "ダート": 779447
+      },
+      "surface2": {
+        "": 1593502,
+        "ダート": 33309
+      },
+      "obstacle": {
+        "": 1572791,
+        "障害": 54020
+      },
+      "going": {
+        "良": 1182014,
+        "稍重": 225383,
+        "重": 131383,
+        "不良": 88031
+      },
+      "age": {
+        "2": 151684,
+        "3": 509956,
+        "4": 502193,
+        "5": 262339,
+        "6": 129870,
+        "7": 51208,
+        "8": 15213,
+        "9": 3492,
+        "10": 684,
+        "11": 134,
+        "12": 23,
+        "13": 9,
+        "14": 4,
+        "15": 2
+      },
+      "parsed_dates": 1626811
+    }
+  }
+}
