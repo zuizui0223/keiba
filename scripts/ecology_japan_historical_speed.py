@@ -38,20 +38,31 @@ def make_races(raw):
     age=pd.to_numeric(d["馬齢"],errors="coerce")
     distance=pd.to_numeric(d["距離(m)"],errors="coerce")
     # Aggregate format/metadata audit; no horse names, IDs or raw times.
-    def fmt(s):return s.str.replace(r"\d","D",regex=True).str.replace(r"[A-Za-z]","A",regex=True)
+    def fmt(s):return s.str.replace(r"[A-Za-z]","A",regex=True).str.replace(r"\d","D",regex=True)
     audit={"rows":len(d),"date_patterns":counts(fmt(d["レース日付"])),
            "time_patterns":counts(fmt(d["タイム"])),"course":counts(d["競馬場名"]),
            "surface1":counts(d["芝・ダート区分"]),"surface2":counts(d["芝・ダート区分2"]),
            "obstacle":counts(d["障害区分"]),"going":counts(d["馬場状態1"]),
            "age":counts(d["馬齢"]),"parsed_dates":int(date.notna().sum())}
     if date.notna().mean()<.95:return None,audit,"HOLD_DATE_ENCODING"
-    a=d["芝・ダート区分"].map(SURF);b=d["芝・ダート区分2"].map(SURF)
-    if (a.notna()&b.notna()&a.ne(b)).any():return None,audit,"HOLD_SURFACE_DISAGREEMENT"
-    # Select explicit labels, no guessing numeric surface or obstacle codes.
-    surf=a.fillna(b)
-    flat=d["障害区分"].eq("平地")
-    audit["explicit_flat_rows"]=int(flat.sum())
-    if flat.sum()==0:return None,audit,"HOLD_FLAT_ENCODING"
+    # The pinned archive uses blank or 障害 for obstacle status; mixed surfaces
+    # are documented for jump courses. Validate rather than repair any flat row.
+    obs=d["障害区分"];second=d["芝・ダート区分2"]
+    a=d["芝・ダート区分"].map(SURF)
+    audit["obstacle_surface_cells"]=[
+        {"obstacle":str(k[0]),"first":str(k[1]),"second":str(k[2]),"rows":int(n)}
+        for k,n in d.groupby(["障害区分","芝・ダート区分","芝・ダート区分2"],dropna=False).size().items()]
+    if not obs.isin(["","障害"]).all() or not obs.eq("障害").any():
+        return None,audit,"HOLD_OBSTACLE_ENCODING"
+    flat=obs.eq("")
+    audit["flat_rows"]=int(flat.sum())
+    audit["flat_nonempty_secondary"]=int((flat&second.ne("")).sum())
+    audit["flat_unknown_primary"]=int((flat&a.isna()).sum())
+    audit["race_mixed_obstacle_labels"]=int((d.groupby("レースID",sort=False)["障害区分"].nunique()>1).sum())
+    if audit["flat_nonempty_secondary"] or audit["flat_unknown_primary"] or audit["race_mixed_obstacle_labels"]:
+        return None,audit,"HOLD_FLAT_SURFACE_SCHEMA"
+    surf=a
+    if not flat.any():return None,audit,"HOLD_FLAT_ENCODING"
     universe=date.dt.year.between(1986,2020)&d["競馬場名"].isin(COURSES)&flat&surf.notna()&distance.between(1000,3600)&distance.mod(1).eq(0)
     validrank=rank.ge(1)&rank.mod(1).eq(0)
     k=universe&validrank
@@ -140,7 +151,17 @@ def self_test():
             rows.append({"year":yr,"context":1,"winner":v+.1,"median":v,"gap":.1,"iqr":.05})
     r=contrast(pd.DataFrame(rows),PERIODS[0],["context"])
     assert r["matched_contexts"]==1 and np.isclose(r["results"]["equal_context"]["gap_log_percent"],0)
-    print("Historical time/date parsing and constant-relative-gap oracle passed")
+    # One mixed-surface obstacle race is excluded, not treated as a flat conflict.
+    sample=[]
+    for race,obs,second in [("flat","",""),("jump","障害","ダート")]:
+        for runner,t in [("1","1:20.0"),("2","1:20.5")]:
+            sample.append(dict(zip(COLS,[race,"20010101","東京","class",obs,"芝",second,"左","","1400","良",runner,runner,"3",t])))
+    q=pd.DataFrame(sample)
+    z,audit,status=make_races(q)
+    assert status=="READY" and len(z)==1 and audit["flat_rows"]==2
+    q.loc[0,"芝・ダート区分2"]="ダート"
+    assert make_races(q)[2]=="HOLD_FLAT_SURFACE_SCHEMA"
+    print("Historical time/date parsing, flat/obstacle schema and constant-relative-gap oracle passed")
 def main():
     p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");p.add_argument("--output",type=Path)
     a=p.parse_args()
