@@ -1,0 +1,28 @@
+name: Cross-source archived quote schema intake
+on:
+  push:
+    branches: [analysis/integrated-information-bridge-20261201]
+    paths:
+      - "scripts/ecology_japan_crosssource_quote_intake.py"
+      - ".github/workflows/ecology-japan-crosssource-quote-intake.yml"
+      - "docs/research/INTEGRATED_INFORMATION_CROSSSOURCE_INTAKE_20261201.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/ecology_japan_crosssource_quote_intake.py --self-test
+      - run: python scripts/ecology_japan_crosssource_quote_intake.py --output tmp/crosssource-quote-schema.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: crosssource-quote-schema-aggregate-only
+          path: tmp/crosssource-quote-schema.json
+          if-no-files-found: error
+          retention-days: 14
