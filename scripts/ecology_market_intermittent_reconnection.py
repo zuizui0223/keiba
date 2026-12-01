@@ -7,7 +7,7 @@ import numpy as np
 from scipy.stats import t
 HASH="6ab6d67ba7b64b4a46760cee3217001830e6888ab1ee8504976596915937f69f"
 EDGES=[(i,j) for i in range(25) for j in range(i+1,25)]
-COLS=["ss"+(str(i) if i else "")+str(j) for i,j in EDGES]
+COLS=["ss"+str(100*i+j) for i,j in EDGES]
 EVENTS=[4,7,10,13,16]
 TREAT=[f"{a} {m}" for a in ("soloPlayers","fullVisibility","punctuatedVisibility") for m in (0,1)]
 def req(a,b):
