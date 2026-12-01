@@ -1,0 +1,17 @@
+name: "Adaptive information shock design gate"
+on:
+  push:
+    branches: [analysis/market-adaptive-shock-experiment-20261201]
+    paths:
+      - "scripts/ecology_market_adaptive_shock_design.py"
+      - ".github/workflows/ecology-market-adaptive-shock-design.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - run: python scripts/ecology_market_adaptive_shock_design.py
