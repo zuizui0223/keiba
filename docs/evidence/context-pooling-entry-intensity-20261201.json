@@ -1,0 +1,421 @@
+{
+  "source_commit": "fce8b484130136d2b6794fdcf81a4d8ac83d5f18",
+  "run_id": 46616640962,
+  "job_id": 142535350619,
+  "artifact_id": 15470708782,
+  "artifact_digest": "sha256:f06505363cc577fccc865bc4dcc7d48d22bb088c5cc45ce690ad8e233c1a4208",
+  "verification": "Job output and upload-log/metadata digest agree. ZIP not independently extracted.",
+  "result": {
+    "status": "RETROSPECTIVE_RESEARCH_DIAGNOSTICS",
+    "PR143_replay_parity": true,
+    "representation": {
+      "male": {
+        "status": "OBSERVED_ENTRY_INTENSITY",
+        "supported_candidates": 4102,
+        "supported_cells": 6,
+        "supported_positive": 37,
+        "observed": {
+          "total": 1.8707151471417847,
+          "entry": 1.453204269535816,
+          "intensity": 0.4175108776059684
+        },
+        "entry_null": {
+          "mean": -0.005399442631433731,
+          "central_95": [
+            -0.374726789659439,
+            0.3713880635290811
+          ],
+          "p_positive": 0.001,
+          "p_two_sided": 0.001
+        },
+        "intensity_null": {
+          "mean": -0.0021974306825456617,
+          "central_95": [
+            -0.29786754106441216,
+            0.2981998336515849
+          ],
+          "p_positive": 0.003,
+          "p_two_sided": 0.005
+        },
+        "cohorts": {
+          "2008": {
+            "total": 1.7159082473365626,
+            "entry": 1.4329065377604844,
+            "intensity": 0.28300170957607845
+          },
+          "2009": {
+            "total": 1.9122838242283668,
+            "entry": 1.5101298372597822,
+            "intensity": 0.4021539869685843
+          },
+          "2010": {
+            "total": 1.9806572923322017,
+            "entry": 1.4136258312748684,
+            "intensity": 0.5670314610573334
+          }
+        },
+        "count_concentration": {
+          "max_share": 0.12215700660308144,
+          "top5_share": 0.5066030814380045,
+          "effective_number": 13.935967593721289
+        },
+        "zero_one_positive_influence": {
+          "finite": 37,
+          "undefined": 0,
+          "range": [
+            1.732723890483444,
+            2.0185184703215926
+          ]
+        }
+      },
+      "female": {
+        "status": "OBSERVED_ENTRY_INTENSITY",
+        "supported_candidates": 4981,
+        "supported_cells": 9,
+        "supported_positive": 1863,
+        "observed": {
+          "total": 0.3175459337472189,
+          "entry": 0.34538167671819964,
+          "intensity": -0.027835742970980747
+        },
+        "entry_null": {
+          "mean": -0.0004915123554927317,
+          "central_95": [
+            -0.03959743490066868,
+            0.041159476557799356
+          ],
+          "p_positive": 0.001,
+          "p_two_sided": 0.001
+        },
+        "intensity_null": {
+          "mean": -0.0007315439174943496,
+          "central_95": [
+            -0.02069728930505664,
+            0.017468164734320894
+          ],
+          "p_positive": 0.997,
+          "p_two_sided": 0.005
+        },
+        "cohorts": {
+          "2008": {
+            "total": 0.3596379989740602,
+            "entry": 0.40929171417744104,
+            "intensity": -0.04965371520338091
+          },
+          "2009": {
+            "total": 0.3131758518169622,
+            "entry": 0.3277687641713345,
+            "intensity": -0.01459291235437231
+          },
+          "2010": {
+            "total": 0.2796558411258653,
+            "entry": 0.29904939125871166,
+            "intensity": -0.019393550132846413
+          }
+        },
+        "count_concentration": {
+          "max_share": 0.0008670520231213873,
+          "top5_share": 0.004335260115606936,
+          "effective_number": 1611.2516823688236
+        },
+        "zero_one_positive_influence": {
+          "finite": 1863,
+          "undefined": 0,
+          "range": [
+            0.31391831506426787,
+            0.32002553206945816
+          ]
+        }
+      }
+    },
+    "contexts": {
+      "2019": {
+        "train_starts": 137926,
+        "test_starts": 44493,
+        "baseline_solver": {
+          "columns": 159027,
+          "relative_normal_residual": 9.752888956830017e-8
+        },
+        "axis": {
+          "course": {
+            "status": "OBSERVED_CONTEXT_PREDICTABILITY",
+            "coverage": {
+              "starts": 11842,
+              "horses": 3640,
+              "days": 110,
+              "races": 2165
+            },
+            "horse_equal": {
+              "base": 0.08044949540602503,
+              "alt": 0.08050238362664894,
+              "neutral": 0.09777835316590938,
+              "gain": -0.00005288822062390473
+            },
+            "conditional_horse_95": [
+              -0.00020714751616839915,
+              0.00011708572007338061
+            ],
+            "conditional_day_95": [
+              -0.00021949561623531,
+              0.0001295972009590851
+            ],
+            "race_equal_gain": 0.000029065078649273153,
+            "solver": {
+              "columns": 225725,
+              "relative_normal_residual": 9.498742924808684e-8
+            }
+          },
+          "weather": {
+            "status": "OBSERVED_CONTEXT_PREDICTABILITY",
+            "coverage": {
+              "starts": 17146,
+              "horses": 4131,
+              "days": 110,
+              "races": 2292
+            },
+            "horse_equal": {
+              "base": 0.07936043159287229,
+              "alt": 0.07952916006191822,
+              "neutral": 0.09944483238006822,
+              "gain": -0.00016872846904593478
+            },
+            "conditional_horse_95": [
+              -0.00030530534227766267,
+              -0.00002398237526400236
+            ],
+            "conditional_day_95": [
+              -0.0003076614905032607,
+              -0.000033832443386010426
+            ],
+            "race_equal_gain": -0.0001332674154786045,
+            "solver": {
+              "columns": 202381,
+              "relative_normal_residual": 8.899492141784619e-8
+            }
+          },
+          "rider": {
+            "status": "OBSERVED_CONTEXT_PREDICTABILITY",
+            "coverage": {
+              "starts": 5870,
+              "horses": 2363,
+              "days": 110,
+              "races": 1914
+            },
+            "horse_equal": {
+              "base": 0.07566371974292155,
+              "alt": 0.07614589707044618,
+              "neutral": 0.09266436624600817,
+              "gain": -0.00048217732752463206
+            },
+            "conditional_horse_95": [
+              -0.0007671052599048429,
+              -0.00020856534470206444
+            ],
+            "conditional_day_95": [
+              -0.0007483713070525291,
+              -0.00022729788033437273
+            ],
+            "race_equal_gain": 0.00010781339926862973,
+            "solver": {
+              "columns": 237518,
+              "relative_normal_residual": 9.705303215448219e-8
+            }
+          }
+        }
+      },
+      "2020": {
+        "train_starts": 135873,
+        "test_starts": 44870,
+        "baseline_solver": {
+          "columns": 160359,
+          "relative_normal_residual": 9.055637105794027e-8
+        },
+        "axis": {
+          "course": {
+            "status": "OBSERVED_CONTEXT_PREDICTABILITY",
+            "coverage": {
+              "starts": 11749,
+              "horses": 3670,
+              "days": 109,
+              "races": 2154
+            },
+            "horse_equal": {
+              "base": 0.08342643209239643,
+              "alt": 0.08339757242799505,
+              "neutral": 0.09830947739221423,
+              "gain": 0.00002885966440139036
+            },
+            "conditional_horse_95": [
+              -0.00014887432354312224,
+              0.00020700546640928857
+            ],
+            "conditional_day_95": [
+              -0.00015250981072331061,
+              0.0002133514032985419
+            ],
+            "race_equal_gain": 0.00003447769526635216,
+            "solver": {
+              "columns": 227216,
+              "relative_normal_residual": 9.075419923709379e-8
+            }
+          },
+          "weather": {
+            "status": "OBSERVED_CONTEXT_PREDICTABILITY",
+            "coverage": {
+              "starts": 17473,
+              "horses": 4261,
+              "days": 109,
+              "races": 2276
+            },
+            "horse_equal": {
+              "base": 0.0839969979426781,
+              "alt": 0.08422552333097577,
+              "neutral": 0.09958967640315826,
+              "gain": -0.0002285253882976509
+            },
+            "conditional_horse_95": [
+              -0.00037588284212951696,
+              -0.00008719883538157361
+            ],
+            "conditional_day_95": [
+              -0.00037373243299627327,
+              -0.00008045034464413203
+            ],
+            "race_equal_gain": -0.00014621836410993867,
+            "solver": {
+              "columns": 204744,
+              "relative_normal_residual": 8.737852948648635e-8
+            }
+          },
+          "rider": {
+            "status": "OBSERVED_CONTEXT_PREDICTABILITY",
+            "coverage": {
+              "starts": 5781,
+              "horses": 2324,
+              "days": 109,
+              "races": 1917
+            },
+            "horse_equal": {
+              "base": 0.08089033173734454,
+              "alt": 0.08141922326798197,
+              "neutral": 0.09351153817604625,
+              "gain": -0.0005288915306374094
+            },
+            "conditional_horse_95": [
+              -0.0008196843558676757,
+              -0.00021838592558716735
+            ],
+            "conditional_day_95": [
+              -0.00087792627289955,
+              -0.00022021614793688837
+            ],
+            "race_equal_gain": 0.0000565953779982363,
+            "solver": {
+              "columns": 237995,
+              "relative_normal_residual": 9.665488399274727e-8
+            }
+          }
+        }
+      },
+      "2021": {
+        "train_starts": 134637,
+        "test_starts": 44603,
+        "baseline_solver": {
+          "columns": 162498,
+          "relative_normal_residual": 9.113279131217334e-8
+        },
+        "axis": {
+          "course": {
+            "status": "OBSERVED_CONTEXT_PREDICTABILITY",
+            "coverage": {
+              "starts": 10525,
+              "horses": 3473,
+              "days": 106,
+              "races": 2089
+            },
+            "horse_equal": {
+              "base": 0.08252533652838005,
+              "alt": 0.08276639229894608,
+              "neutral": 0.09620023357892526,
+              "gain": -0.00024105577056604527
+            },
+            "conditional_horse_95": [
+              -0.0004612531934562361,
+              -0.000029426551147253242
+            ],
+            "conditional_day_95": [
+              -0.00044524504115865866,
+              -0.000022856918295189133
+            ],
+            "race_equal_gain": -0.00002134960126141853,
+            "solver": {
+              "columns": 229404,
+              "relative_normal_residual": 9.351155706888283e-8
+            }
+          },
+          "weather": {
+            "status": "OBSERVED_CONTEXT_PREDICTABILITY",
+            "coverage": {
+              "starts": 16994,
+              "horses": 4216,
+              "days": 106,
+              "races": 2248
+            },
+            "horse_equal": {
+              "base": 0.08443022211178265,
+              "alt": 0.08458946060017805,
+              "neutral": 0.0987323748949015,
+              "gain": -0.00015923848839541845
+            },
+            "conditional_horse_95": [
+              -0.000320154794291198,
+              -0.000010921388304449675
+            ],
+            "conditional_day_95": [
+              -0.00030548580342817743,
+              -0.000002592710243291847
+            ],
+            "race_equal_gain": -0.00009780303344720613,
+            "solver": {
+              "columns": 207235,
+              "relative_normal_residual": 9.520051506200331e-8
+            }
+          },
+          "rider": {
+            "status": "OBSERVED_CONTEXT_PREDICTABILITY",
+            "coverage": {
+              "starts": 5583,
+              "horses": 2290,
+              "days": 106,
+              "races": 1906
+            },
+            "horse_equal": {
+              "base": 0.084055892430721,
+              "alt": 0.08446420601879481,
+              "neutral": 0.09364978594333885,
+              "gain": -0.0004083135880738285
+            },
+            "conditional_horse_95": [
+              -0.0007218888032737324,
+              -0.00008986022518352806
+            ],
+            "conditional_day_95": [
+              -0.0007561440585745288,
+              -0.00004077837599006097
+            ],
+            "race_equal_gain": -0.000035863673282301255,
+            "solver": {
+              "columns": 240124,
+              "relative_normal_residual": 9.495315526890327e-8
+            }
+          }
+        }
+      }
+    },
+    "limits": [
+      "Nonrandom assignments and relative-rank response. No causal or genetic interaction.",
+      "Conditional permutation of observed offspring representation, not fitness, fertility or genetic drift.",
+      "Previously inspected source; conditional intervals omit crossed dependence and fitting uncertainty."
+    ]
+  }
+}
