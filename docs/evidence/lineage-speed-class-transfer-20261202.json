@@ -1,0 +1,4469 @@
+{
+  "source_commit": "26388b9c34d121f3c493811ca6a782ca8d889da2",
+  "run_id": 46855674856,
+  "job_id": 143371474180,
+  "artifact_id": 15590308235,
+  "artifact_digest": "sha256:4b35df9451dbcd39411a367d2770c6778141e9598090891af4d02c5353ccbb82",
+  "verification": "Successful job output and artifact metadata/upload-log digest agree; ZIP bytes not independently extracted.",
+  "result": {
+    "status": "LINEAGE_SPEED_CLASS_COMMON_SUPPORT",
+    "source_sha256": "c72d280ce82b583686caca6773fd1a7589917f9b10b96a25f8d4e96f9b7a4a8f",
+    "second_csv_sha256": "f3f585bf3ed7822e6a0a8d7d4bc6cb41c08c1026c17b210aaaba12e810c03f4e",
+    "PR143_145_146_151_152_parity": true,
+    "results": {
+      "full": {
+        "male": {
+          "coverage": {
+            "retained": {
+              "candidates": 5286,
+              "positive": 24,
+              "child_links": 1886,
+              "mean_original_performance": 0.475930457022707,
+              "mean_original_starts": 9.578698448732501
+            },
+            "excluded": {
+              "candidates": 560,
+              "positive": 13,
+              "child_links": 840,
+              "mean_original_performance": 0.5499495513543055,
+              "mean_original_starts": 12.364285714285714
+            }
+          },
+          "leave_one_cohort": {
+            "candidates": 5286,
+            "positive": 24,
+            "folds": {
+              "2008": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "qa": {
+                  "train": 3620,
+                  "train_positive": 16,
+                  "test": 1666,
+                  "test_positive": 8,
+                  "supported": 1301,
+                  "supported_positive": 8,
+                  "groups": 65
+                },
+                "models": {
+                  "R": {
+                    "solver": {
+                      "train_candidates": 3620,
+                      "train_positive": 16,
+                      "gradient_max": 5.895734731531377e-7,
+                      "iterations": 33,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1301,
+                        "positive": 8,
+                        "observed_rate": 0.006149116064565719,
+                        "base_log_loss": 0.02837571902053132,
+                        "group_log_loss": 0.027503007203412307,
+                        "log_loss_gain": 0.0008727118171190162,
+                        "base_brier": 0.005907067119390075,
+                        "group_brier": 0.005935721370467208,
+                        "brier_gain": -0.000028654251077132992,
+                        "base_mean_probability": 0.00539322557576773,
+                        "group_mean_probability": 0.006208065180091618
+                      },
+                      "10": {
+                        "candidates": 1301,
+                        "positive": 8,
+                        "observed_rate": 0.006149116064565719,
+                        "base_log_loss": 0.02837571902053132,
+                        "group_log_loss": 0.0279801275105347,
+                        "log_loss_gain": 0.00039559150999662386,
+                        "base_brier": 0.005907067119390075,
+                        "group_brier": 0.0059161949929328874,
+                        "brier_gain": -0.000009127873542813587,
+                        "base_mean_probability": 0.00539322557576773,
+                        "group_mean_probability": 0.005624468744630032
+                      }
+                    }
+                  },
+                  "RQ": {
+                    "solver": {
+                      "train_candidates": 3620,
+                      "train_positive": 16,
+                      "gradient_max": 0.000006769676579754247,
+                      "iterations": 36,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1301,
+                        "positive": 8,
+                        "observed_rate": 0.006149116064565719,
+                        "base_log_loss": 0.028128044966597446,
+                        "group_log_loss": 0.027353379664567863,
+                        "log_loss_gain": 0.0007746653020295835,
+                        "base_brier": 0.005839961479426557,
+                        "group_brier": 0.005833812284631873,
+                        "brier_gain": 0.000006149194794683375,
+                        "base_mean_probability": 0.005219393355731528,
+                        "group_mean_probability": 0.005996315304238705
+                      },
+                      "10": {
+                        "candidates": 1301,
+                        "positive": 8,
+                        "observed_rate": 0.006149116064565719,
+                        "base_log_loss": 0.028128044966597446,
+                        "group_log_loss": 0.027764943322096256,
+                        "log_loss_gain": 0.00036310164450119244,
+                        "base_brier": 0.005839961479426557,
+                        "group_brier": 0.005837068819926246,
+                        "brier_gain": 0.0000028926595003109194,
+                        "base_mean_probability": 0.005219393355731528,
+                        "group_mean_probability": 0.005447518683574447
+                      }
+                    }
+                  },
+                  "RSC": {
+                    "solver": {
+                      "train_candidates": 3620,
+                      "train_positive": 16,
+                      "gradient_max": 9.94133747322934e-7,
+                      "iterations": 56,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1301,
+                        "positive": 8,
+                        "observed_rate": 0.006149116064565719,
+                        "base_log_loss": 0.02698816073147292,
+                        "group_log_loss": 0.026251820443003074,
+                        "log_loss_gain": 0.0007363402884698396,
+                        "base_brier": 0.006175363096593665,
+                        "group_brier": 0.0061281347729104105,
+                        "brier_gain": 0.00004722832368325474,
+                        "base_mean_probability": 0.006162545757863357,
+                        "group_mean_probability": 0.007006330720666946
+                      },
+                      "10": {
+                        "candidates": 1301,
+                        "positive": 8,
+                        "observed_rate": 0.006149116064565719,
+                        "base_log_loss": 0.02698816073147292,
+                        "group_log_loss": 0.026669592617347727,
+                        "log_loss_gain": 0.000318568114125188,
+                        "base_brier": 0.006175363096593665,
+                        "group_brier": 0.0061637711133028395,
+                        "brier_gain": 0.000011591983290825885,
+                        "base_mean_probability": 0.006162545757863357,
+                        "group_mean_probability": 0.006394253549396535
+                      }
+                    }
+                  },
+                  "RQSC": {
+                    "solver": {
+                      "train_candidates": 3620,
+                      "train_positive": 16,
+                      "gradient_max": 0.00000391821213052701,
+                      "iterations": 61,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1301,
+                        "positive": 8,
+                        "observed_rate": 0.006149116064565719,
+                        "base_log_loss": 0.027080000499440156,
+                        "group_log_loss": 0.026530806334186155,
+                        "log_loss_gain": 0.0005491941652540033,
+                        "base_brier": 0.006203404694537662,
+                        "group_brier": 0.006133334157900029,
+                        "brier_gain": 0.0000700705366376322,
+                        "base_mean_probability": 0.006547422470738629,
+                        "group_mean_probability": 0.00729423732784029
+                      },
+                      "10": {
+                        "candidates": 1301,
+                        "positive": 8,
+                        "observed_rate": 0.006149116064565719,
+                        "base_log_loss": 0.027080000499440156,
+                        "group_log_loss": 0.026843448881814145,
+                        "log_loss_gain": 0.00023655161762601255,
+                        "base_brier": 0.006203404694537662,
+                        "group_brier": 0.006183774485519712,
+                        "brier_gain": 0.000019630209017950233,
+                        "base_mean_probability": 0.006547422470738629,
+                        "group_mean_probability": 0.0067624881232853365
+                      }
+                    }
+                  }
+                }
+              },
+              "2009": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "qa": {
+                  "train": 3399,
+                  "train_positive": 13,
+                  "test": 1887,
+                  "test_positive": 11,
+                  "supported": 1326,
+                  "supported_positive": 10,
+                  "groups": 66
+                },
+                "models": {
+                  "R": {
+                    "solver": {
+                      "train_candidates": 3399,
+                      "train_positive": 13,
+                      "gradient_max": 0.0000045417783685886,
+                      "iterations": 30,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1326,
+                        "positive": 10,
+                        "observed_rate": 0.007541478129713424,
+                        "base_log_loss": 0.03547005930447884,
+                        "group_log_loss": 0.03409310098902468,
+                        "log_loss_gain": 0.001376958315454163,
+                        "base_brier": 0.007221947669336105,
+                        "group_brier": 0.007156010234988529,
+                        "brier_gain": 0.0000659374343475775,
+                        "base_mean_probability": 0.004167953008760689,
+                        "group_mean_probability": 0.004769380746144588
+                      },
+                      "10": {
+                        "candidates": 1326,
+                        "positive": 10,
+                        "observed_rate": 0.007541478129713424,
+                        "base_log_loss": 0.03547005930447884,
+                        "group_log_loss": 0.034974571457075575,
+                        "log_loss_gain": 0.000495487847403269,
+                        "base_brier": 0.007221947669336105,
+                        "group_brier": 0.007201086879082561,
+                        "brier_gain": 0.00002086079025354596,
+                        "base_mean_probability": 0.004167953008760689,
+                        "group_mean_probability": 0.0043100074270138785
+                      }
+                    }
+                  },
+                  "RQ": {
+                    "solver": {
+                      "train_candidates": 3399,
+                      "train_positive": 13,
+                      "gradient_max": 0.000002307600883488803,
+                      "iterations": 36,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1326,
+                        "positive": 10,
+                        "observed_rate": 0.007541478129713424,
+                        "base_log_loss": 0.03633758432693281,
+                        "group_log_loss": 0.035336251820769285,
+                        "log_loss_gain": 0.0010013325061635305,
+                        "base_brier": 0.007326288795640076,
+                        "group_brier": 0.007291414249110225,
+                        "brier_gain": 0.00003487454652985139,
+                        "base_mean_probability": 0.0044356260711982546,
+                        "group_mean_probability": 0.005016846219300911
+                      },
+                      "10": {
+                        "candidates": 1326,
+                        "positive": 10,
+                        "observed_rate": 0.007541478129713424,
+                        "base_log_loss": 0.03633758432693281,
+                        "group_log_loss": 0.0359446617611208,
+                        "log_loss_gain": 0.00039292256581200817,
+                        "base_brier": 0.007326288795640076,
+                        "group_brier": 0.007312057243996342,
+                        "brier_gain": 0.000014231551643735803,
+                        "base_mean_probability": 0.0044356260711982546,
+                        "group_mean_probability": 0.004579094236873171
+                      }
+                    }
+                  },
+                  "RSC": {
+                    "solver": {
+                      "train_candidates": 3399,
+                      "train_positive": 13,
+                      "gradient_max": 0.000001996164167628045,
+                      "iterations": 53,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1326,
+                        "positive": 10,
+                        "observed_rate": 0.007541478129713424,
+                        "base_log_loss": 0.029779363843119657,
+                        "group_log_loss": 0.028353429636208325,
+                        "log_loss_gain": 0.0014259342069113277,
+                        "base_brier": 0.006890506210597711,
+                        "group_brier": 0.006757022179588108,
+                        "brier_gain": 0.00013348403100960245,
+                        "base_mean_probability": 0.0039616527125667135,
+                        "group_mean_probability": 0.004462856921954542
+                      },
+                      "10": {
+                        "candidates": 1326,
+                        "positive": 10,
+                        "observed_rate": 0.007541478129713424,
+                        "base_log_loss": 0.029779363843119657,
+                        "group_log_loss": 0.029284588239534188,
+                        "log_loss_gain": 0.0004947756035854653,
+                        "base_brier": 0.006890506210597711,
+                        "group_brier": 0.006851066334193574,
+                        "brier_gain": 0.000039439876404136044,
+                        "base_mean_probability": 0.0039616527125667135,
+                        "group_mean_probability": 0.0040847278369493005
+                      }
+                    }
+                  },
+                  "RQSC": {
+                    "solver": {
+                      "train_candidates": 3399,
+                      "train_positive": 13,
+                      "gradient_max": 0.0000030980759948839864,
+                      "iterations": 68,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1326,
+                        "positive": 10,
+                        "observed_rate": 0.007541478129713424,
+                        "base_log_loss": 0.02968499653397327,
+                        "group_log_loss": 0.028751919309536647,
+                        "log_loss_gain": 0.0009330772244366261,
+                        "base_brier": 0.006911795306758402,
+                        "group_brier": 0.006799700873255828,
+                        "brier_gain": 0.00011209443350257271,
+                        "base_mean_probability": 0.004198435145704026,
+                        "group_mean_probability": 0.004685280949794004
+                      },
+                      "10": {
+                        "candidates": 1326,
+                        "positive": 10,
+                        "observed_rate": 0.007541478129713424,
+                        "base_log_loss": 0.02968499653397327,
+                        "group_log_loss": 0.02932487992071487,
+                        "log_loss_gain": 0.00036011661325840836,
+                        "base_brier": 0.006911795306758402,
+                        "group_brier": 0.00687377102184453,
+                        "brier_gain": 0.00003802428491386965,
+                        "base_mean_probability": 0.004198435145704026,
+                        "group_mean_probability": 0.00432482383828291
+                      }
+                    }
+                  }
+                }
+              },
+              "2010": {
+                "status": "HOLD_FOLD_SUPPORT",
+                "qa": {
+                  "train": 3553,
+                  "train_positive": 19,
+                  "test": 1733,
+                  "test_positive": 5,
+                  "supported": 1180,
+                  "supported_positive": 3,
+                  "groups": 70
+                }
+              }
+            },
+            "pooled": {
+              "R/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2,
+                "required_folds": 3
+              },
+              "R/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2,
+                "required_folds": 3
+              },
+              "RQ/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2,
+                "required_folds": 3
+              },
+              "RQ/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2,
+                "required_folds": 3
+              },
+              "RSC/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2,
+                "required_folds": 3
+              },
+              "RSC/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2,
+                "required_folds": 3
+              },
+              "RQSC/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2,
+                "required_folds": 3
+              },
+              "RQSC/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2,
+                "required_folds": 3
+              }
+            },
+            "paired_group_gain_overlap": {}
+          },
+          "earlier_cohort_only": {
+            "candidates": 5286,
+            "positive": 24,
+            "folds": {
+              "2009": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "qa": {
+                  "train": 1666,
+                  "train_positive": 8,
+                  "test": 1887,
+                  "test_positive": 11,
+                  "supported": 1291,
+                  "supported_positive": 9,
+                  "groups": 58
+                },
+                "models": {
+                  "R": {
+                    "solver": {
+                      "train_candidates": 1666,
+                      "train_positive": 8,
+                      "gradient_max": 8.231657753765553e-7,
+                      "iterations": 29,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1291,
+                        "positive": 9,
+                        "observed_rate": 0.006971340046475601,
+                        "base_log_loss": 0.031286753317389296,
+                        "group_log_loss": 0.029533559690672454,
+                        "log_loss_gain": 0.0017531936267168415,
+                        "base_brier": 0.0065493820759195106,
+                        "group_brier": 0.006355018211907901,
+                        "brier_gain": 0.00019436386401160778,
+                        "base_mean_probability": 0.00496872609640102,
+                        "group_mean_probability": 0.005829122563623642
+                      },
+                      "10": {
+                        "candidates": 1291,
+                        "positive": 9,
+                        "observed_rate": 0.006971340046475601,
+                        "base_log_loss": 0.031286753317389296,
+                        "group_log_loss": 0.03071272799417934,
+                        "log_loss_gain": 0.0005740253232099595,
+                        "base_brier": 0.0065493820759195106,
+                        "group_brier": 0.006498583243352368,
+                        "brier_gain": 0.00005079883256714124,
+                        "base_mean_probability": 0.00496872609640102,
+                        "group_mean_probability": 0.005156367754423625
+                      }
+                    }
+                  },
+                  "RQ": {
+                    "solver": {
+                      "train_candidates": 1666,
+                      "train_positive": 8,
+                      "gradient_max": 2.9192324546567505e-7,
+                      "iterations": 32,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1291,
+                        "positive": 9,
+                        "observed_rate": 0.006971340046475601,
+                        "base_log_loss": 0.03159432087420168,
+                        "group_log_loss": 0.03011737215356038,
+                        "log_loss_gain": 0.0014769487206412967,
+                        "base_brier": 0.006624894350960511,
+                        "group_brier": 0.006477526661082207,
+                        "brier_gain": 0.0001473676898783034,
+                        "base_mean_probability": 0.005230581240706164,
+                        "group_mean_probability": 0.006106719592772462
+                      },
+                      "10": {
+                        "candidates": 1291,
+                        "positive": 9,
+                        "observed_rate": 0.006971340046475601,
+                        "base_log_loss": 0.03159432087420168,
+                        "group_log_loss": 0.031086982232306996,
+                        "log_loss_gain": 0.0005073386418946796,
+                        "base_brier": 0.006624894350960511,
+                        "group_brier": 0.006583022362585825,
+                        "brier_gain": 0.00004187198837468465,
+                        "base_mean_probability": 0.005230581240706164,
+                        "group_mean_probability": 0.00542945284739385
+                      }
+                    }
+                  },
+                  "RSC": {
+                    "solver": {
+                      "train_candidates": 1666,
+                      "train_positive": 8,
+                      "gradient_max": 7.157030893212291e-7,
+                      "iterations": 47,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1291,
+                        "positive": 9,
+                        "observed_rate": 0.006971340046475601,
+                        "base_log_loss": 0.027455689586086292,
+                        "group_log_loss": 0.025964422320182524,
+                        "log_loss_gain": 0.001491267265903766,
+                        "base_brier": 0.006611841231697394,
+                        "group_brier": 0.006392140223772862,
+                        "brier_gain": 0.00021970100792453312,
+                        "base_mean_probability": 0.005504190799436394,
+                        "group_mean_probability": 0.006252044735179037
+                      },
+                      "10": {
+                        "candidates": 1291,
+                        "positive": 9,
+                        "observed_rate": 0.006971340046475601,
+                        "base_log_loss": 0.027455689586086292,
+                        "group_log_loss": 0.026961283796415634,
+                        "log_loss_gain": 0.0004944057896706561,
+                        "base_brier": 0.006611841231697394,
+                        "group_brier": 0.006552548380168556,
+                        "brier_gain": 0.000059292851528838416,
+                        "base_mean_probability": 0.005504190799436394,
+                        "group_mean_probability": 0.005678125183669342
+                      }
+                    }
+                  },
+                  "RQSC": {
+                    "solver": {
+                      "train_candidates": 1666,
+                      "train_positive": 8,
+                      "gradient_max": 7.164294365535895e-7,
+                      "iterations": 50,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1291,
+                        "positive": 9,
+                        "observed_rate": 0.006971340046475601,
+                        "base_log_loss": 0.027045943674535434,
+                        "group_log_loss": 0.02595987829293304,
+                        "log_loss_gain": 0.0010860653816024016,
+                        "base_brier": 0.00653259476577188,
+                        "group_brier": 0.006342498734977287,
+                        "brier_gain": 0.00019009603079459182,
+                        "base_mean_probability": 0.005767480833647287,
+                        "group_mean_probability": 0.006536153871516316
+                      },
+                      "10": {
+                        "candidates": 1291,
+                        "positive": 9,
+                        "observed_rate": 0.006971340046475601,
+                        "base_log_loss": 0.027045943674535434,
+                        "group_log_loss": 0.026656715228461674,
+                        "log_loss_gain": 0.0003892284460737694,
+                        "base_brier": 0.00653259476577188,
+                        "group_brier": 0.0064746670824101515,
+                        "brier_gain": 0.00005792768336172787,
+                        "base_mean_probability": 0.005767480833647287,
+                        "group_mean_probability": 0.00595628328816235
+                      }
+                    }
+                  }
+                }
+              },
+              "2010": {
+                "status": "HOLD_FOLD_SUPPORT",
+                "qa": {
+                  "train": 3553,
+                  "train_positive": 19,
+                  "test": 1733,
+                  "test_positive": 5,
+                  "supported": 1180,
+                  "supported_positive": 3,
+                  "groups": 70
+                }
+              }
+            },
+            "pooled": {
+              "R/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 1,
+                "required_folds": 2
+              },
+              "R/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 1,
+                "required_folds": 2
+              },
+              "RQ/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 1,
+                "required_folds": 2
+              },
+              "RQ/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 1,
+                "required_folds": 2
+              },
+              "RSC/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 1,
+                "required_folds": 2
+              },
+              "RSC/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 1,
+                "required_folds": 2
+              },
+              "RQSC/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 1,
+                "required_folds": 2
+              },
+              "RQSC/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 1,
+                "required_folds": 2
+              }
+            },
+            "paired_group_gain_overlap": {}
+          }
+        },
+        "female": {
+          "coverage": {
+            "retained": {
+              "candidates": 4643,
+              "positive": 1690,
+              "child_links": 3149,
+              "mean_original_performance": 0.42117744186983996,
+              "mean_original_starts": 8.35688132672841
+            },
+            "excluded": {
+              "candidates": 338,
+              "positive": 173,
+              "child_links": 311,
+              "mean_original_performance": 0.4764259443395921,
+              "mean_original_starts": 10.736686390532544
+            }
+          },
+          "leave_one_cohort": {
+            "candidates": 4643,
+            "positive": 1690,
+            "folds": {
+              "2008": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "qa": {
+                  "train": 3140,
+                  "train_positive": 1167,
+                  "test": 1503,
+                  "test_positive": 523,
+                  "supported": 1135,
+                  "supported_positive": 434,
+                  "groups": 56
+                },
+                "models": {
+                  "R": {
+                    "solver": {
+                      "train_candidates": 3140,
+                      "train_positive": 1167,
+                      "gradient_max": 0.00005122962483735836,
+                      "iterations": 70,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1135,
+                        "positive": 434,
+                        "observed_rate": 0.38237885462555066,
+                        "base_log_loss": 0.5979961030059505,
+                        "group_log_loss": 0.5571732223634359,
+                        "log_loss_gain": 0.0408228806425146,
+                        "base_brier": 0.2048689840902467,
+                        "group_brier": 0.18728134610136785,
+                        "brier_gain": 0.017587637988878833,
+                        "base_mean_probability": 0.3664188935788535,
+                        "group_mean_probability": 0.38176620771233943
+                      },
+                      "10": {
+                        "candidates": 1135,
+                        "positive": 434,
+                        "observed_rate": 0.38237885462555066,
+                        "base_log_loss": 0.5979961030059505,
+                        "group_log_loss": 0.564969445851823,
+                        "log_loss_gain": 0.03302665715412762,
+                        "base_brier": 0.2048689840902467,
+                        "group_brier": 0.1907372645113306,
+                        "brier_gain": 0.014131719578916077,
+                        "base_mean_probability": 0.3664188935788535,
+                        "group_mean_probability": 0.385369749801252
+                      }
+                    }
+                  },
+                  "RQ": {
+                    "solver": {
+                      "train_candidates": 3140,
+                      "train_positive": 1167,
+                      "gradient_max": 0.00003728180342682519,
+                      "iterations": 89,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1135,
+                        "positive": 434,
+                        "observed_rate": 0.38237885462555066,
+                        "base_log_loss": 0.5825458280368215,
+                        "group_log_loss": 0.560053167559643,
+                        "log_loss_gain": 0.02249266047717862,
+                        "base_brier": 0.19807377578527555,
+                        "group_brier": 0.1887385165507017,
+                        "brier_gain": 0.009335259234573857,
+                        "base_mean_probability": 0.375745555069584,
+                        "group_mean_probability": 0.38663652874047755
+                      },
+                      "10": {
+                        "candidates": 1135,
+                        "positive": 434,
+                        "observed_rate": 0.38237885462555066,
+                        "base_log_loss": 0.5825458280368215,
+                        "group_log_loss": 0.5634623845934412,
+                        "log_loss_gain": 0.01908344344338047,
+                        "base_brier": 0.19807377578527555,
+                        "group_brier": 0.1904539275958824,
+                        "brier_gain": 0.007619848189393194,
+                        "base_mean_probability": 0.375745555069584,
+                        "group_mean_probability": 0.38980590179953395
+                      }
+                    }
+                  },
+                  "RSC": {
+                    "solver": {
+                      "train_candidates": 3140,
+                      "train_positive": 1167,
+                      "gradient_max": 0.00006356058123158093,
+                      "iterations": 150,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1135,
+                        "positive": 434,
+                        "observed_rate": 0.38237885462555066,
+                        "base_log_loss": 0.5919924532923797,
+                        "group_log_loss": 0.5497852271773859,
+                        "log_loss_gain": 0.04220722611499382,
+                        "base_brier": 0.20258532956677844,
+                        "group_brier": 0.18444595420531099,
+                        "brier_gain": 0.018139375361467452,
+                        "base_mean_probability": 0.3619480155806854,
+                        "group_mean_probability": 0.37640387290035465
+                      },
+                      "10": {
+                        "candidates": 1135,
+                        "positive": 434,
+                        "observed_rate": 0.38237885462555066,
+                        "base_log_loss": 0.5919924532923797,
+                        "group_log_loss": 0.5581630228248743,
+                        "log_loss_gain": 0.033829430467505396,
+                        "base_brier": 0.20258532956677844,
+                        "group_brier": 0.18805621742425369,
+                        "brier_gain": 0.014529112142524725,
+                        "base_mean_probability": 0.3619480155806854,
+                        "group_mean_probability": 0.3803534343480157
+                      }
+                    }
+                  },
+                  "RQSC": {
+                    "solver": {
+                      "train_candidates": 3140,
+                      "train_positive": 1167,
+                      "gradient_max": 3.642131041203811e-11,
+                      "iterations": 181,
+                      "solver": "damped_newton"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1135,
+                        "positive": 434,
+                        "observed_rate": 0.38237885462555066,
+                        "base_log_loss": 0.5766640947412458,
+                        "group_log_loss": 0.5528180474863166,
+                        "log_loss_gain": 0.023846047254929302,
+                        "base_brier": 0.19611063043373514,
+                        "group_brier": 0.18610998390619946,
+                        "brier_gain": 0.010000646527535656,
+                        "base_mean_probability": 0.37164727506082174,
+                        "group_mean_probability": 0.3822851197979942
+                      },
+                      "10": {
+                        "candidates": 1135,
+                        "positive": 434,
+                        "observed_rate": 0.38237885462555066,
+                        "base_log_loss": 0.5766640947412458,
+                        "group_log_loss": 0.556908436967584,
+                        "log_loss_gain": 0.019755657773661926,
+                        "base_brier": 0.19611063043373514,
+                        "group_brier": 0.18807218210179774,
+                        "brier_gain": 0.008038448331937384,
+                        "base_mean_probability": 0.37164727506082174,
+                        "group_mean_probability": 0.38564189197579946
+                      }
+                    }
+                  }
+                }
+              },
+              "2009": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "qa": {
+                  "train": 3061,
+                  "train_positive": 1106,
+                  "test": 1582,
+                  "test_positive": 584,
+                  "supported": 1123,
+                  "supported_positive": 441,
+                  "groups": 61
+                },
+                "models": {
+                  "R": {
+                    "solver": {
+                      "train_candidates": 3061,
+                      "train_positive": 1106,
+                      "gradient_max": 0.0000508924616630102,
+                      "iterations": 62,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1123,
+                        "positive": 441,
+                        "observed_rate": 0.39269813000890474,
+                        "base_log_loss": 0.5831356293210121,
+                        "group_log_loss": 0.5319384775445886,
+                        "log_loss_gain": 0.05119715177642372,
+                        "base_brier": 0.1975304635398243,
+                        "group_brier": 0.1760265468584229,
+                        "brier_gain": 0.021503916681401454,
+                        "base_mean_probability": 0.38048530497418065,
+                        "group_mean_probability": 0.40522268412442025
+                      },
+                      "10": {
+                        "candidates": 1123,
+                        "positive": 441,
+                        "observed_rate": 0.39269813000890474,
+                        "base_log_loss": 0.5831356293210121,
+                        "group_log_loss": 0.5430218494700276,
+                        "log_loss_gain": 0.0401137798509844,
+                        "base_brier": 0.1975304635398243,
+                        "group_brier": 0.18057951363674796,
+                        "brier_gain": 0.016950949903076357,
+                        "base_mean_probability": 0.38048530497418065,
+                        "group_mean_probability": 0.40540404336364955
+                      }
+                    }
+                  },
+                  "RQ": {
+                    "solver": {
+                      "train_candidates": 3061,
+                      "train_positive": 1106,
+                      "gradient_max": 0.000047254893288856126,
+                      "iterations": 94,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1123,
+                        "positive": 441,
+                        "observed_rate": 0.39269813000890474,
+                        "base_log_loss": 0.5627100558531096,
+                        "group_log_loss": 0.5288377503946642,
+                        "log_loss_gain": 0.03387230545844533,
+                        "base_brier": 0.18951967939316414,
+                        "group_brier": 0.1756805351289247,
+                        "brier_gain": 0.013839144264239446,
+                        "base_mean_probability": 0.3797434084628862,
+                        "group_mean_probability": 0.39731430507585064
+                      },
+                      "10": {
+                        "candidates": 1123,
+                        "positive": 441,
+                        "observed_rate": 0.39269813000890474,
+                        "base_log_loss": 0.5627100558531096,
+                        "group_log_loss": 0.5357880145665864,
+                        "log_loss_gain": 0.02692204128652316,
+                        "base_brier": 0.18951967939316414,
+                        "group_brier": 0.17840026335362028,
+                        "brier_gain": 0.011119416039543866,
+                        "base_mean_probability": 0.3797434084628862,
+                        "group_mean_probability": 0.39797997797055934
+                      }
+                    }
+                  },
+                  "RSC": {
+                    "solver": {
+                      "train_candidates": 3061,
+                      "train_positive": 1106,
+                      "gradient_max": 0.00004537722326125593,
+                      "iterations": 160,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1123,
+                        "positive": 441,
+                        "observed_rate": 0.39269813000890474,
+                        "base_log_loss": 0.577530857721011,
+                        "group_log_loss": 0.5265916195006743,
+                        "log_loss_gain": 0.05093923822033667,
+                        "base_brier": 0.19469219502765397,
+                        "group_brier": 0.17243837095587738,
+                        "brier_gain": 0.0222538240717766,
+                        "base_mean_probability": 0.38144308248476677,
+                        "group_mean_probability": 0.4064995672566007
+                      },
+                      "10": {
+                        "candidates": 1123,
+                        "positive": 441,
+                        "observed_rate": 0.39269813000890474,
+                        "base_log_loss": 0.577530857721011,
+                        "group_log_loss": 0.5378225059855719,
+                        "log_loss_gain": 0.039708351735439046,
+                        "base_brier": 0.19469219502765397,
+                        "group_brier": 0.17717603224456266,
+                        "brier_gain": 0.017516162783091333,
+                        "base_mean_probability": 0.38144308248476677,
+                        "group_mean_probability": 0.40630651663565387
+                      }
+                    }
+                  },
+                  "RQSC": {
+                    "solver": {
+                      "train_candidates": 3061,
+                      "train_positive": 1106,
+                      "gradient_max": 0.0000540653733584473,
+                      "iterations": 165,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1123,
+                        "positive": 441,
+                        "observed_rate": 0.39269813000890474,
+                        "base_log_loss": 0.5547720513058655,
+                        "group_log_loss": 0.5208893477902273,
+                        "log_loss_gain": 0.033882703515638254,
+                        "base_brier": 0.185717189266603,
+                        "group_brier": 0.1714492460718859,
+                        "brier_gain": 0.01426794319471708,
+                        "base_mean_probability": 0.3806892778905825,
+                        "group_mean_probability": 0.39849872297432065
+                      },
+                      "10": {
+                        "candidates": 1123,
+                        "positive": 441,
+                        "observed_rate": 0.39269813000890474,
+                        "base_log_loss": 0.5547720513058655,
+                        "group_log_loss": 0.5281317671635533,
+                        "log_loss_gain": 0.02664028414231232,
+                        "base_brier": 0.185717189266603,
+                        "group_brier": 0.17433348059264703,
+                        "brier_gain": 0.011383708673955934,
+                        "base_mean_probability": 0.3806892778905825,
+                        "group_mean_probability": 0.39884756625723294
+                      }
+                    }
+                  }
+                }
+              },
+              "2010": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "qa": {
+                  "train": 3085,
+                  "train_positive": 1107,
+                  "test": 1558,
+                  "test_positive": 583,
+                  "supported": 1072,
+                  "supported_positive": 421,
+                  "groups": 62
+                },
+                "models": {
+                  "R": {
+                    "solver": {
+                      "train_candidates": 3085,
+                      "train_positive": 1107,
+                      "gradient_max": 0.000022386802174950704,
+                      "iterations": 54,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1072,
+                        "positive": 421,
+                        "observed_rate": 0.3927238805970149,
+                        "base_log_loss": 0.6196285872288445,
+                        "group_log_loss": 0.5785302257607654,
+                        "log_loss_gain": 0.04109836146807914,
+                        "base_brier": 0.21456758513854463,
+                        "group_brier": 0.196124863929281,
+                        "brier_gain": 0.018442721209263612,
+                        "base_mean_probability": 0.3698564611234157,
+                        "group_mean_probability": 0.401821998893464
+                      },
+                      "10": {
+                        "candidates": 1072,
+                        "positive": 421,
+                        "observed_rate": 0.3927238805970149,
+                        "base_log_loss": 0.6196285872288445,
+                        "group_log_loss": 0.5837322607038867,
+                        "log_loss_gain": 0.035896326524957826,
+                        "base_brier": 0.21456758513854463,
+                        "group_brier": 0.19891468959035138,
+                        "brier_gain": 0.015652895548193227,
+                        "base_mean_probability": 0.3698564611234157,
+                        "group_mean_probability": 0.40022144358966927
+                      }
+                    }
+                  },
+                  "RQ": {
+                    "solver": {
+                      "train_candidates": 3085,
+                      "train_positive": 1107,
+                      "gradient_max": 0.000038907876381832907,
+                      "iterations": 102,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1072,
+                        "positive": 421,
+                        "observed_rate": 0.3927238805970149,
+                        "base_log_loss": 0.5948265605345529,
+                        "group_log_loss": 0.5701819223602573,
+                        "log_loss_gain": 0.024644638174295484,
+                        "base_brier": 0.203767555994591,
+                        "group_brier": 0.19209368012829114,
+                        "brier_gain": 0.011673875866299857,
+                        "base_mean_probability": 0.37777104809673845,
+                        "group_mean_probability": 0.40267058735219385
+                      },
+                      "10": {
+                        "candidates": 1072,
+                        "positive": 421,
+                        "observed_rate": 0.3927238805970149,
+                        "base_log_loss": 0.5948265605345529,
+                        "group_log_loss": 0.5717702154076287,
+                        "log_loss_gain": 0.023056345126924106,
+                        "base_brier": 0.203767555994591,
+                        "group_brier": 0.19356715142038183,
+                        "brier_gain": 0.010200404574209164,
+                        "base_mean_probability": 0.37777104809673845,
+                        "group_mean_probability": 0.40197505562372715
+                      }
+                    }
+                  },
+                  "RSC": {
+                    "solver": {
+                      "train_candidates": 3085,
+                      "train_positive": 1107,
+                      "gradient_max": 2.57510457402077e-10,
+                      "iterations": 150,
+                      "solver": "damped_newton"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1072,
+                        "positive": 421,
+                        "observed_rate": 0.3927238805970149,
+                        "base_log_loss": 0.6132703159145839,
+                        "group_log_loss": 0.5730995963940101,
+                        "log_loss_gain": 0.04017071952057395,
+                        "base_brier": 0.21171057614805466,
+                        "group_brier": 0.19305075956012074,
+                        "brier_gain": 0.018659816587933933,
+                        "base_mean_probability": 0.37088591319012715,
+                        "group_mean_probability": 0.40329133722211163
+                      },
+                      "10": {
+                        "candidates": 1072,
+                        "positive": 421,
+                        "observed_rate": 0.3927238805970149,
+                        "base_log_loss": 0.6132703159145839,
+                        "group_log_loss": 0.5779635089472565,
+                        "log_loss_gain": 0.035306806967327416,
+                        "base_brier": 0.21171057614805466,
+                        "group_brier": 0.1957811060025243,
+                        "brier_gain": 0.015929470145530367,
+                        "base_mean_probability": 0.37088591319012715,
+                        "group_mean_probability": 0.4015188503359899
+                      }
+                    }
+                  },
+                  "RQSC": {
+                    "solver": {
+                      "train_candidates": 3085,
+                      "train_positive": 1107,
+                      "gradient_max": 0.00003946365526485973,
+                      "iterations": 162,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1072,
+                        "positive": 421,
+                        "observed_rate": 0.3927238805970149,
+                        "base_log_loss": 0.5881803791941584,
+                        "group_log_loss": 0.5647402289177472,
+                        "log_loss_gain": 0.02344015027641121,
+                        "base_brier": 0.20068653403612297,
+                        "group_brier": 0.1890945181811595,
+                        "brier_gain": 0.01159201585496348,
+                        "base_mean_probability": 0.3784903906709739,
+                        "group_mean_probability": 0.4037318301353897
+                      },
+                      "10": {
+                        "candidates": 1072,
+                        "positive": 421,
+                        "observed_rate": 0.3927238805970149,
+                        "base_log_loss": 0.5881803791941584,
+                        "group_log_loss": 0.5659328001188202,
+                        "log_loss_gain": 0.02224757907533821,
+                        "base_brier": 0.20068653403612297,
+                        "group_brier": 0.19046317078522026,
+                        "brier_gain": 0.010223363250902721,
+                        "base_mean_probability": 0.3784903906709739,
+                        "group_mean_probability": 0.4028092924094314
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "pooled": {
+              "R/2": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 3330,
+                  "positive": 1296,
+                  "observed_rate": 0.3891891891891892,
+                  "base_log_loss": 0.599948568813385,
+                  "group_log_loss": 0.5555384143185025,
+                  "log_loss_gain": 0.0444101544948825,
+                  "base_brier": 0.2055163539838356,
+                  "group_brier": 0.1863327309547299,
+                  "brier_gain": 0.019183623029105677,
+                  "base_mean_probability": 0.3722692396463379,
+                  "group_mean_probability": 0.3961330038555623
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 66,
+                  "log_loss_gain_95": [
+                    0.018842478533149687,
+                    0.07095456750326397
+                  ],
+                  "brier_gain_95": [
+                    0.0076249312382177655,
+                    0.03157457371873955
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2841,
+                  "log_loss_gain_95": [
+                    0.03432047278043913,
+                    0.054419416187615484
+                  ],
+                  "brier_gain_95": [
+                    0.015092209036852114,
+                    0.02324076580276193
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.035253681582934765,
+                  0.04729973784326811
+                ]
+              },
+              "R/10": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 3330,
+                  "positive": 1296,
+                  "observed_rate": 0.3891891891891892,
+                  "base_log_loss": 0.599948568813385,
+                  "group_log_loss": 0.56360806050187,
+                  "log_loss_gain": 0.03634050831151505,
+                  "base_brier": 0.2055163539838356,
+                  "group_brier": 0.18994418506765315,
+                  "brier_gain": 0.015572168916182474,
+                  "base_mean_probability": 0.3722692396463379,
+                  "group_mean_probability": 0.39690714542039784
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 66,
+                  "log_loss_gain_95": [
+                    0.014707856737175035,
+                    0.05949165734981497
+                  ],
+                  "brier_gain_95": [
+                    0.00595707408166376,
+                    0.026140667176361435
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2841,
+                  "log_loss_gain_95": [
+                    0.029806139790232264,
+                    0.042812651746634886
+                  ],
+                  "brier_gain_95": [
+                    0.012739291638702549,
+                    0.018295269843273287
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.028023590616869175,
+                  0.03850860816947044
+                ]
+              },
+              "RQ/2": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 3330,
+                  "positive": 1296,
+                  "observed_rate": 0.3891891891891892,
+                  "base_log_loss": 0.5798099040353979,
+                  "group_log_loss": 0.5527868347278073,
+                  "log_loss_gain": 0.027023069307590568,
+                  "base_brier": 0.1970219686189227,
+                  "group_brier": 0.18541497967938647,
+                  "brier_gain": 0.011606988939536239,
+                  "base_mean_probability": 0.3777458307109618,
+                  "group_mean_probability": 0.39539918749614833
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 66,
+                  "log_loss_gain_95": [
+                    0.008460392540724788,
+                    0.04697070581450856
+                  ],
+                  "brier_gain_95": [
+                    0.003452155351395837,
+                    0.020418943809059648
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2841,
+                  "log_loss_gain_95": [
+                    0.018436758120877618,
+                    0.036052726392149896
+                  ],
+                  "brier_gain_95": [
+                    0.008049639220873327,
+                    0.015169081157439462
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.021171946451205008,
+                  0.02983565694074078
+                ]
+              },
+              "RQ/10": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 3330,
+                  "positive": 1296,
+                  "observed_rate": 0.3891891891891892,
+                  "base_log_loss": 0.5798099040353979,
+                  "group_log_loss": 0.556804029366009,
+                  "log_loss_gain": 0.023005874669388887,
+                  "base_brier": 0.1970219686189227,
+                  "group_brier": 0.18739119816519262,
+                  "brier_gain": 0.009630770453730106,
+                  "base_mean_probability": 0.3777458307109618,
+                  "group_mean_probability": 0.39648002205166505
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 66,
+                  "log_loss_gain_95": [
+                    0.007668948221244499,
+                    0.03990997215727698
+                  ],
+                  "brier_gain_95": [
+                    0.0029898014068908472,
+                    0.017114586866492032
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2841,
+                  "log_loss_gain_95": [
+                    0.017749895485588148,
+                    0.02865056447234272
+                  ],
+                  "brier_gain_95": [
+                    0.007384355142185296,
+                    0.011994389052203795
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.017763154941812416,
+                  0.024999950638687523
+                ]
+              },
+              "RSC/2": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 3330,
+                  "positive": 1296,
+                  "observed_rate": 0.3891891891891892,
+                  "base_log_loss": 0.5939652751855795,
+                  "group_log_loss": 0.5494688855495402,
+                  "log_loss_gain": 0.04449638963603945,
+                  "base_brier": 0.20286108759911817,
+                  "group_brier": 0.18316662548196028,
+                  "brier_gain": 0.019694462117157915,
+                  "base_mean_probability": 0.37139978325954576,
+                  "group_mean_probability": 0.3952089259078585
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 66,
+                  "log_loss_gain_95": [
+                    0.01909425301629116,
+                    0.0717774576445931
+                  ],
+                  "brier_gain_95": [
+                    0.007332216207777111,
+                    0.03305380691881557
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2841,
+                  "log_loss_gain_95": [
+                    0.034485693813451714,
+                    0.05451976230325047
+                  ],
+                  "brier_gain_95": [
+                    0.015485719570590566,
+                    0.02380297463735884
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.03525292164307843,
+                  0.047410368974652214
+                ]
+              },
+              "RSC/10": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 3330,
+                  "positive": 1296,
+                  "observed_rate": 0.3891891891891892,
+                  "base_log_loss": 0.5939652751855795,
+                  "group_log_loss": 0.557677653669516,
+                  "log_loss_gain": 0.036287621516063566,
+                  "base_brier": 0.20286108759911817,
+                  "group_brier": 0.18687382481137474,
+                  "brier_gain": 0.015987262787743445,
+                  "base_mean_probability": 0.37139978325954576,
+                  "group_mean_probability": 0.395919391509615
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 66,
+                  "log_loss_gain_95": [
+                    0.01444800866360779,
+                    0.05925897989741933
+                  ],
+                  "brier_gain_95": [
+                    0.005698647920979984,
+                    0.027049475901413246
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2841,
+                  "log_loss_gain_95": [
+                    0.029648664065199132,
+                    0.04269866331199169
+                  ],
+                  "brier_gain_95": [
+                    0.013143514889747226,
+                    0.01860636355730681
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.027938831550150627,
+                  0.03848196050819231
+                ]
+              },
+              "RQSC/2": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 3330,
+                  "positive": 1296,
+                  "observed_rate": 0.3891891891891892,
+                  "base_log_loss": 0.5729886269201018,
+                  "group_log_loss": 0.545888512572138,
+                  "log_loss_gain": 0.027100114347963767,
+                  "base_brier": 0.19407865873135388,
+                  "group_brier": 0.18212662419293307,
+                  "brier_gain": 0.011952034538420751,
+                  "base_mean_probability": 0.3768995240433756,
+                  "group_mean_probability": 0.3946571167495566
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 66,
+                  "log_loss_gain_95": [
+                    0.00846778548700127,
+                    0.046521495054512536
+                  ],
+                  "brier_gain_95": [
+                    0.003328222572488611,
+                    0.02112292476587948
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2841,
+                  "log_loss_gain_95": [
+                    0.01893192528369263,
+                    0.035629463122556514
+                  ],
+                  "brier_gain_95": [
+                    0.008589237982023103,
+                    0.015364134172628259
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.021308653834369903,
+                  0.029878346087068377
+                ]
+              },
+              "RQSC/10": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 3330,
+                  "positive": 1296,
+                  "observed_rate": 0.3891891891891892,
+                  "base_log_loss": 0.5729886269201018,
+                  "group_log_loss": 0.5501090126757517,
+                  "log_loss_gain": 0.022879614244350026,
+                  "base_brier": 0.19407865873135388,
+                  "group_brier": 0.18420869203388562,
+                  "brier_gain": 0.009869966697468218,
+                  "base_mean_probability": 0.3768995240433756,
+                  "group_mean_probability": 0.395621899628323
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 66,
+                  "log_loss_gain_95": [
+                    0.007748405190662739,
+                    0.03946353004287227
+                  ],
+                  "brier_gain_95": [
+                    0.0029254371606910376,
+                    0.017360220158014205
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2841,
+                  "log_loss_gain_95": [
+                    0.01753517745348823,
+                    0.028243067945503294
+                  ],
+                  "brier_gain_95": [
+                    0.007659058942958741,
+                    0.01217618628265336
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.0177340959217451,
+                  0.02480820193484477
+                ]
+              }
+            },
+            "paired_group_gain_overlap": {
+              "2": {
+                "mean": -0.00007704504037319526,
+                "sire": [
+                  -0.0017889803442771774,
+                  0.0015120790816082071
+                ],
+                "dam": [
+                  -0.0014720263858623783,
+                  0.0012853850915917318
+                ]
+              },
+              "10": {
+                "mean": 0.00012626042503886088,
+                "sire": [
+                  -0.0008876280310952593,
+                  0.0011797395901641473
+                ],
+                "dam": [
+                  -0.0007365770540410805,
+                  0.0009416064256134794
+                ]
+              }
+            }
+          },
+          "earlier_cohort_only": {
+            "candidates": 4643,
+            "positive": 1690,
+            "folds": {
+              "2009": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "qa": {
+                  "train": 1503,
+                  "train_positive": 523,
+                  "test": 1582,
+                  "test_positive": 584,
+                  "supported": 1007,
+                  "supported_positive": 417,
+                  "groups": 47
+                },
+                "models": {
+                  "R": {
+                    "solver": {
+                      "train_candidates": 1503,
+                      "train_positive": 523,
+                      "gradient_max": 0.000015585271973733716,
+                      "iterations": 56,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1007,
+                        "positive": 417,
+                        "observed_rate": 0.4141012909632572,
+                        "base_log_loss": 0.5931994817867065,
+                        "group_log_loss": 0.5453802087017369,
+                        "log_loss_gain": 0.04781927308496945,
+                        "base_brier": 0.20189448411767472,
+                        "group_brier": 0.1819071751162328,
+                        "brier_gain": 0.01998730900144191,
+                        "base_mean_probability": 0.3780503645601592,
+                        "group_mean_probability": 0.42004955296240265
+                      },
+                      "10": {
+                        "candidates": 1007,
+                        "positive": 417,
+                        "observed_rate": 0.4141012909632572,
+                        "base_log_loss": 0.5931994817867065,
+                        "group_log_loss": 0.5601160645477562,
+                        "log_loss_gain": 0.03308341723895011,
+                        "base_brier": 0.20189448411767472,
+                        "group_brier": 0.18809382141657438,
+                        "brier_gain": 0.013800662701100341,
+                        "base_mean_probability": 0.3780503645601592,
+                        "group_mean_probability": 0.4045599229757495
+                      }
+                    }
+                  },
+                  "RQ": {
+                    "solver": {
+                      "train_candidates": 1503,
+                      "train_positive": 523,
+                      "gradient_max": 0.00007102524397831211,
+                      "iterations": 92,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1007,
+                        "positive": 417,
+                        "observed_rate": 0.4141012909632572,
+                        "base_log_loss": 0.5779711991353677,
+                        "group_log_loss": 0.5442241305169238,
+                        "log_loss_gain": 0.033747068618443815,
+                        "base_brier": 0.19617727275204747,
+                        "group_brier": 0.18199866126270192,
+                        "brier_gain": 0.014178611489345547,
+                        "base_mean_probability": 0.3814255421114683,
+                        "group_mean_probability": 0.41245626717017025
+                      },
+                      "10": {
+                        "candidates": 1007,
+                        "positive": 417,
+                        "observed_rate": 0.4141012909632572,
+                        "base_log_loss": 0.5779711991353677,
+                        "group_log_loss": 0.5545930865541316,
+                        "log_loss_gain": 0.0233781125812359,
+                        "base_brier": 0.19617727275204747,
+                        "group_brier": 0.18635233199448667,
+                        "brier_gain": 0.009824940757560829,
+                        "base_mean_probability": 0.3814255421114683,
+                        "group_mean_probability": 0.4013879362149164
+                      }
+                    }
+                  },
+                  "RSC": {
+                    "solver": {
+                      "train_candidates": 1503,
+                      "train_positive": 523,
+                      "gradient_max": 0.00006112486685713042,
+                      "iterations": 105,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1007,
+                        "positive": 417,
+                        "observed_rate": 0.4141012909632572,
+                        "base_log_loss": 0.5930897570928386,
+                        "group_log_loss": 0.5469896379917504,
+                        "log_loss_gain": 0.04610011910108824,
+                        "base_brier": 0.20112678751140575,
+                        "group_brier": 0.1806048585723886,
+                        "brier_gain": 0.02052192893901716,
+                        "base_mean_probability": 0.37798106364006195,
+                        "group_mean_probability": 0.421013849120567
+                      },
+                      "10": {
+                        "candidates": 1007,
+                        "positive": 417,
+                        "observed_rate": 0.4141012909632572,
+                        "base_log_loss": 0.5930897570928386,
+                        "group_log_loss": 0.5611182702457558,
+                        "log_loss_gain": 0.03197148684708281,
+                        "base_brier": 0.20112678751140575,
+                        "group_brier": 0.18715840002906786,
+                        "brier_gain": 0.013968387482337872,
+                        "base_mean_probability": 0.37798106364006195,
+                        "group_mean_probability": 0.40438411481540487
+                      }
+                    }
+                  },
+                  "RQSC": {
+                    "solver": {
+                      "train_candidates": 1503,
+                      "train_positive": 523,
+                      "gradient_max": 0.00003571071468072562,
+                      "iterations": 117,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1007,
+                        "positive": 417,
+                        "observed_rate": 0.4141012909632572,
+                        "base_log_loss": 0.5768514405210085,
+                        "group_log_loss": 0.5441266614932426,
+                        "log_loss_gain": 0.03272477902776574,
+                        "base_brier": 0.19543561777071572,
+                        "group_brier": 0.1807016109101705,
+                        "brier_gain": 0.014734006860545176,
+                        "base_mean_probability": 0.3818931618594567,
+                        "group_mean_probability": 0.41383951003899944
+                      },
+                      "10": {
+                        "candidates": 1007,
+                        "positive": 417,
+                        "observed_rate": 0.4141012909632572,
+                        "base_log_loss": 0.5768514405210085,
+                        "group_log_loss": 0.5542269247053621,
+                        "log_loss_gain": 0.022624515815646316,
+                        "base_brier": 0.19543561777071572,
+                        "group_brier": 0.1854650289465505,
+                        "brier_gain": 0.009970588824165185,
+                        "base_mean_probability": 0.3818931618594567,
+                        "group_mean_probability": 0.4016905923641635
+                      }
+                    }
+                  }
+                }
+              },
+              "2010": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "qa": {
+                  "train": 3085,
+                  "train_positive": 1107,
+                  "test": 1558,
+                  "test_positive": 583,
+                  "supported": 1072,
+                  "supported_positive": 421,
+                  "groups": 62
+                },
+                "models": {
+                  "R": {
+                    "solver": {
+                      "train_candidates": 3085,
+                      "train_positive": 1107,
+                      "gradient_max": 0.000022386802174950704,
+                      "iterations": 54,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1072,
+                        "positive": 421,
+                        "observed_rate": 0.3927238805970149,
+                        "base_log_loss": 0.6196285872288445,
+                        "group_log_loss": 0.5785302257607654,
+                        "log_loss_gain": 0.04109836146807914,
+                        "base_brier": 0.21456758513854463,
+                        "group_brier": 0.196124863929281,
+                        "brier_gain": 0.018442721209263612,
+                        "base_mean_probability": 0.3698564611234157,
+                        "group_mean_probability": 0.401821998893464
+                      },
+                      "10": {
+                        "candidates": 1072,
+                        "positive": 421,
+                        "observed_rate": 0.3927238805970149,
+                        "base_log_loss": 0.6196285872288445,
+                        "group_log_loss": 0.5837322607038867,
+                        "log_loss_gain": 0.035896326524957826,
+                        "base_brier": 0.21456758513854463,
+                        "group_brier": 0.19891468959035138,
+                        "brier_gain": 0.015652895548193227,
+                        "base_mean_probability": 0.3698564611234157,
+                        "group_mean_probability": 0.40022144358966927
+                      }
+                    }
+                  },
+                  "RQ": {
+                    "solver": {
+                      "train_candidates": 3085,
+                      "train_positive": 1107,
+                      "gradient_max": 0.000038907876381832907,
+                      "iterations": 102,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1072,
+                        "positive": 421,
+                        "observed_rate": 0.3927238805970149,
+                        "base_log_loss": 0.5948265605345529,
+                        "group_log_loss": 0.5701819223602573,
+                        "log_loss_gain": 0.024644638174295484,
+                        "base_brier": 0.203767555994591,
+                        "group_brier": 0.19209368012829114,
+                        "brier_gain": 0.011673875866299857,
+                        "base_mean_probability": 0.37777104809673845,
+                        "group_mean_probability": 0.40267058735219385
+                      },
+                      "10": {
+                        "candidates": 1072,
+                        "positive": 421,
+                        "observed_rate": 0.3927238805970149,
+                        "base_log_loss": 0.5948265605345529,
+                        "group_log_loss": 0.5717702154076287,
+                        "log_loss_gain": 0.023056345126924106,
+                        "base_brier": 0.203767555994591,
+                        "group_brier": 0.19356715142038183,
+                        "brier_gain": 0.010200404574209164,
+                        "base_mean_probability": 0.37777104809673845,
+                        "group_mean_probability": 0.40197505562372715
+                      }
+                    }
+                  },
+                  "RSC": {
+                    "solver": {
+                      "train_candidates": 3085,
+                      "train_positive": 1107,
+                      "gradient_max": 2.57510457402077e-10,
+                      "iterations": 150,
+                      "solver": "damped_newton"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1072,
+                        "positive": 421,
+                        "observed_rate": 0.3927238805970149,
+                        "base_log_loss": 0.6132703159145839,
+                        "group_log_loss": 0.5730995963940101,
+                        "log_loss_gain": 0.04017071952057395,
+                        "base_brier": 0.21171057614805466,
+                        "group_brier": 0.19305075956012074,
+                        "brier_gain": 0.018659816587933933,
+                        "base_mean_probability": 0.37088591319012715,
+                        "group_mean_probability": 0.40329133722211163
+                      },
+                      "10": {
+                        "candidates": 1072,
+                        "positive": 421,
+                        "observed_rate": 0.3927238805970149,
+                        "base_log_loss": 0.6132703159145839,
+                        "group_log_loss": 0.5779635089472565,
+                        "log_loss_gain": 0.035306806967327416,
+                        "base_brier": 0.21171057614805466,
+                        "group_brier": 0.1957811060025243,
+                        "brier_gain": 0.015929470145530367,
+                        "base_mean_probability": 0.37088591319012715,
+                        "group_mean_probability": 0.4015188503359899
+                      }
+                    }
+                  },
+                  "RQSC": {
+                    "solver": {
+                      "train_candidates": 3085,
+                      "train_positive": 1107,
+                      "gradient_max": 0.00003946365526485973,
+                      "iterations": 162,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1072,
+                        "positive": 421,
+                        "observed_rate": 0.3927238805970149,
+                        "base_log_loss": 0.5881803791941584,
+                        "group_log_loss": 0.5647402289177472,
+                        "log_loss_gain": 0.02344015027641121,
+                        "base_brier": 0.20068653403612297,
+                        "group_brier": 0.1890945181811595,
+                        "brier_gain": 0.01159201585496348,
+                        "base_mean_probability": 0.3784903906709739,
+                        "group_mean_probability": 0.4037318301353897
+                      },
+                      "10": {
+                        "candidates": 1072,
+                        "positive": 421,
+                        "observed_rate": 0.3927238805970149,
+                        "base_log_loss": 0.5881803791941584,
+                        "group_log_loss": 0.5659328001188202,
+                        "log_loss_gain": 0.02224757907533821,
+                        "base_brier": 0.20068653403612297,
+                        "group_brier": 0.19046317078522026,
+                        "brier_gain": 0.010223363250902721,
+                        "base_mean_probability": 0.3784903906709739,
+                        "group_mean_probability": 0.4028092924094314
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "pooled": {
+              "R/2": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 2079,
+                  "positive": 838,
+                  "observed_rate": 0.4030784030784031,
+                  "base_log_loss": 0.6068271879117532,
+                  "group_log_loss": 0.5624734353911446,
+                  "log_loss_gain": 0.0443537525206085,
+                  "base_brier": 0.2084291470779309,
+                  "group_brier": 0.18923827776538513,
+                  "brier_gain": 0.01919086931254574,
+                  "base_mean_probability": 0.37382532151822123,
+                  "group_mean_probability": 0.4106508334040081
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 63,
+                  "log_loss_gain_95": [
+                    0.016741025651304028,
+                    0.07604267848215465
+                  ],
+                  "brier_gain_95": [
+                    0.006376249486358684,
+                    0.033974355293348614
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 1921,
+                  "log_loss_gain_95": [
+                    0.03200151313045833,
+                    0.056992067470536555
+                  ],
+                  "brier_gain_95": [
+                    0.014103145930557648,
+                    0.024374268559717537
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.03445445132329626,
+                  0.047448905977664865
+                ]
+              },
+              "R/10": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 2079,
+                  "positive": 838,
+                  "observed_rate": 0.4030784030784031,
+                  "base_log_loss": 0.6068271879117532,
+                  "group_log_loss": 0.5722933431814127,
+                  "log_loss_gain": 0.03453384473034033,
+                  "base_brier": 0.2084291470779309,
+                  "group_brier": 0.19367341289434684,
+                  "brier_gain": 0.014755734183584024,
+                  "base_mean_probability": 0.37382532151822123,
+                  "group_mean_probability": 0.4023228619358851
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 63,
+                  "log_loss_gain_95": [
+                    0.012570762637343092,
+                    0.059248690140721226
+                  ],
+                  "brier_gain_95": [
+                    0.005093489023015131,
+                    0.026074129134028724
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 1921,
+                  "log_loss_gain_95": [
+                    0.027026416605557185,
+                    0.04223034910463458
+                  ],
+                  "brier_gain_95": [
+                    0.011682201292306455,
+                    0.018184562158511088
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.02614255282952888,
+                  0.03663292296668303
+                ]
+              },
+              "RQ/2": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 2079,
+                  "positive": 838,
+                  "observed_rate": 0.4030784030784031,
+                  "base_log_loss": 0.5866623715355248,
+                  "group_log_loss": 0.5576088120253672,
+                  "log_loss_gain": 0.029053559510157614,
+                  "base_brier": 0.20009106959476353,
+                  "group_brier": 0.1872039812357234,
+                  "brier_gain": 0.01288708835904012,
+                  "base_mean_probability": 0.3795411661692892,
+                  "group_mean_probability": 0.4074104524684527
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 63,
+                  "log_loss_gain_95": [
+                    0.00784502971210078,
+                    0.05274038885768619
+                  ],
+                  "brier_gain_95": [
+                    0.0032596167135945232,
+                    0.024086031042917306
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 1921,
+                  "log_loss_gain_95": [
+                    0.018908459768740237,
+                    0.039999117451610756
+                  ],
+                  "brier_gain_95": [
+                    0.008703672859192987,
+                    0.01733732012552447
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.022147734060757793,
+                  0.0323496060098722
+                ]
+              },
+              "RQ/10": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 2079,
+                  "positive": 838,
+                  "observed_rate": 0.4030784030784031,
+                  "base_log_loss": 0.5866623715355248,
+                  "group_log_loss": 0.5634501727162042,
+                  "log_loss_gain": 0.02321219881932044,
+                  "base_brier": 0.20009106959476353,
+                  "group_brier": 0.19007252748489534,
+                  "brier_gain": 0.010018542109868196,
+                  "base_mean_probability": 0.3795411661692892,
+                  "group_mean_probability": 0.4016906740726582
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 63,
+                  "log_loss_gain_95": [
+                    0.007191802496206639,
+                    0.040998532493087436
+                  ],
+                  "brier_gain_95": [
+                    0.002788502648978995,
+                    0.01820055804065699
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 1921,
+                  "log_loss_gain_95": [
+                    0.01673250260497189,
+                    0.029681184304075955
+                  ],
+                  "brier_gain_95": [
+                    0.007448645255359178,
+                    0.012757656288614947
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.01750383845620389,
+                  0.0253124036896704
+                ]
+              },
+              "RSC/2": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 2079,
+                  "positive": 838,
+                  "observed_rate": 0.4030784030784031,
+                  "base_log_loss": 0.6034955094049651,
+                  "group_log_loss": 0.5604527815257678,
+                  "log_loss_gain": 0.043042727879197266,
+                  "base_brier": 0.20658413307104387,
+                  "group_brier": 0.18702236980800616,
+                  "brier_gain": 0.019561763263037737,
+                  "base_mean_probability": 0.3743225733647708,
+                  "group_mean_probability": 0.4118755457270393
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 63,
+                  "log_loss_gain_95": [
+                    0.015345423718605688,
+                    0.07539963182428074
+                  ],
+                  "brier_gain_95": [
+                    0.006077355952837417,
+                    0.0359614001067929
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 1921,
+                  "log_loss_gain_95": [
+                    0.030411880722038584,
+                    0.05606019347291289
+                  ],
+                  "brier_gain_95": [
+                    0.014516830117487953,
+                    0.024856923826473715
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.033004740003055845,
+                  0.04611125399787901
+                ]
+              },
+              "RSC/10": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 2079,
+                  "positive": 838,
+                  "observed_rate": 0.4030784030784031,
+                  "base_log_loss": 0.6034955094049651,
+                  "group_log_loss": 0.5698042230538409,
+                  "log_loss_gain": 0.03369128635112428,
+                  "base_brier": 0.20658413307104387,
+                  "group_brier": 0.19160454760172071,
+                  "brier_gain": 0.01497958546932313,
+                  "base_mean_probability": 0.3743225733647708,
+                  "group_mean_probability": 0.4029066912839316
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 63,
+                  "log_loss_gain_95": [
+                    0.012056903692067251,
+                    0.058889565412944406
+                  ],
+                  "brier_gain_95": [
+                    0.004848127426471525,
+                    0.027165867268216563
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 1921,
+                  "log_loss_gain_95": [
+                    0.025849207746173594,
+                    0.04183410909336677
+                  ],
+                  "brier_gain_95": [
+                    0.011835077765554492,
+                    0.01823005149261206
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.025305311538211035,
+                  0.03578778662048733
+                ]
+              },
+              "RQSC/2": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 2079,
+                  "positive": 838,
+                  "observed_rate": 0.4030784030784031,
+                  "base_log_loss": 0.5826930096684911,
+                  "group_log_loss": 0.5547556871205004,
+                  "log_loss_gain": 0.02793732254799082,
+                  "base_brier": 0.19814316093402334,
+                  "group_brier": 0.185029266799781,
+                  "brier_gain": 0.01311389413424235,
+                  "base_mean_probability": 0.38013858239141746,
+                  "group_mean_probability": 0.40862766162309294
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 63,
+                  "log_loss_gain_95": [
+                    0.006914516583745321,
+                    0.05138991987325913
+                  ],
+                  "brier_gain_95": [
+                    0.003015725505499469,
+                    0.025482365900945318
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 1921,
+                  "log_loss_gain_95": [
+                    0.017339478059997974,
+                    0.038815349000705136
+                  ],
+                  "brier_gain_95": [
+                    0.008847671345479117,
+                    0.01739718249646955
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.021032220043151424,
+                  0.03115827127487127
+                ]
+              },
+              "RQSC/10": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 2079,
+                  "positive": 838,
+                  "observed_rate": 0.4030784030784031,
+                  "base_log_loss": 0.5826930096684911,
+                  "group_log_loss": 0.5602628546924843,
+                  "log_loss_gain": 0.022430154976006925,
+                  "base_brier": 0.19814316093402334,
+                  "group_brier": 0.18804223339631193,
+                  "brier_gain": 0.010100927537711428,
+                  "base_mean_probability": 0.38013858239141746,
+                  "group_mean_probability": 0.4022674304827432
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 63,
+                  "log_loss_gain_95": [
+                    0.006925956272183938,
+                    0.03993325163631183
+                  ],
+                  "brier_gain_95": [
+                    0.0026650849036812785,
+                    0.01896394456546328
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 1921,
+                  "log_loss_gain_95": [
+                    0.01608378315677936,
+                    0.028934880287431092
+                  ],
+                  "brier_gain_95": [
+                    0.007493225291801801,
+                    0.012732769783145192
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.016849589817411015,
+                  0.024474933210786552
+                ]
+              }
+            },
+            "paired_group_gain_overlap": {
+              "2": {
+                "mean": 0.001116236962166799,
+                "sire": [
+                  -0.0004099961188162447,
+                  0.0027521255685145655
+                ],
+                "dam": [
+                  -0.0006725636546124052,
+                  0.002873273413601882
+                ]
+              },
+              "10": {
+                "mean": 0.000782043843313513,
+                "sire": [
+                  -0.00011885712502255365,
+                  0.0017206112811593377
+                ],
+                "dam": [
+                  -0.0002685704659191691,
+                  0.0018420315913258037
+                ]
+              }
+            }
+          }
+        }
+      },
+      "partial80": {
+        "male": {
+          "coverage": {
+            "retained": {
+              "candidates": 5611,
+              "positive": 31,
+              "child_links": 2626,
+              "mean_original_performance": 0.48133945992570554,
+              "mean_original_starts": 9.879700588130458
+            },
+            "excluded": {
+              "candidates": 235,
+              "positive": 6,
+              "child_links": 100,
+              "mean_original_performance": 0.5231678082438578,
+              "mean_original_starts": 9.029787234042553
+            }
+          },
+          "leave_one_cohort": {
+            "candidates": 5611,
+            "positive": 31,
+            "folds": {
+              "2008": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "qa": {
+                  "train": 3749,
+                  "train_positive": 19,
+                  "test": 1862,
+                  "test_positive": 12,
+                  "supported": 1464,
+                  "supported_positive": 11,
+                  "groups": 65
+                },
+                "models": {
+                  "R": {
+                    "solver": {
+                      "train_candidates": 3749,
+                      "train_positive": 19,
+                      "gradient_max": 0.0000028155118165784643,
+                      "iterations": 30,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1464,
+                        "positive": 11,
+                        "observed_rate": 0.007513661202185792,
+                        "base_log_loss": 0.03266306640480612,
+                        "group_log_loss": 0.03177533567705523,
+                        "log_loss_gain": 0.0008877307277508837,
+                        "base_brier": 0.007102582866396485,
+                        "group_brier": 0.006995136664296934,
+                        "brier_gain": 0.0001074462020995513,
+                        "base_mean_probability": 0.006542825991115166,
+                        "group_mean_probability": 0.007816005943188147
+                      },
+                      "10": {
+                        "candidates": 1464,
+                        "positive": 11,
+                        "observed_rate": 0.007513661202185792,
+                        "base_log_loss": 0.03266306640480612,
+                        "group_log_loss": 0.032171694869801405,
+                        "log_loss_gain": 0.0004913715350047086,
+                        "base_brier": 0.007102582866396485,
+                        "group_brier": 0.007076997080063479,
+                        "brier_gain": 0.00002558578633300659,
+                        "base_mean_probability": 0.006542825991115166,
+                        "group_mean_probability": 0.006877813293625819
+                      }
+                    }
+                  },
+                  "RQ": {
+                    "solver": {
+                      "train_candidates": 3749,
+                      "train_positive": 19,
+                      "gradient_max": 4.875761033806825e-7,
+                      "iterations": 46,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1464,
+                        "positive": 11,
+                        "observed_rate": 0.007513661202185792,
+                        "base_log_loss": 0.03220358383211522,
+                        "group_log_loss": 0.03137339088085228,
+                        "log_loss_gain": 0.0008301929512629398,
+                        "base_brier": 0.00700351433459376,
+                        "group_brier": 0.006854646976612439,
+                        "brier_gain": 0.00014886735798132274,
+                        "base_mean_probability": 0.0063743513548155965,
+                        "group_mean_probability": 0.007539481062158452
+                      },
+                      "10": {
+                        "candidates": 1464,
+                        "positive": 11,
+                        "observed_rate": 0.007513661202185792,
+                        "base_log_loss": 0.03220358383211522,
+                        "group_log_loss": 0.03174812787078924,
+                        "log_loss_gain": 0.0004554559613259763,
+                        "base_brier": 0.00700351433459376,
+                        "group_brier": 0.006966032609247331,
+                        "brier_gain": 0.000037481725346430206,
+                        "base_mean_probability": 0.0063743513548155965,
+                        "group_mean_probability": 0.0066973180434099725
+                      }
+                    }
+                  },
+                  "RSC": {
+                    "solver": {
+                      "train_candidates": 3749,
+                      "train_positive": 19,
+                      "gradient_max": 0.000003530389550920887,
+                      "iterations": 58,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1464,
+                        "positive": 11,
+                        "observed_rate": 0.007513661202185792,
+                        "base_log_loss": 0.02993905015731219,
+                        "group_log_loss": 0.02927844479990556,
+                        "log_loss_gain": 0.0006606053574066352,
+                        "base_brier": 0.007245691221091482,
+                        "group_brier": 0.0070452731188804,
+                        "brier_gain": 0.0002004181022110818,
+                        "base_mean_probability": 0.0072564888624446575,
+                        "group_mean_probability": 0.008385042219039992
+                      },
+                      "10": {
+                        "candidates": 1464,
+                        "positive": 11,
+                        "observed_rate": 0.007513661202185792,
+                        "base_log_loss": 0.02993905015731219,
+                        "group_log_loss": 0.029592848800998547,
+                        "log_loss_gain": 0.00034620135631364485,
+                        "base_brier": 0.007245691221091482,
+                        "group_brier": 0.007179422582029509,
+                        "brier_gain": 0.00006626863906197249,
+                        "base_mean_probability": 0.0072564888624446575,
+                        "group_mean_probability": 0.007554654007425533
+                      }
+                    }
+                  },
+                  "RQSC": {
+                    "solver": {
+                      "train_candidates": 3749,
+                      "train_positive": 19,
+                      "gradient_max": 0.0000016683899415337322,
+                      "iterations": 59,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1464,
+                        "positive": 11,
+                        "observed_rate": 0.007513661202185792,
+                        "base_log_loss": 0.029933486379542802,
+                        "group_log_loss": 0.02951006140233862,
+                        "log_loss_gain": 0.0004234249772041813,
+                        "base_brier": 0.007325208382500256,
+                        "group_brier": 0.007131314079842085,
+                        "brier_gain": 0.00019389430265817205,
+                        "base_mean_probability": 0.007908454310236054,
+                        "group_mean_probability": 0.00882451219427634
+                      },
+                      "10": {
+                        "candidates": 1464,
+                        "positive": 11,
+                        "observed_rate": 0.007513661202185792,
+                        "base_log_loss": 0.029933486379542802,
+                        "group_log_loss": 0.02970816211301626,
+                        "log_loss_gain": 0.00022532426652654335,
+                        "base_brier": 0.007325208382500256,
+                        "group_brier": 0.007262529573182477,
+                        "brier_gain": 0.00006267880931777953,
+                        "base_mean_probability": 0.007908454310236054,
+                        "group_mean_probability": 0.008167107070018886
+                      }
+                    }
+                  }
+                }
+              },
+              "2009": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "qa": {
+                  "train": 3654,
+                  "train_positive": 18,
+                  "test": 1957,
+                  "test_positive": 13,
+                  "supported": 1408,
+                  "supported_positive": 12,
+                  "groups": 70
+                },
+                "models": {
+                  "R": {
+                    "solver": {
+                      "train_candidates": 3654,
+                      "train_positive": 18,
+                      "gradient_max": 8.413707541787829e-7,
+                      "iterations": 34,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1408,
+                        "positive": 12,
+                        "observed_rate": 0.008522727272727272,
+                        "base_log_loss": 0.03540903301592358,
+                        "group_log_loss": 0.03348610901327993,
+                        "log_loss_gain": 0.0019229240026436474,
+                        "base_brier": 0.007812856872928386,
+                        "group_brier": 0.007563513635912211,
+                        "brier_gain": 0.0002493432370161747,
+                        "base_mean_probability": 0.005276445660032683,
+                        "group_mean_probability": 0.006220407241710904
+                      },
+                      "10": {
+                        "candidates": 1408,
+                        "positive": 12,
+                        "observed_rate": 0.008522727272727272,
+                        "base_log_loss": 0.03540903301592358,
+                        "group_log_loss": 0.034615128561711,
+                        "log_loss_gain": 0.0007939044542125816,
+                        "base_brier": 0.007812856872928386,
+                        "group_brier": 0.007733667659117384,
+                        "brier_gain": 0.00007918921381100074,
+                        "base_mean_probability": 0.005276445660032683,
+                        "group_mean_probability": 0.005538972369692626
+                      }
+                    }
+                  },
+                  "RQ": {
+                    "solver": {
+                      "train_candidates": 3654,
+                      "train_positive": 18,
+                      "gradient_max": 0.0000011635720776892455,
+                      "iterations": 44,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1408,
+                        "positive": 12,
+                        "observed_rate": 0.008522727272727272,
+                        "base_log_loss": 0.03589881204913325,
+                        "group_log_loss": 0.0342909984274988,
+                        "log_loss_gain": 0.0016078136216344462,
+                        "base_brier": 0.007883555666106596,
+                        "group_brier": 0.0076709354090707975,
+                        "brier_gain": 0.0002126202570357994,
+                        "base_mean_probability": 0.005533826238793418,
+                        "group_mean_probability": 0.0064643723379194905
+                      },
+                      "10": {
+                        "candidates": 1408,
+                        "positive": 12,
+                        "observed_rate": 0.008522727272727272,
+                        "base_log_loss": 0.03589881204913325,
+                        "group_log_loss": 0.035212753521739755,
+                        "log_loss_gain": 0.0006860585273934933,
+                        "base_brier": 0.007883555666106596,
+                        "group_brier": 0.00781458421581278,
+                        "brier_gain": 0.00006897145029381518,
+                        "base_mean_probability": 0.005533826238793418,
+                        "group_mean_probability": 0.005805918521407455
+                      }
+                    }
+                  },
+                  "RSC": {
+                    "solver": {
+                      "train_candidates": 3654,
+                      "train_positive": 18,
+                      "gradient_max": 0.0000024259367866763526,
+                      "iterations": 66,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1408,
+                        "positive": 12,
+                        "observed_rate": 0.008522727272727272,
+                        "base_log_loss": 0.02880399730407993,
+                        "group_log_loss": 0.027151986828857787,
+                        "log_loss_gain": 0.0016520104752221485,
+                        "base_brier": 0.007252642793745544,
+                        "group_brier": 0.006897763821365663,
+                        "brier_gain": 0.00035487897237988,
+                        "base_mean_probability": 0.005070435566653054,
+                        "group_mean_probability": 0.005915734787577967
+                      },
+                      "10": {
+                        "candidates": 1408,
+                        "positive": 12,
+                        "observed_rate": 0.008522727272727272,
+                        "base_log_loss": 0.02880399730407993,
+                        "group_log_loss": 0.02812986323589969,
+                        "log_loss_gain": 0.0006741340681802395,
+                        "base_brier": 0.007252642793745544,
+                        "group_brier": 0.00713373741924253,
+                        "brier_gain": 0.0001189053745030148,
+                        "base_mean_probability": 0.005070435566653054,
+                        "group_mean_probability": 0.00531567677857912
+                      }
+                    }
+                  },
+                  "RQSC": {
+                    "solver": {
+                      "train_candidates": 3654,
+                      "train_positive": 18,
+                      "gradient_max": 0.0000017763092732825392,
+                      "iterations": 75,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1408,
+                        "positive": 12,
+                        "observed_rate": 0.008522727272727272,
+                        "base_log_loss": 0.028631335380831943,
+                        "group_log_loss": 0.027493540255277615,
+                        "log_loss_gain": 0.001137795125554329,
+                        "base_brier": 0.00714794519431158,
+                        "group_brier": 0.006858733615402823,
+                        "brier_gain": 0.0002892115789087577,
+                        "base_mean_probability": 0.005318574524464097,
+                        "group_mean_probability": 0.006141508192959424
+                      },
+                      "10": {
+                        "candidates": 1408,
+                        "positive": 12,
+                        "observed_rate": 0.008522727272727272,
+                        "base_log_loss": 0.028631335380831943,
+                        "group_log_loss": 0.028137767685872964,
+                        "log_loss_gain": 0.0004935676949589805,
+                        "base_brier": 0.00714794519431158,
+                        "group_brier": 0.007046405587988097,
+                        "brier_gain": 0.00010153960632348406,
+                        "base_mean_probability": 0.005318574524464097,
+                        "group_mean_probability": 0.005572272312806035
+                      }
+                    }
+                  }
+                }
+              },
+              "2010": {
+                "status": "HOLD_FOLD_SUPPORT",
+                "qa": {
+                  "train": 3819,
+                  "train_positive": 25,
+                  "test": 1792,
+                  "test_positive": 6,
+                  "supported": 1240,
+                  "supported_positive": 4,
+                  "groups": 75
+                }
+              }
+            },
+            "pooled": {
+              "R/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2,
+                "required_folds": 3
+              },
+              "R/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2,
+                "required_folds": 3
+              },
+              "RQ/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2,
+                "required_folds": 3
+              },
+              "RQ/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2,
+                "required_folds": 3
+              },
+              "RSC/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2,
+                "required_folds": 3
+              },
+              "RSC/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2,
+                "required_folds": 3
+              },
+              "RQSC/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2,
+                "required_folds": 3
+              },
+              "RQSC/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2,
+                "required_folds": 3
+              }
+            },
+            "paired_group_gain_overlap": {}
+          },
+          "earlier_cohort_only": {
+            "candidates": 5611,
+            "positive": 31,
+            "folds": {
+              "2009": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "qa": {
+                  "train": 1862,
+                  "train_positive": 12,
+                  "test": 1957,
+                  "test_positive": 13,
+                  "supported": 1377,
+                  "supported_positive": 11,
+                  "groups": 62
+                },
+                "models": {
+                  "R": {
+                    "solver": {
+                      "train_candidates": 1862,
+                      "train_positive": 12,
+                      "gradient_max": 0.0000019750226880241827,
+                      "iterations": 33,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1377,
+                        "positive": 11,
+                        "observed_rate": 0.007988380537400145,
+                        "base_log_loss": 0.03372458125901383,
+                        "group_log_loss": 0.03217566428523044,
+                        "log_loss_gain": 0.001548916973783392,
+                        "base_brier": 0.007307054684688326,
+                        "group_brier": 0.007140950638534532,
+                        "brier_gain": 0.00016610404615379306,
+                        "base_mean_probability": 0.006334194779274935,
+                        "group_mean_probability": 0.007310277726082122
+                      },
+                      "10": {
+                        "candidates": 1377,
+                        "positive": 11,
+                        "observed_rate": 0.007988380537400145,
+                        "base_log_loss": 0.03372458125901383,
+                        "group_log_loss": 0.03312528114529813,
+                        "log_loss_gain": 0.0005993001137157059,
+                        "base_brier": 0.007307054684688326,
+                        "group_brier": 0.007254706154986688,
+                        "brier_gain": 0.00005234852970163752,
+                        "base_mean_probability": 0.006334194779274935,
+                        "group_mean_probability": 0.006571618869755961
+                      }
+                    }
+                  },
+                  "RQ": {
+                    "solver": {
+                      "train_candidates": 1862,
+                      "train_positive": 12,
+                      "gradient_max": 5.554905330718007e-7,
+                      "iterations": 41,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1377,
+                        "positive": 11,
+                        "observed_rate": 0.007988380537400145,
+                        "base_log_loss": 0.0339017862891037,
+                        "group_log_loss": 0.03260898310773263,
+                        "log_loss_gain": 0.0012928031813710732,
+                        "base_brier": 0.007362718515448926,
+                        "group_brier": 0.007252422693333159,
+                        "brier_gain": 0.00011029582211576624,
+                        "base_mean_probability": 0.0065736080158425945,
+                        "group_mean_probability": 0.007549777260974602
+                      },
+                      "10": {
+                        "candidates": 1377,
+                        "positive": 11,
+                        "observed_rate": 0.007988380537400145,
+                        "base_log_loss": 0.0339017862891037,
+                        "group_log_loss": 0.03337623009495617,
+                        "log_loss_gain": 0.0005255561941475362,
+                        "base_brier": 0.007362718515448926,
+                        "group_brier": 0.007323098544996512,
+                        "brier_gain": 0.00003961997045241363,
+                        "base_mean_probability": 0.0065736080158425945,
+                        "group_mean_probability": 0.006823308157213697
+                      }
+                    }
+                  },
+                  "RSC": {
+                    "solver": {
+                      "train_candidates": 1862,
+                      "train_positive": 12,
+                      "gradient_max": 0.0000012633730366307105,
+                      "iterations": 64,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1377,
+                        "positive": 11,
+                        "observed_rate": 0.007988380537400145,
+                        "base_log_loss": 0.02884818243334249,
+                        "group_log_loss": 0.02766513433845188,
+                        "log_loss_gain": 0.0011830480948906133,
+                        "base_brier": 0.007333290973031637,
+                        "group_brier": 0.0071434025290373175,
+                        "brier_gain": 0.00018988844399431826,
+                        "base_mean_probability": 0.006410341314593917,
+                        "group_mean_probability": 0.007202091552773185
+                      },
+                      "10": {
+                        "candidates": 1377,
+                        "positive": 11,
+                        "observed_rate": 0.007988380537400145,
+                        "base_log_loss": 0.02884818243334249,
+                        "group_log_loss": 0.02837720649168275,
+                        "log_loss_gain": 0.0004709759416597433,
+                        "base_brier": 0.007333290973031637,
+                        "group_brier": 0.007267464695833105,
+                        "brier_gain": 0.00006582627719853042,
+                        "base_mean_probability": 0.006410341314593917,
+                        "group_mean_probability": 0.006619107146602142
+                      }
+                    }
+                  },
+                  "RQSC": {
+                    "solver": {
+                      "train_candidates": 1862,
+                      "train_positive": 12,
+                      "gradient_max": 0.0000018180795939848338,
+                      "iterations": 62,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1377,
+                        "positive": 11,
+                        "observed_rate": 0.007988380537400145,
+                        "base_log_loss": 0.02860781798381624,
+                        "group_log_loss": 0.027833456285728725,
+                        "log_loss_gain": 0.0007743616980875158,
+                        "base_brier": 0.007241584565093717,
+                        "group_brier": 0.007114401878086661,
+                        "brier_gain": 0.00012718268700705562,
+                        "base_mean_probability": 0.006647152420363173,
+                        "group_mean_probability": 0.007481395188319497
+                      },
+                      "10": {
+                        "candidates": 1377,
+                        "positive": 11,
+                        "observed_rate": 0.007988380537400145,
+                        "base_log_loss": 0.02860781798381624,
+                        "group_log_loss": 0.02826074862841434,
+                        "log_loss_gain": 0.00034706935540190537,
+                        "base_brier": 0.007241584565093717,
+                        "group_brier": 0.007190086677751025,
+                        "brier_gain": 0.00005149788734269313,
+                        "base_mean_probability": 0.006647152420363173,
+                        "group_mean_probability": 0.006879014731508685
+                      }
+                    }
+                  }
+                }
+              },
+              "2010": {
+                "status": "HOLD_FOLD_SUPPORT",
+                "qa": {
+                  "train": 3819,
+                  "train_positive": 25,
+                  "test": 1792,
+                  "test_positive": 6,
+                  "supported": 1240,
+                  "supported_positive": 4,
+                  "groups": 75
+                }
+              }
+            },
+            "pooled": {
+              "R/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 1,
+                "required_folds": 2
+              },
+              "R/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 1,
+                "required_folds": 2
+              },
+              "RQ/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 1,
+                "required_folds": 2
+              },
+              "RQ/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 1,
+                "required_folds": 2
+              },
+              "RSC/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 1,
+                "required_folds": 2
+              },
+              "RSC/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 1,
+                "required_folds": 2
+              },
+              "RQSC/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 1,
+                "required_folds": 2
+              },
+              "RQSC/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 1,
+                "required_folds": 2
+              }
+            },
+            "paired_group_gain_overlap": {}
+          }
+        },
+        "female": {
+          "coverage": {
+            "retained": {
+              "candidates": 4828,
+              "positive": 1764,
+              "child_links": 3267,
+              "mean_original_performance": 0.4238778857810445,
+              "mean_original_starts": 8.547224523612261
+            },
+            "excluded": {
+              "candidates": 153,
+              "positive": 99,
+              "child_links": 193,
+              "mean_original_performance": 0.4580156812912821,
+              "mean_original_starts": 7.607843137254902
+            }
+          },
+          "leave_one_cohort": {
+            "candidates": 4828,
+            "positive": 1764,
+            "folds": {
+              "2008": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "qa": {
+                  "train": 3224,
+                  "train_positive": 1200,
+                  "test": 1604,
+                  "test_positive": 564,
+                  "supported": 1220,
+                  "supported_positive": 469,
+                  "groups": 57
+                },
+                "models": {
+                  "R": {
+                    "solver": {
+                      "train_candidates": 3224,
+                      "train_positive": 1200,
+                      "gradient_max": 0.00002381362583505492,
+                      "iterations": 50,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1220,
+                        "positive": 469,
+                        "observed_rate": 0.3844262295081967,
+                        "base_log_loss": 0.5959549128084884,
+                        "group_log_loss": 0.5582825697979498,
+                        "log_loss_gain": 0.037672343010538616,
+                        "base_brier": 0.20396403242941585,
+                        "group_brier": 0.18808765087016863,
+                        "brier_gain": 0.015876381559247234,
+                        "base_mean_probability": 0.37304198246916764,
+                        "group_mean_probability": 0.3870142388115588
+                      },
+                      "10": {
+                        "candidates": 1220,
+                        "positive": 469,
+                        "observed_rate": 0.3844262295081967,
+                        "base_log_loss": 0.5959549128084884,
+                        "group_log_loss": 0.5643463078044699,
+                        "log_loss_gain": 0.03160860500401848,
+                        "base_brier": 0.20396403242941585,
+                        "group_brier": 0.19058735458337836,
+                        "brier_gain": 0.01337667784603751,
+                        "base_mean_probability": 0.37304198246916764,
+                        "group_mean_probability": 0.3914541302410028
+                      }
+                    }
+                  },
+                  "RQ": {
+                    "solver": {
+                      "train_candidates": 3224,
+                      "train_positive": 1200,
+                      "gradient_max": 0.000029837577587343844,
+                      "iterations": 98,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1220,
+                        "positive": 469,
+                        "observed_rate": 0.3844262295081967,
+                        "base_log_loss": 0.5815343830253251,
+                        "group_log_loss": 0.5607894536673287,
+                        "log_loss_gain": 0.020744929357996506,
+                        "base_brier": 0.19760708678561184,
+                        "group_brier": 0.18932313692006342,
+                        "brier_gain": 0.008283949865548418,
+                        "base_mean_probability": 0.38075651176279923,
+                        "group_mean_probability": 0.39062324863451947
+                      },
+                      "10": {
+                        "candidates": 1220,
+                        "positive": 469,
+                        "observed_rate": 0.3844262295081967,
+                        "base_log_loss": 0.5815343830253251,
+                        "group_log_loss": 0.5630311144669689,
+                        "log_loss_gain": 0.01850326855835636,
+                        "base_brier": 0.19760708678561184,
+                        "group_brier": 0.19035856232743772,
+                        "brier_gain": 0.007248524458174115,
+                        "base_mean_probability": 0.38075651176279923,
+                        "group_mean_probability": 0.39457069136827544
+                      }
+                    }
+                  },
+                  "RSC": {
+                    "solver": {
+                      "train_candidates": 3224,
+                      "train_positive": 1200,
+                      "gradient_max": 4.8272122410430995e-11,
+                      "iterations": 171,
+                      "solver": "damped_newton"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1220,
+                        "positive": 469,
+                        "observed_rate": 0.3844262295081967,
+                        "base_log_loss": 0.5916479730647506,
+                        "group_log_loss": 0.5526041212221211,
+                        "log_loss_gain": 0.039043851842629505,
+                        "base_brier": 0.2023633648480367,
+                        "group_brier": 0.18570758019499312,
+                        "brier_gain": 0.01665578465304357,
+                        "base_mean_probability": 0.37187366427599433,
+                        "group_mean_probability": 0.3848867183239767
+                      },
+                      "10": {
+                        "candidates": 1220,
+                        "positive": 469,
+                        "observed_rate": 0.3844262295081967,
+                        "base_log_loss": 0.5916479730647506,
+                        "group_log_loss": 0.5594516717980071,
+                        "log_loss_gain": 0.03219630126674354,
+                        "base_brier": 0.2023633648480367,
+                        "group_brier": 0.18860996717733605,
+                        "brier_gain": 0.013753397670700638,
+                        "base_mean_probability": 0.37187366427599433,
+                        "group_mean_probability": 0.3896875261807294
+                      }
+                    }
+                  },
+                  "RQSC": {
+                    "solver": {
+                      "train_candidates": 3224,
+                      "train_positive": 1200,
+                      "gradient_max": 7.931433287922118e-11,
+                      "iterations": 187,
+                      "solver": "damped_newton"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1220,
+                        "positive": 469,
+                        "observed_rate": 0.3844262295081967,
+                        "base_log_loss": 0.5770078341872079,
+                        "group_log_loss": 0.5548996497409876,
+                        "log_loss_gain": 0.022108184446220376,
+                        "base_brier": 0.19622507180093746,
+                        "group_brier": 0.18709858971461057,
+                        "brier_gain": 0.009126482086326925,
+                        "base_mean_probability": 0.37975615267314045,
+                        "group_mean_probability": 0.3892782240605323
+                      },
+                      "10": {
+                        "candidates": 1220,
+                        "positive": 469,
+                        "observed_rate": 0.3844262295081967,
+                        "base_log_loss": 0.5770078341872079,
+                        "group_log_loss": 0.557947137884422,
+                        "log_loss_gain": 0.019060696302786017,
+                        "base_brier": 0.19622507180093746,
+                        "group_brier": 0.18853268964604317,
+                        "brier_gain": 0.007692382154894299,
+                        "base_mean_probability": 0.37975615267314045,
+                        "group_mean_probability": 0.39345321544186734
+                      }
+                    }
+                  }
+                }
+              },
+              "2009": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "qa": {
+                  "train": 3201,
+                  "train_positive": 1161,
+                  "test": 1627,
+                  "test_positive": 603,
+                  "supported": 1177,
+                  "supported_positive": 457,
+                  "groups": 64
+                },
+                "models": {
+                  "R": {
+                    "solver": {
+                      "train_candidates": 3201,
+                      "train_positive": 1161,
+                      "gradient_max": 4.76674255622811e-12,
+                      "iterations": 74,
+                      "solver": "damped_newton"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1177,
+                        "positive": 457,
+                        "observed_rate": 0.3882752761257434,
+                        "base_log_loss": 0.5820202438909017,
+                        "group_log_loss": 0.5316535748905559,
+                        "log_loss_gain": 0.05036666900034589,
+                        "base_brier": 0.1971036270723114,
+                        "group_brier": 0.1759321049463045,
+                        "brier_gain": 0.021171522126006922,
+                        "base_mean_probability": 0.37801100031473744,
+                        "group_mean_probability": 0.4022647262465235
+                      },
+                      "10": {
+                        "candidates": 1177,
+                        "positive": 457,
+                        "observed_rate": 0.3882752761257434,
+                        "base_log_loss": 0.5820202438909017,
+                        "group_log_loss": 0.5423271681378312,
+                        "log_loss_gain": 0.03969307575307054,
+                        "base_brier": 0.1971036270723114,
+                        "group_brier": 0.1803381482587072,
+                        "brier_gain": 0.016765478813604198,
+                        "base_mean_probability": 0.37801100031473744,
+                        "group_mean_probability": 0.40268586012245583
+                      }
+                    }
+                  },
+                  "RQ": {
+                    "solver": {
+                      "train_candidates": 3201,
+                      "train_positive": 1161,
+                      "gradient_max": 7.869627172141236e-11,
+                      "iterations": 98,
+                      "solver": "damped_newton"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1177,
+                        "positive": 457,
+                        "observed_rate": 0.3882752761257434,
+                        "base_log_loss": 0.5630497694181493,
+                        "group_log_loss": 0.5298807561366471,
+                        "log_loss_gain": 0.033169013281502256,
+                        "base_brier": 0.1897587186500937,
+                        "group_brier": 0.17597195569628643,
+                        "brier_gain": 0.013786762953807275,
+                        "base_mean_probability": 0.37790879414899897,
+                        "group_mean_probability": 0.39570210250027055
+                      },
+                      "10": {
+                        "candidates": 1177,
+                        "positive": 457,
+                        "observed_rate": 0.3882752761257434,
+                        "base_log_loss": 0.5630497694181493,
+                        "group_log_loss": 0.5364286172215542,
+                        "log_loss_gain": 0.02662115219659512,
+                        "base_brier": 0.1897587186500937,
+                        "group_brier": 0.1786424690964328,
+                        "brier_gain": 0.0111162495536609,
+                        "base_mean_probability": 0.37790879414899897,
+                        "group_mean_probability": 0.3963189314663622
+                      }
+                    }
+                  },
+                  "RSC": {
+                    "solver": {
+                      "train_candidates": 3201,
+                      "train_positive": 1161,
+                      "gradient_max": 7.303824212101517e-11,
+                      "iterations": 155,
+                      "solver": "damped_newton"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1177,
+                        "positive": 457,
+                        "observed_rate": 0.3882752761257434,
+                        "base_log_loss": 0.5754952696798528,
+                        "group_log_loss": 0.524764192941498,
+                        "log_loss_gain": 0.05073107673835474,
+                        "base_brier": 0.1940266117256545,
+                        "group_brier": 0.17193826931822165,
+                        "brier_gain": 0.022088342407432834,
+                        "base_mean_probability": 0.37670545284980284,
+                        "group_mean_probability": 0.40093476452435806
+                      },
+                      "10": {
+                        "candidates": 1177,
+                        "positive": 457,
+                        "observed_rate": 0.3882752761257434,
+                        "base_log_loss": 0.5754952696798528,
+                        "group_log_loss": 0.5356709756829712,
+                        "log_loss_gain": 0.03982429399688166,
+                        "base_brier": 0.1940266117256545,
+                        "group_brier": 0.1765255265490693,
+                        "brier_gain": 0.017501085176585197,
+                        "base_mean_probability": 0.37670545284980284,
+                        "group_mean_probability": 0.401250954720669
+                      }
+                    }
+                  },
+                  "RQSC": {
+                    "solver": {
+                      "train_candidates": 3201,
+                      "train_positive": 1161,
+                      "gradient_max": 7.289768788609763e-11,
+                      "iterations": 168,
+                      "solver": "damped_newton"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1177,
+                        "positive": 457,
+                        "observed_rate": 0.3882752761257434,
+                        "base_log_loss": 0.5544734093439044,
+                        "group_log_loss": 0.5208158945280414,
+                        "log_loss_gain": 0.03365751481586291,
+                        "base_brier": 0.18587619587366794,
+                        "group_brier": 0.17158114438388733,
+                        "brier_gain": 0.014295051489780603,
+                        "base_mean_probability": 0.37654998300858566,
+                        "group_mean_probability": 0.394181471234983
+                      },
+                      "10": {
+                        "candidates": 1177,
+                        "positive": 457,
+                        "observed_rate": 0.3882752761257434,
+                        "base_log_loss": 0.5544734093439044,
+                        "group_log_loss": 0.5277516116535375,
+                        "log_loss_gain": 0.026721797690367043,
+                        "base_brier": 0.18587619587366794,
+                        "group_brier": 0.17441537593127926,
+                        "brier_gain": 0.011460819942388692,
+                        "base_mean_probability": 0.37654998300858566,
+                        "group_mean_probability": 0.3947327174350018
+                      }
+                    }
+                  }
+                }
+              },
+              "2010": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "qa": {
+                  "train": 3231,
+                  "train_positive": 1167,
+                  "test": 1597,
+                  "test_positive": 597,
+                  "supported": 1087,
+                  "supported_positive": 429,
+                  "groups": 63
+                },
+                "models": {
+                  "R": {
+                    "solver": {
+                      "train_candidates": 3231,
+                      "train_positive": 1167,
+                      "gradient_max": 0.00006890066116915783,
+                      "iterations": 61,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1087,
+                        "positive": 429,
+                        "observed_rate": 0.39466421343146274,
+                        "base_log_loss": 0.6201418222372754,
+                        "group_log_loss": 0.5804600838314109,
+                        "log_loss_gain": 0.039681738405864586,
+                        "base_brier": 0.214826542403941,
+                        "group_brier": 0.19684018210350224,
+                        "brier_gain": 0.017986360300438774,
+                        "base_mean_probability": 0.3692297475509419,
+                        "group_mean_probability": 0.4009373312955255
+                      },
+                      "10": {
+                        "candidates": 1087,
+                        "positive": 429,
+                        "observed_rate": 0.39466421343146274,
+                        "base_log_loss": 0.6201418222372754,
+                        "group_log_loss": 0.5847116308694613,
+                        "log_loss_gain": 0.03543019136781402,
+                        "base_brier": 0.214826542403941,
+                        "group_brier": 0.19933761524626115,
+                        "brier_gain": 0.015488927157679862,
+                        "base_mean_probability": 0.3692297475509419,
+                        "group_mean_probability": 0.3995275043700602
+                      }
+                    }
+                  },
+                  "RQ": {
+                    "solver": {
+                      "train_candidates": 3231,
+                      "train_positive": 1167,
+                      "gradient_max": 0.00004655478343351671,
+                      "iterations": 104,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1087,
+                        "positive": 429,
+                        "observed_rate": 0.39466421343146274,
+                        "base_log_loss": 0.5960973056421308,
+                        "group_log_loss": 0.5724508365499676,
+                        "log_loss_gain": 0.02364646909216313,
+                        "base_brier": 0.20441081595977054,
+                        "group_brier": 0.19305811096338635,
+                        "brier_gain": 0.011352704996384229,
+                        "base_mean_probability": 0.3776175969033985,
+                        "group_mean_probability": 0.4027440291336435
+                      },
+                      "10": {
+                        "candidates": 1087,
+                        "positive": 429,
+                        "observed_rate": 0.39466421343146274,
+                        "base_log_loss": 0.5960973056421308,
+                        "group_log_loss": 0.5732872420448835,
+                        "log_loss_gain": 0.022810063597247313,
+                        "base_brier": 0.20441081595977054,
+                        "group_brier": 0.19427737152775545,
+                        "brier_gain": 0.010133444432015092,
+                        "base_mean_probability": 0.3776175969033985,
+                        "group_mean_probability": 0.40211812618843307
+                      }
+                    }
+                  },
+                  "RSC": {
+                    "solver": {
+                      "train_candidates": 3231,
+                      "train_positive": 1167,
+                      "gradient_max": 4.137855336150409e-11,
+                      "iterations": 139,
+                      "solver": "damped_newton"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1087,
+                        "positive": 429,
+                        "observed_rate": 0.39466421343146274,
+                        "base_log_loss": 0.6140083708578444,
+                        "group_log_loss": 0.5750796709421427,
+                        "log_loss_gain": 0.038928699915701706,
+                        "base_brier": 0.21205369131790447,
+                        "group_brier": 0.19390721036111475,
+                        "brier_gain": 0.0181464809567897,
+                        "base_mean_probability": 0.3697363516418513,
+                        "group_mean_probability": 0.4016400363247098
+                      },
+                      "10": {
+                        "candidates": 1087,
+                        "positive": 429,
+                        "observed_rate": 0.39466421343146274,
+                        "base_log_loss": 0.6140083708578444,
+                        "group_log_loss": 0.5790460288591784,
+                        "log_loss_gain": 0.03496234199866586,
+                        "base_brier": 0.21205369131790447,
+                        "group_brier": 0.19635313782912395,
+                        "brier_gain": 0.015700553488780532,
+                        "base_mean_probability": 0.3697363516418513,
+                        "group_mean_probability": 0.40017957493401835
+                      }
+                    }
+                  },
+                  "RQSC": {
+                    "solver": {
+                      "train_candidates": 3231,
+                      "train_positive": 1167,
+                      "gradient_max": 0.000045216631273603536,
+                      "iterations": 191,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1087,
+                        "positive": 429,
+                        "observed_rate": 0.39466421343146274,
+                        "base_log_loss": 0.5897722273264018,
+                        "group_log_loss": 0.5672606651917408,
+                        "log_loss_gain": 0.022511562134660927,
+                        "base_brier": 0.20142047117614817,
+                        "group_brier": 0.1902023665967001,
+                        "brier_gain": 0.011218104579448114,
+                        "base_mean_probability": 0.3781683431019966,
+                        "group_mean_probability": 0.4033592528787862
+                      },
+                      "10": {
+                        "candidates": 1087,
+                        "positive": 429,
+                        "observed_rate": 0.39466421343146274,
+                        "base_log_loss": 0.5897722273264018,
+                        "group_log_loss": 0.5677678919971063,
+                        "log_loss_gain": 0.022004335329295382,
+                        "base_brier": 0.20142047117614817,
+                        "group_brier": 0.19134285343012772,
+                        "brier_gain": 0.010077617746020477,
+                        "base_mean_probability": 0.3781683431019966,
+                        "group_mean_probability": 0.40263251244931497
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "pooled": {
+              "R/2": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 3484,
+                  "positive": 1355,
+                  "observed_rate": 0.3889207807118255,
+                  "base_log_loss": 0.5987936226916951,
+                  "group_log_loss": 0.5562058277624645,
+                  "log_loss_gain": 0.04258779492923049,
+                  "base_brier": 0.20503545930570657,
+                  "group_brier": 0.18671191146093946,
+                  "brier_gain": 0.01832354784476714,
+                  "base_mean_probability": 0.37353125762649375,
+                  "group_mean_probability": 0.3965102850919909
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 68,
+                  "log_loss_gain_95": [
+                    0.018555298678489623,
+                    0.06986866926840739
+                  ],
+                  "brier_gain_95": [
+                    0.007603992448193791,
+                    0.031040146019652434
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2952,
+                  "log_loss_gain_95": [
+                    0.03245261699742141,
+                    0.05235150188130363
+                  ],
+                  "brier_gain_95": [
+                    0.014127689246442263,
+                    0.022508774342902774
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.03328091669994252,
+                  0.04519665181056502
+                ]
+              },
+              "R/10": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 3484,
+                  "positive": 1355,
+                  "observed_rate": 0.3889207807118255,
+                  "base_log_loss": 0.5987936226916951,
+                  "group_log_loss": 0.5632615141144619,
+                  "log_loss_gain": 0.035532108577233185,
+                  "base_brier": 0.20503545930570657,
+                  "group_brier": 0.18985492562138515,
+                  "brier_gain": 0.015180533684321443,
+                  "base_mean_probability": 0.37353125762649375,
+                  "group_mean_probability": 0.3977674206396123
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 68,
+                  "log_loss_gain_95": [
+                    0.01480600380947127,
+                    0.05862014031081736
+                  ],
+                  "brier_gain_95": [
+                    0.005923077649691579,
+                    0.025881921178043842
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2952,
+                  "log_loss_gain_95": [
+                    0.02879756144852429,
+                    0.04200520085960625
+                  ],
+                  "brier_gain_95": [
+                    0.012338659671027999,
+                    0.017992658535940315
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.02710606667521419,
+                  0.037531789997816666
+                ]
+              },
+              "RQ/2": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 3484,
+                  "positive": 1355,
+                  "observed_rate": 0.3889207807118255,
+                  "base_log_loss": 0.5798333229417493,
+                  "group_log_loss": 0.5539858905788718,
+                  "log_loss_gain": 0.025847432362877506,
+                  "base_brier": 0.1970784198271749,
+                  "group_brier": 0.18597800961946256,
+                  "brier_gain": 0.01110041020771237,
+                  "base_mean_probability": 0.378815132863944,
+                  "group_mean_probability": 0.3961206939280145
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 68,
+                  "log_loss_gain_95": [
+                    0.008204403957691018,
+                    0.045316805893313515
+                  ],
+                  "brier_gain_95": [
+                    0.003267952306925422,
+                    0.01992038517373528
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2952,
+                  "log_loss_gain_95": [
+                    0.017040816737426374,
+                    0.03441300490278602
+                  ],
+                  "brier_gain_95": [
+                    0.007631711466570077,
+                    0.014538296547675893
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.019750068976929755,
+                  0.028434143129430968
+                ]
+              },
+              "RQ/10": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 3484,
+                  "positive": 1355,
+                  "observed_rate": 0.3889207807118255,
+                  "base_log_loss": 0.5798333229417493,
+                  "group_log_loss": 0.5572438789386509,
+                  "log_loss_gain": 0.022589444003098466,
+                  "base_brier": 0.1970784198271749,
+                  "group_brier": 0.18762317308170082,
+                  "brier_gain": 0.009455246745474082,
+                  "base_mean_probability": 0.378815132863944,
+                  "group_mean_probability": 0.397516081794498
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 68,
+                  "log_loss_gain_95": [
+                    0.00772738043181692,
+                    0.03914613900336762
+                  ],
+                  "brier_gain_95": [
+                    0.002927855051698114,
+                    0.016777751196378577
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2952,
+                  "log_loss_gain_95": [
+                    0.01705521466594112,
+                    0.02805371350423267
+                  ],
+                  "brier_gain_95": [
+                    0.007124428289168122,
+                    0.011745036637456071
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.017147920203976045,
+                  0.024419987152576216
+                ]
+              },
+              "RSC/2": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 3484,
+                  "positive": 1355,
+                  "observed_rate": 0.3889207807118255,
+                  "base_log_loss": 0.5931674967493282,
+                  "group_log_loss": 0.5502112759176924,
+                  "log_loss_gain": 0.04295622083163585,
+                  "base_brier": 0.20257031847826126,
+                  "group_brier": 0.1836141585786367,
+                  "brier_gain": 0.01895615989962457,
+                  "base_mean_probability": 0.372839151164071,
+                  "group_mean_probability": 0.39553522780866257
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 68,
+                  "log_loss_gain_95": [
+                    0.01896832612063735,
+                    0.07005542160549223
+                  ],
+                  "brier_gain_95": [
+                    0.007476932305085197,
+                    0.03260028623063226
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2952,
+                  "log_loss_gain_95": [
+                    0.03290925981306004,
+                    0.05244396362864814
+                  ],
+                  "brier_gain_95": [
+                    0.01471851228285963,
+                    0.02298413937501116
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.03354597662670626,
+                  0.04553942356806863
+                ]
+              },
+              "RSC/10": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 3484,
+                  "positive": 1355,
+                  "observed_rate": 0.3889207807118255,
+                  "base_log_loss": 0.5931674967493282,
+                  "group_log_loss": 0.5575312317285743,
+                  "log_loss_gain": 0.03563626502075391,
+                  "base_brier": 0.20257031847826126,
+                  "group_brier": 0.18694333109209593,
+                  "brier_gain": 0.015626987386165324,
+                  "base_mean_probability": 0.372839151164071,
+                  "group_mean_probability": 0.3968674952927656
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 68,
+                  "log_loss_gain_95": [
+                    0.014766542070790062,
+                    0.0586230699751936
+                  ],
+                  "brier_gain_95": [
+                    0.0059833419951703486,
+                    0.02699210905236226
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2952,
+                  "log_loss_gain_95": [
+                    0.02874347649438862,
+                    0.042159443480098056
+                  ],
+                  "brier_gain_95": [
+                    0.012725652041705945,
+                    0.01839378204832617
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.02715484898186673,
+                  0.037647513940252675
+                ]
+              },
+              "RQSC/2": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 3484,
+                  "positive": 1355,
+                  "observed_rate": 0.3889207807118255,
+                  "base_log_loss": 0.5733774889810471,
+                  "group_log_loss": 0.5472417404153077,
+                  "log_loss_gain": 0.02613574856573936,
+                  "base_brier": 0.19434986289004705,
+                  "group_brier": 0.18282470117172023,
+                  "brier_gain": 0.011525161718326841,
+                  "base_mean_probability": 0.3781776191774417,
+                  "group_mean_probability": 0.3953279371058166
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 68,
+                  "log_loss_gain_95": [
+                    0.008823842279590943,
+                    0.04565304408185829
+                  ],
+                  "brier_gain_95": [
+                    0.0033812100925015806,
+                    0.02053107168849654
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2952,
+                  "log_loss_gain_95": [
+                    0.01735682522406206,
+                    0.034645990917301334
+                  ],
+                  "brier_gain_95": [
+                    0.008039497239780653,
+                    0.014955526073723142
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.020073698027921118,
+                  0.02856495152270187
+                ]
+              },
+              "RQSC/10": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 3484,
+                  "positive": 1355,
+                  "observed_rate": 0.3889207807118255,
+                  "base_log_loss": 0.5733774889810471,
+                  "group_log_loss": 0.5508102335637379,
+                  "log_loss_gain": 0.022567255417309137,
+                  "base_brier": 0.19434986289004705,
+                  "group_brier": 0.18464020106711745,
+                  "brier_gain": 0.00970966182292962,
+                  "base_mean_probability": 0.3781776191774417,
+                  "group_mean_probability": 0.3967493892917568
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 68,
+                  "log_loss_gain_95": [
+                    0.008189206510906483,
+                    0.03875063677670966
+                  ],
+                  "brier_gain_95": [
+                    0.003092642608588937,
+                    0.017247604478036638
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2952,
+                  "log_loss_gain_95": [
+                    0.01688035119534687,
+                    0.02802634925338206
+                  ],
+                  "brier_gain_95": [
+                    0.00749292452686833,
+                    0.011962642153669132
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.017197621914142407,
+                  0.024249155591412098
+                ]
+              }
+            },
+            "paired_group_gain_overlap": {
+              "2": {
+                "mean": -0.00028831620286185725,
+                "sire": [
+                  -0.0022680426504850387,
+                  0.0014192320104295982
+                ],
+                "dam": [
+                  -0.0015953686297731755,
+                  0.0011336663436816313
+                ]
+              },
+              "10": {
+                "mean": 0.000022188585789325872,
+                "sire": [
+                  -0.001201050610339346,
+                  0.0011748064439065548
+                ],
+                "dam": [
+                  -0.0008010690621629968,
+                  0.0008723378129428918
+                ]
+              }
+            }
+          },
+          "earlier_cohort_only": {
+            "candidates": 4828,
+            "positive": 1764,
+            "folds": {
+              "2009": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "qa": {
+                  "train": 1604,
+                  "train_positive": 564,
+                  "test": 1627,
+                  "test_positive": 603,
+                  "supported": 1048,
+                  "supported_positive": 431,
+                  "groups": 48
+                },
+                "models": {
+                  "R": {
+                    "solver": {
+                      "train_candidates": 1604,
+                      "train_positive": 564,
+                      "gradient_max": 0.000023999874127565712,
+                      "iterations": 49,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1048,
+                        "positive": 431,
+                        "observed_rate": 0.4112595419847328,
+                        "base_log_loss": 0.5966654527709281,
+                        "group_log_loss": 0.5477682967581434,
+                        "log_loss_gain": 0.048897156012784555,
+                        "base_brier": 0.2034032209272433,
+                        "group_brier": 0.18286583462935765,
+                        "brier_gain": 0.020537386297885655,
+                        "base_mean_probability": 0.37575884913254487,
+                        "group_mean_probability": 0.41609706534185104
+                      },
+                      "10": {
+                        "candidates": 1048,
+                        "positive": 431,
+                        "observed_rate": 0.4112595419847328,
+                        "base_log_loss": 0.5966654527709281,
+                        "group_log_loss": 0.5628482845656377,
+                        "log_loss_gain": 0.03381716820529025,
+                        "base_brier": 0.2034032209272433,
+                        "group_brier": 0.18925026899425426,
+                        "brier_gain": 0.01415295193298903,
+                        "base_mean_probability": 0.37575884913254487,
+                        "group_mean_probability": 0.401980221361703
+                      }
+                    }
+                  },
+                  "RQ": {
+                    "solver": {
+                      "train_candidates": 1604,
+                      "train_positive": 564,
+                      "gradient_max": 0.00002954520713249753,
+                      "iterations": 89,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1048,
+                        "positive": 431,
+                        "observed_rate": 0.4112595419847328,
+                        "base_log_loss": 0.5819420258183453,
+                        "group_log_loss": 0.5470045666665667,
+                        "log_loss_gain": 0.03493745915177863,
+                        "base_brier": 0.19793182255211145,
+                        "group_brier": 0.18302104025575466,
+                        "brier_gain": 0.014910782296356772,
+                        "base_mean_probability": 0.3796416375285561,
+                        "group_mean_probability": 0.4101337670606818
+                      },
+                      "10": {
+                        "candidates": 1048,
+                        "positive": 431,
+                        "observed_rate": 0.4112595419847328,
+                        "base_log_loss": 0.5819420258183453,
+                        "group_log_loss": 0.5578010835638324,
+                        "log_loss_gain": 0.024140942254512906,
+                        "base_brier": 0.19793182255211145,
+                        "group_brier": 0.1876842050634877,
+                        "brier_gain": 0.01024761748862372,
+                        "base_mean_probability": 0.3796416375285561,
+                        "group_mean_probability": 0.399750461130517
+                      }
+                    }
+                  },
+                  "RSC": {
+                    "solver": {
+                      "train_candidates": 1604,
+                      "train_positive": 564,
+                      "gradient_max": 0.000024142455491329984,
+                      "iterations": 119,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1048,
+                        "positive": 431,
+                        "observed_rate": 0.4112595419847328,
+                        "base_log_loss": 0.595507239917107,
+                        "group_log_loss": 0.547273693154787,
+                        "log_loss_gain": 0.04823354676231989,
+                        "base_brier": 0.20258779920560283,
+                        "group_brier": 0.18120906616683885,
+                        "brier_gain": 0.021378733038763996,
+                        "base_mean_probability": 0.37291052067516917,
+                        "group_mean_probability": 0.41395285665425635
+                      },
+                      "10": {
+                        "candidates": 1048,
+                        "positive": 431,
+                        "observed_rate": 0.4112595419847328,
+                        "base_log_loss": 0.595507239917107,
+                        "group_log_loss": 0.5621804083107217,
+                        "log_loss_gain": 0.033326831606385145,
+                        "base_brier": 0.20258779920560283,
+                        "group_brier": 0.18804856588941044,
+                        "brier_gain": 0.014539233316192376,
+                        "base_mean_probability": 0.37291052067516917,
+                        "group_mean_probability": 0.3989509983733168
+                      }
+                    }
+                  },
+                  "RQSC": {
+                    "solver": {
+                      "train_candidates": 1604,
+                      "train_positive": 564,
+                      "gradient_max": 0.000060116072291421796,
+                      "iterations": 127,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1048,
+                        "positive": 431,
+                        "observed_rate": 0.4112595419847328,
+                        "base_log_loss": 0.5798025923996996,
+                        "group_log_loss": 0.545165792536498,
+                        "log_loss_gain": 0.034636799863201714,
+                        "base_brier": 0.19711172669974134,
+                        "group_brier": 0.18157428556865368,
+                        "brier_gain": 0.015537441131087674,
+                        "base_mean_probability": 0.3774972679221382,
+                        "group_mean_probability": 0.40846745117661876
+                      },
+                      "10": {
+                        "candidates": 1048,
+                        "positive": 431,
+                        "observed_rate": 0.4112595419847328,
+                        "base_log_loss": 0.5798025923996996,
+                        "group_log_loss": 0.5560264185820841,
+                        "log_loss_gain": 0.023776173817615615,
+                        "base_brier": 0.19711172669974134,
+                        "group_brier": 0.1866624764268032,
+                        "brier_gain": 0.010449250272938146,
+                        "base_mean_probability": 0.3774972679221382,
+                        "group_mean_probability": 0.3972653335350542
+                      }
+                    }
+                  }
+                }
+              },
+              "2010": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "qa": {
+                  "train": 3231,
+                  "train_positive": 1167,
+                  "test": 1597,
+                  "test_positive": 597,
+                  "supported": 1087,
+                  "supported_positive": 429,
+                  "groups": 63
+                },
+                "models": {
+                  "R": {
+                    "solver": {
+                      "train_candidates": 3231,
+                      "train_positive": 1167,
+                      "gradient_max": 0.00006890066116915783,
+                      "iterations": 61,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1087,
+                        "positive": 429,
+                        "observed_rate": 0.39466421343146274,
+                        "base_log_loss": 0.6201418222372754,
+                        "group_log_loss": 0.5804600838314109,
+                        "log_loss_gain": 0.039681738405864586,
+                        "base_brier": 0.214826542403941,
+                        "group_brier": 0.19684018210350224,
+                        "brier_gain": 0.017986360300438774,
+                        "base_mean_probability": 0.3692297475509419,
+                        "group_mean_probability": 0.4009373312955255
+                      },
+                      "10": {
+                        "candidates": 1087,
+                        "positive": 429,
+                        "observed_rate": 0.39466421343146274,
+                        "base_log_loss": 0.6201418222372754,
+                        "group_log_loss": 0.5847116308694613,
+                        "log_loss_gain": 0.03543019136781402,
+                        "base_brier": 0.214826542403941,
+                        "group_brier": 0.19933761524626115,
+                        "brier_gain": 0.015488927157679862,
+                        "base_mean_probability": 0.3692297475509419,
+                        "group_mean_probability": 0.3995275043700602
+                      }
+                    }
+                  },
+                  "RQ": {
+                    "solver": {
+                      "train_candidates": 3231,
+                      "train_positive": 1167,
+                      "gradient_max": 0.00004655478343351671,
+                      "iterations": 104,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1087,
+                        "positive": 429,
+                        "observed_rate": 0.39466421343146274,
+                        "base_log_loss": 0.5960973056421308,
+                        "group_log_loss": 0.5724508365499676,
+                        "log_loss_gain": 0.02364646909216313,
+                        "base_brier": 0.20441081595977054,
+                        "group_brier": 0.19305811096338635,
+                        "brier_gain": 0.011352704996384229,
+                        "base_mean_probability": 0.3776175969033985,
+                        "group_mean_probability": 0.4027440291336435
+                      },
+                      "10": {
+                        "candidates": 1087,
+                        "positive": 429,
+                        "observed_rate": 0.39466421343146274,
+                        "base_log_loss": 0.5960973056421308,
+                        "group_log_loss": 0.5732872420448835,
+                        "log_loss_gain": 0.022810063597247313,
+                        "base_brier": 0.20441081595977054,
+                        "group_brier": 0.19427737152775545,
+                        "brier_gain": 0.010133444432015092,
+                        "base_mean_probability": 0.3776175969033985,
+                        "group_mean_probability": 0.40211812618843307
+                      }
+                    }
+                  },
+                  "RSC": {
+                    "solver": {
+                      "train_candidates": 3231,
+                      "train_positive": 1167,
+                      "gradient_max": 4.137855336150409e-11,
+                      "iterations": 139,
+                      "solver": "damped_newton"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1087,
+                        "positive": 429,
+                        "observed_rate": 0.39466421343146274,
+                        "base_log_loss": 0.6140083708578444,
+                        "group_log_loss": 0.5750796709421427,
+                        "log_loss_gain": 0.038928699915701706,
+                        "base_brier": 0.21205369131790447,
+                        "group_brier": 0.19390721036111475,
+                        "brier_gain": 0.0181464809567897,
+                        "base_mean_probability": 0.3697363516418513,
+                        "group_mean_probability": 0.4016400363247098
+                      },
+                      "10": {
+                        "candidates": 1087,
+                        "positive": 429,
+                        "observed_rate": 0.39466421343146274,
+                        "base_log_loss": 0.6140083708578444,
+                        "group_log_loss": 0.5790460288591784,
+                        "log_loss_gain": 0.03496234199866586,
+                        "base_brier": 0.21205369131790447,
+                        "group_brier": 0.19635313782912395,
+                        "brier_gain": 0.015700553488780532,
+                        "base_mean_probability": 0.3697363516418513,
+                        "group_mean_probability": 0.40017957493401835
+                      }
+                    }
+                  },
+                  "RQSC": {
+                    "solver": {
+                      "train_candidates": 3231,
+                      "train_positive": 1167,
+                      "gradient_max": 0.000045216631273603536,
+                      "iterations": 191,
+                      "solver": "L-BFGS-B"
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1087,
+                        "positive": 429,
+                        "observed_rate": 0.39466421343146274,
+                        "base_log_loss": 0.5897722273264018,
+                        "group_log_loss": 0.5672606651917408,
+                        "log_loss_gain": 0.022511562134660927,
+                        "base_brier": 0.20142047117614817,
+                        "group_brier": 0.1902023665967001,
+                        "brier_gain": 0.011218104579448114,
+                        "base_mean_probability": 0.3781683431019966,
+                        "group_mean_probability": 0.4033592528787862
+                      },
+                      "10": {
+                        "candidates": 1087,
+                        "positive": 429,
+                        "observed_rate": 0.39466421343146274,
+                        "base_log_loss": 0.5897722273264018,
+                        "group_log_loss": 0.5677678919971063,
+                        "log_loss_gain": 0.022004335329295382,
+                        "base_brier": 0.20142047117614817,
+                        "group_brier": 0.19134285343012772,
+                        "brier_gain": 0.010077617746020477,
+                        "base_mean_probability": 0.3781683431019966,
+                        "group_mean_probability": 0.40263251244931497
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "pooled": {
+              "R/2": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 2135,
+                  "positive": 860,
+                  "observed_rate": 0.4028103044496487,
+                  "base_log_loss": 0.6086180586772135,
+                  "group_log_loss": 0.5644127803874839,
+                  "log_loss_gain": 0.044205278289729755,
+                  "base_brier": 0.20921921645191324,
+                  "group_brier": 0.18998064292181438,
+                  "brier_gain": 0.019238573530098883,
+                  "base_mean_probability": 0.37243466486125565,
+                  "group_mean_probability": 0.40837873704753913
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 64,
+                  "log_loss_gain_95": [
+                    0.017529940695859465,
+                    0.07342419012588529
+                  ],
+                  "brier_gain_95": [
+                    0.007135618704008046,
+                    0.03388012748506394
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 1970,
+                  "log_loss_gain_95": [
+                    0.031990441729916205,
+                    0.05661878522372989
+                  ],
+                  "brier_gain_95": [
+                    0.014410368763319406,
+                    0.024275155583622796
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.03420381071934015,
+                  0.04697627310850037
+                ]
+              },
+              "R/10": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 2135,
+                  "positive": 860,
+                  "observed_rate": 0.4028103044496487,
+                  "base_log_loss": 0.6086180586772135,
+                  "group_log_loss": 0.5739796463606056,
+                  "log_loss_gain": 0.034638412316607976,
+                  "base_brier": 0.20921921645191324,
+                  "group_brier": 0.19438607479094344,
+                  "brier_gain": 0.014833141660969797,
+                  "base_mean_probability": 0.37243466486125565,
+                  "group_mean_probability": 0.40073146100108675
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 64,
+                  "log_loss_gain_95": [
+                    0.012575703103846163,
+                    0.05879240223855102
+                  ],
+                  "brier_gain_95": [
+                    0.004876021221522964,
+                    0.026124568360772843
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 1970,
+                  "log_loss_gain_95": [
+                    0.027185554057249362,
+                    0.04236924049144641
+                  ],
+                  "brier_gain_95": [
+                    0.01173933300039282,
+                    0.018074551861612193
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.02611985431736645,
+                  0.03655098807178667
+                ]
+              },
+              "RQ/2": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 2135,
+                  "positive": 860,
+                  "observed_rate": 0.4028103044496487,
+                  "base_log_loss": 0.5891489528293311,
+                  "group_log_loss": 0.5599601148460781,
+                  "log_loss_gain": 0.02918883798325308,
+                  "base_brier": 0.20123049507395008,
+                  "group_brier": 0.18813124908910156,
+                  "brier_gain": 0.013099245984848502,
+                  "base_mean_probability": 0.37861113066225804,
+                  "group_mean_probability": 0.40637140400368393
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 64,
+                  "log_loss_gain_95": [
+                    0.007907563858367533,
+                    0.052757039943893656
+                  ],
+                  "brier_gain_95": [
+                    0.0034182527641920092,
+                    0.024342923973792292
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 1970,
+                  "log_loss_gain_95": [
+                    0.018698540726622047,
+                    0.03915703757880229
+                  ],
+                  "brier_gain_95": [
+                    0.008893287733660165,
+                    0.017390733414006102
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.02210773991983687,
+                  0.03223319056120667
+                ]
+              },
+              "RQ/10": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 2135,
+                  "positive": 860,
+                  "observed_rate": 0.4028103044496487,
+                  "base_log_loss": 0.5891489528293311,
+                  "group_log_loss": 0.5656856054696416,
+                  "log_loss_gain": 0.023463347359689628,
+                  "base_brier": 0.20123049507395008,
+                  "group_brier": 0.19104100691203996,
+                  "brier_gain": 0.0101894881619101,
+                  "base_mean_probability": 0.37861113066225804,
+                  "group_mean_probability": 0.4009559187033295
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 64,
+                  "log_loss_gain_95": [
+                    0.0070424579159735715,
+                    0.0413945917134392
+                  ],
+                  "brier_gain_95": [
+                    0.0026012050223529204,
+                    0.018853324100809355
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 1970,
+                  "log_loss_gain_95": [
+                    0.017328711399100964,
+                    0.029929908743673257
+                  ],
+                  "brier_gain_95": [
+                    0.007580246379408208,
+                    0.012843500468245526
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.017570358682749122,
+                  0.02543690618389842
+                ]
+              },
+              "RSC/2": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 2135,
+                  "positive": 860,
+                  "observed_rate": 0.4028103044496487,
+                  "base_log_loss": 0.6049267852719461,
+                  "group_log_loss": 0.5614306476535484,
+                  "log_loss_gain": 0.04349613761839766,
+                  "base_brier": 0.20740720188760373,
+                  "group_brier": 0.18767411663015404,
+                  "brier_gain": 0.01973308525744968,
+                  "base_mean_probability": 0.3712944449190959,
+                  "group_mean_probability": 0.40768398747476353
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 64,
+                  "log_loss_gain_95": [
+                    0.016106860575795957,
+                    0.073562703905191
+                  ],
+                  "brier_gain_95": [
+                    0.006458355684447496,
+                    0.036011850437886246
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 1970,
+                  "log_loss_gain_95": [
+                    0.03077849557061849,
+                    0.05611687989847011
+                  ],
+                  "brier_gain_95": [
+                    0.014927604537897758,
+                    0.02471108571934173
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.03323562500093312,
+                  0.046012039572972535
+                ]
+              },
+              "RSC/10": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 2135,
+                  "positive": 860,
+                  "observed_rate": 0.4028103044496487,
+                  "base_log_loss": 0.6049267852719461,
+                  "group_log_loss": 0.5707672605524887,
+                  "log_loss_gain": 0.034159524719457345,
+                  "base_brier": 0.20740720188760373,
+                  "group_brier": 0.19227670157955964,
+                  "brier_gain": 0.015130500308044052,
+                  "base_mean_probability": 0.3712944449190959,
+                  "group_mean_probability": 0.3995765078447372
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 64,
+                  "log_loss_gain_95": [
+                    0.011878935740901637,
+                    0.05889501612915069
+                  ],
+                  "brier_gain_95": [
+                    0.004657939106312041,
+                    0.027199179459043446
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 1970,
+                  "log_loss_gain_95": [
+                    0.026494729800388337,
+                    0.04213496166076368
+                  ],
+                  "brier_gain_95": [
+                    0.012115305386186655,
+                    0.018404030765472347
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.025540727480744124,
+                  0.0359871395179849
+                ]
+              },
+              "RQSC/2": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 2135,
+                  "positive": 860,
+                  "observed_rate": 0.4028103044496487,
+                  "base_log_loss": 0.5848784674185873,
+                  "group_log_loss": 0.5564150321506661,
+                  "log_loss_gain": 0.028463435267921226,
+                  "base_brier": 0.19930545281021173,
+                  "group_brier": 0.18596713056981826,
+                  "brier_gain": 0.013338322240393436,
+                  "base_mean_probability": 0.3778389347701504,
+                  "group_mean_probability": 0.4058666963523827
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 64,
+                  "log_loss_gain_95": [
+                    0.007706429066500421,
+                    0.051948066309998465
+                  ],
+                  "brier_gain_95": [
+                    0.0030930457600186812,
+                    0.025458422132897795
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 1970,
+                  "log_loss_gain_95": [
+                    0.017616098589794214,
+                    0.03900686543988567
+                  ],
+                  "brier_gain_95": [
+                    0.009041973321318194,
+                    0.017682217310559672
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.02128415834369212,
+                  0.0312507158428828
+                ]
+              },
+              "RQSC/10": {
+                "status": "OBSERVED_COMMON_SUPPORT",
+                "metrics": {
+                  "candidates": 2135,
+                  "positive": 860,
+                  "observed_rate": 0.4028103044496487,
+                  "base_log_loss": 0.5848784674185873,
+                  "group_log_loss": 0.5620043959132921,
+                  "log_loss_gain": 0.022874071505295197,
+                  "base_brier": 0.19930545281021173,
+                  "group_brier": 0.1890454131025005,
+                  "brier_gain": 0.010260039707711213,
+                  "base_mean_probability": 0.3778389347701504,
+                  "group_mean_probability": 0.3999979440642353
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 64,
+                  "log_loss_gain_95": [
+                    0.0066878837676217035,
+                    0.040506715324426026
+                  ],
+                  "brier_gain_95": [
+                    0.002496861448809814,
+                    0.01917269686572651
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 1970,
+                  "log_loss_gain_95": [
+                    0.016444703395714626,
+                    0.029406626878029005
+                  ],
+                  "brier_gain_95": [
+                    0.007657668671272481,
+                    0.013001589865857095
+                  ]
+                },
+                "leave_one_sire_fixed_gain_range": [
+                  0.01702775632261553,
+                  0.024689226982500378
+                ]
+              }
+            },
+            "paired_group_gain_overlap": {
+              "2": {
+                "mean": 0.0007254027153318532,
+                "sire": [
+                  -0.0007256443191874523,
+                  0.002318682675699993
+                ],
+                "dam": [
+                  -0.000984945721242537,
+                  0.0023460999039632115
+                ]
+              },
+              "10": {
+                "mean": 0.0005892758543944301,
+                "sire": [
+                  -0.00031431484044518095,
+                  0.001544207465708387
+                ],
+                "dam": [
+                  -0.00045402845078224854,
+                  0.001530638234496734
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "limits": [
+      "Observed offspring entry not actual breeding.",
+      "Class shift is a scalar proxy, not complete class control; no causal family or genetic interpretation.",
+      "Retrospective cohort windows overlap; no independent or real-time forecast validation."
+    ]
+  }
+}
