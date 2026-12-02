@@ -63,7 +63,7 @@ The use of one managed competitive system offers repeated observational contrast
 5. Binary lineage alignment under nested rank/assessment conditioning and held-out cohort transfer, including HOLD/coverage and conditional group intervals.
 6. Conditional synthetic neutral variance by allocation and ancestry assumption; clearly separate hypothetical simulations from observed data.
 
-The six [receipt-derived SVG figures](figures/README.md) are available; initial raster inspection identified a drawing-only defect in intervals in Figs. 3–5, now corrected; final raster inspection and journal formatting remain pending. The figures distinguish null ranges from conditional bootstrap intervals, preserve key HOLDs, and do not portray synthetic controls as empirical estimates.
+The six [receipt-derived SVG figures](figures/README.md) are available; initial raster inspection identified a drawing-only defect in intervals in Figs. 3–5, now corrected; final raster inspection passed; journal formatting remains pending. The figures distinguish null ranges from conditional bootstrap intervals, preserve key HOLDs, and do not portray synthetic controls as empirical estimates.
 
 ## Selected verified literature (targeted, not systematic review)
 - Nussey DH, Wilson AJ, Brommer JE (2007). The evolutionary ecology of individual phenotypic plasticity in wild populations. J Evol Biol 20:831–844. https://doi.org/10.1111/j.1420-9101.2007.01300.x
