@@ -1,0 +1,3 @@
+# PR155 parity diagnostic (2026-12-02)
+
+Run 46820655089 (job 143253232879) passed synthetic QA and input preparation, then stopped at HOLD_PR154_course before generating a synthetic signal. No new effect estimate or artifact was emitted. The exact failing field was not logged. Add recursive aggregate-only mismatch diagnostics to the existing strict replay gate (same 1e-10 absolute tolerance, all fields, all keys). Do not relax parity, change the estimator, effect grid, support, or signal design until the discrepancy is identified. This is an execution diagnostic, not a biological result. No main merge or individual output.
