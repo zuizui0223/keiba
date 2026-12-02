@@ -22,3 +22,7 @@ On the identical full matched female support (3,330 test candidates, 1,296 obser
 
 ## PR158 experience-stage sensitivity (2026-12-02)
 On identical first-six-start horses, common realized-performance-conditioned assessment group MSE gain declines early→late (.046976→.000002 male, .041801→.002304 female); paired contrasts positive with conditional sire intervals excluding zero. Female stage-specific primary interval crosses zero; no verified cue replacement. Female entry group gains .033003 without assessment, .019581 early, .027459 late; paired .007878 [.003383,.012758]; male pooled HOLD. PR157 arithmetic overlap .017396, not mutual information or causal share. [PR158 results](EXPERIENCE_LINEAGE_ASSESSMENT_RESULTS_20261202.md). v0.6 includes the experience-stage association; six main figures unchanged. Prior-record-only sensitivity still needed; source rights and registry unresolved.
+
+
+## Cross-endpoint information synthesis (2026-12-02)
+[Information substitution and persistent lineage association](INFORMATION_SUBSTITUTION_CROSS_ENDPOINT_20261202.md): PR111/116/117/118 recovered as supplementary same-archive competitive-endpoint evidence; original receipt and report blobs preserved. Illustrative Gaussian distinction between diminishing incremental group information for ability and nonzero target-specific association; no fitted mechanism. PR159 initial categorical missing-label failure repaired without changing frozen design; rerun pending. Main six figures and v0.6 empirical results unchanged.
