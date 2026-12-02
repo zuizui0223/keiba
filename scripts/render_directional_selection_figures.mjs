@@ -29,7 +29,7 @@ function renderAll(D){
       const d=typeof v==="number"?{value:v}:v;
       if(!Number.isFinite(d.value)||d.value<domain[0]-1e-9||d.value>domain[1]+1e-9)throw Error("out of bounds "+title+" "+row.label+" "+d.value);
       const yp=yy+(j-(series.length-1)/2)*13;
-      if(d.range){if(d.range[0]<domain[0]||d.range[1]>domain[1])throw Error("interval clipped");out+=line(sx(d.range[0]),yp,sx(d.range[1]),gray,5);}
+      if(d.range){if(d.range[0]<domain[0]||d.range[1]>domain[1])throw Error("interval clipped");out+=line(sx(d.range[0]),yp,sx(d.range[1]),yp,gray,5);}
       out+=dot(sx(d.value),yp,series[j].c,5.5);
     });
   });

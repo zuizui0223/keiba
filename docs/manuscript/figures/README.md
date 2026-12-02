@@ -1,5 +1,5 @@
 # Draft figures — manuscript v0.2
-Generated directly from pinned aggregate JSON receipts. Reproduce from repository root: `node scripts/render_directional_selection_figures.mjs`. Use `--check` for byte-for-byte regeneration and input blob checks. No raw race or horse data. SVG is editable vector output. Draft figure layout not yet visually rendered or submission-certified.
+Generated directly from pinned aggregate JSON receipts. Reproduce from repository root: `node scripts/render_directional_selection_figures.mjs`. Use `--check` for byte-for-byte regeneration and input blob checks. No raw race or horse data. SVG is editable vector output. Initial raster render was visually inspected (all six figures); interval geometry defect in Figures 3–5 corrected. Final rerender/inspection pending; not submission-certified.
 
 | Figure | File | Evidence |
 |---|---|---|

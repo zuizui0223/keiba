@@ -25,6 +25,7 @@ jobs:
       - run: pip install numpy==2.2.6 cairosvg==2.7.1 pillow==11.1.0
       - run: python scripts/check_lineage_missing_entry_bound.py --check
       - run: node scripts/render_directional_selection_figures.mjs --check
+      - run: python scripts/check_directional_selection_figure_geometry.py
       - name: Render each figure
         run: |
           mkdir -p tmp/figure-qa
