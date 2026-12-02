@@ -54,7 +54,7 @@ def build_rows(seq,x,a,k):
         d["month"]=d.date.dt.month.astype(str)
         d["distbin"]=(d.distance//400).astype(int).astype(str)
         for c in {v for cols,_ in TERMS for v in cols}:
-            d[c]=d[c].fillna("__missing__").astype(str).replace("","__missing__")
+            d[c]=d[c].astype("string").fillna("__missing__").astype(str).replace("","__missing__")
         frames[stage]=d.sort_values("horse",kind="mergesort").reset_index(drop=True)
     if not frames["early"].horse.equals(frames["late"].horse):raise ValueError("HOLD_STAGE_SUPPORT")
     return frames
@@ -216,7 +216,13 @@ def self_test():
        "course":"x","surface_new":"turf","distance_new":1600,"age_new":2,"going_new":"good",
        "class_label":"new","trainer_id":"t","rider":"r","y":[.1,.2,.3,.9,.8,.7],
        "evaluation":[0.,1.,2.,99.,98.,97.],"relative_v":[.01,.02,.03,.9,.8,.7]})
+    # Reproduce actual archive categorical dtypes and missing labels.
+    x["trainer_id"]=pd.Categorical(["t","t","t",None,"t","t"])
+    x["rider"]=pd.Categorical(["r","r","r","","r","r"])
     f=build_rows(seq,x,c,3)
+    assert f["late"].trainer_id.iloc[0]=="__missing__"
+    assert f["late"].rider.iloc[0]=="__missing__"
+    assert f["early"].trainer_id.iloc[0]=="t"
     assert np.isclose(f["late"].mean_rank.iloc[0],.8) and np.isclose(f["late"].mean_rel.iloc[0],2.)
     assert f["late"].last_q.iloc[0]==2. and f["late"].evaluation.iloc[0]==99.
     assert "mean_q" not in f["early"]
