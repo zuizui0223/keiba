@@ -30,3 +30,7 @@ On identical first-six-start horses, common realized-performance-conditioned ass
 
 ## PR159 prior-record substitution (2026-12-02)
 Primary female same fourth-start target (1,943, 51 groups): source sire-group MSE gain .031479→.002666 after strictly earlier rank/relative speed, paired .028813 [.005773,.054250]; baseline gain .392872. Three cohort points positive, penalty10 supports; male primary and female k2 primary conditional sire intervals include zero. Earlier archived assessment also attenuates, not actual cue use. Nonchronological held-out cohorts, continuation selection, clock unverified. [Results](PRIOR_HISTORY_LINEAGE_SUBSTITUTION_RESULTS_20261202.md). Manuscript v0.7; six validated main SVGs unchanged. No rights/registry clearance or main merge.
+
+
+## PR160 direct cross-endpoint comparison (2026-12-02)
+Same 1,943 females (943 observed positives, 51 groups), same prior context/performance CP, same cohort support: assessment fractional gain .006564 vs entry .041901; paired difference .035336 [.002461,.068248] conditional sire interval. Penalty10 interval crosses zero; both k=2 penalties support. CPQ difference .039439 [.009816,.069050] but entry alone primary interval crosses zero; male pooled HOLD. Not information units or causal difference in attenuation. [Results](SAME_SUPPORT_ASSESSMENT_ENTRY_RESULTS_20261202.md). v0.8 foregrounds this cross-endpoint contrast; S2 generated from receipt, raster QA pending. No registry/rights clearance.

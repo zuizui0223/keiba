@@ -25,6 +25,8 @@ jobs:
       - run: pip install numpy==2.2.6 cairosvg==2.7.1 pillow==11.1.0
       - run: python scripts/check_lineage_missing_entry_bound.py --check
       - run: node scripts/render_directional_selection_figures.mjs --check
+      - run: node scripts/render_directional_selection_supplement.mjs --check
+      - run: node scripts/render_directional_selection_cross_endpoint.mjs --check
       - run: python scripts/check_directional_selection_figure_geometry.py
       - name: Render each figure
         run: |
@@ -35,11 +37,14 @@ jobs:
           from io import BytesIO
           files=sorted(pathlib.Path("docs/manuscript/figures").glob("fig*.svg"))
           assert len(files)==6
+          files += sorted(pathlib.Path("docs/manuscript/figures").glob("supp*.svg"))
+          assert len(files)==8
           for p in files:
               f=pathlib.Path("tmp/figure-qa")/(p.stem+".png")
               cairosvg.svg2png(url=str(p),write_to=str(f))
               im=Image.open(f).convert("RGB")
-              assert im.width==1080 and im.height>=400
+              assert im.width==(1120 if p.stem.startswith('supp') else 1080) and im.height>=400
+              if not p.stem.startswith('supp'): continue
               im.thumbnail((900,700))
               buf=BytesIO()
               im.save(buf,format="JPEG",quality=80,optimize=True)

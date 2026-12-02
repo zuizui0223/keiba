@@ -30,3 +30,7 @@ Dall et al. (2005), Information and its use by animals in evolutionary ecology, 
 
 ## Placement decision
 Retain PR111/116/117/118 as supplementary corroborating analyses of a different competitive endpoint; all are same-archive results and not independent validations of PR158. Pin source blobs and preserve adverse/uncertain lanes. No claim that earlier assessment caused entry or that a complete feedback loop was demonstrated. See [PR159 results](PRIOR_HISTORY_LINEAGE_SUBSTITUTION_RESULTS_20261202.md). Keep publication/permissions and registry validation on HOLD. Main branch and submission unchanged.
+
+
+## Direct common-support test (PR160)
+Female CP fractional gain .006564 assessment vs .041901 entry, paired .035336 [.002461,.068248] on identical supported 1,943 candidates. Stronger shrinkage primary unresolved; k=2 supports both penalties. CPQ contrast positive, entry gain alone under primary penalty unresolved; male pooled HOLD. This is a comparison of model-dependent fractional squared-error reduction, not equal information units or a fitted Gaussian mechanism. [Full results](SAME_SUPPORT_ASSESSMENT_ENTRY_RESULTS_20261202.md).
