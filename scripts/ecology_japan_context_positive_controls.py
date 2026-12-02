@@ -44,6 +44,16 @@ def summary(values):
     v=np.asarray(values,float)
     return {"mean":float(v.mean()),"min":float(v.min()),"max":float(v.max()),"positive":int((v>0).sum()),"n":len(v)}
 
+def parity_differences(a,b,path=""):
+    if isinstance(a,dict) and isinstance(b,dict):
+        if set(a)!=set(b):return [{"path":path,"actual_keys":sorted(a),"prior_keys":sorted(b)}]
+        return [v for k in a for v in parity_differences(a[k],b[k],path+"/"+k)]
+    if isinstance(a,list) and isinstance(b,list):
+        if len(a)!=len(b):return [{"path":path,"actual_length":len(a),"prior_length":len(b)}]
+        return [v for i,(x,y) in enumerate(zip(a,b)) for v in parity_differences(x,y,path+"/"+str(i))]
+    if not equal(a,b):return [{"path":path,"actual":a,"prior":b}]
+    return []
+
 def diagnostic(d,prior):
     tr=d.loc[d.year.between(2017,2019)].reset_index(drop=True)
     te=d.loc[d.year.eq(2020)].reset_index(drop=True)
@@ -60,7 +70,11 @@ def diagnostic(d,prior):
         k=support(tr,te,axis)
         actual=score(te,k,b,a,SEED+2020+10*i)
         actual["solver"]=di
-        if not equal(actual,prior["axes"][axis]):raise ValueError("HOLD_PR154_"+axis)
+        if not equal(actual,prior["axes"][axis]):
+            print(json.dumps({"status":"HOLD_PARITY_DETAILS","axis":axis,
+                              "differences":parity_differences(actual,prior["axes"][axis])},
+                             allow_nan=False),flush=True)
+            raise ValueError("HOLD_PR154_"+axis)
         if actual["status"]!="HELDOUT_CONTEXT_DIAGNOSTIC":raise ValueError("HOLD_SUPPORT")
         w=weight(te,k);y=te.loc[k,["absolute","relative"]].to_numpy(float)
         bp=b[k][:,[0,2]];ap=a[k][:,[0,2]]
