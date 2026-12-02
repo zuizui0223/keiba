@@ -41,9 +41,38 @@ def baseline(tr,te,quoted):
     init=np.zeros(X.shape[1]);init[0]=np.log(y.mean()/(1-y.mean()))
     fit=minimize(loss,init,method="L-BFGS-B",jac=True,options={"ftol":1e-14,"gtol":1e-7,"maxiter":2000,"maxls":50})
     err=float(np.max(np.abs(loss(fit.x)[1])))
-    if not fit.success or err>1e-4 or not np.isfinite(fit.x).all():
-        raise ValueError("HOLD_BASELINE_SOLVER")
-    return X@fit.x,T@fit.x,{"train_candidates":len(tr),"train_positive":int(y.sum()),"gradient_max":err,"iterations":int(fit.nit)}
+    coef=fit.x.copy()
+    method="L-BFGS-B";nit=int(fit.nit)
+    if not fit.success or err>1e-4 or not np.isfinite(coef).all():
+        # Same objective and gradient gate, with a dense damped Newton
+        # refinement for the small, strongly correlated feature set.
+        if not np.isfinite(coef).all():coef=init.copy()
+        method="damped_newton"
+        for j in range(100):
+            val,grad=loss(coef)
+            err=float(np.max(np.abs(grad)))
+            if err<=1e-7:break
+            p=expit(X@coef);curv=p*(1-p)
+            H=X.T@(curv[:,None]*X)+np.diag(pen)
+            step=np.linalg.solve(H,grad)
+            dec=float(grad@step)
+            if dec<=0 or not np.isfinite(dec):raise ValueError("HOLD_NEWTON_DIRECTION")
+            scale=1.
+            for _ in range(60):
+                cand=coef-scale*step
+                vnew,gnew=loss(cand)
+                if np.isfinite(vnew) and (vnew<=val-1e-4*scale*dec or
+                    (vnew<=val+1e-12*max(1.,abs(val)) and np.max(np.abs(gnew))<err)):
+                    coef=cand;break
+                scale*=.5
+            else:
+                if err<=1e-4:break
+                raise ValueError("HOLD_NEWTON_LINE_SEARCH")
+        nit+=j+1
+    err=float(np.max(np.abs(loss(coef)[1])))
+    if err>1e-4 or not np.isfinite(coef).all():
+        raise ValueError(f"HOLD_BASELINE_SOLVER gradient={err:.6g}")
+    return X@coef,T@coef,{"train_candidates":len(tr),"train_positive":int(y.sum()),"gradient_max":err,"iterations":nit,"solver":method}
 
 def offset(a,y,lam):
     def grad(b):return float(np.sum(expit(a+b)-y)+lam*b)
@@ -192,7 +221,13 @@ def self_test():
     a=pd.DataFrame({"W":[1,0],"birth":[2010,2010],"sire":["s","t"],"dam":["d","e"]})
     d=score_frame(a,np.zeros(2),np.array([1.,-1.]))
     assert metrics(d)["log_loss_gain"]>0 and metrics(d)["brier_gain"]>0
-    print("Fixed logistic baseline, penalized group offset and loss direction oracles passed")
+    rare=pd.DataFrame({"perf":np.linspace(.05,.95,3000),"n":np.tile([3,5,9,15,30],600),
+        "bin":np.tile(["3-5","3-5","6-10","11+","11+"],600),"W":0})
+    rare.loc[[2780,2810,2890,2950,2990],"W"]=1
+    rare["evaluation"]=rare.perf*10+1e-5*np.sin(np.arange(len(rare)))
+    z,t,qa=baseline(rare,rare.iloc[:10],True)
+    assert np.isfinite(t).all() and qa["gradient_max"]<=1e-4
+    print("Fixed logistic baseline, rare-event collinearity, group offset and loss direction oracles passed")
 
 def main():
     p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true")
