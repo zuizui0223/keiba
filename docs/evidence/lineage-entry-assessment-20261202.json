@@ -1,0 +1,2205 @@
+{
+  "source_commit": "d2fe76ae5d750f9314b0baf4104c3da25672fa12",
+  "run_id": 46664922084,
+  "job_id": 142704129137,
+  "artifact_id": 15496961598,
+  "artifact_digest": "sha256:7e64effabe4a123309a589b8e5c03c1fa5f3c24bfee3df0d4064f8c69932f1c7",
+  "verification": "Successful job output and upload-log/metadata digest agree; ZIP bytes not independently extracted.",
+  "result": {
+    "status": "BINARY_ENTRY_LINEAGE_ALIGNMENT",
+    "source_sha256": "c72d280ce82b583686caca6773fd1a7589917f9b10b96a25f8d4e96f9b7a4a8f",
+    "second_csv_sha256": "f3f585bf3ed7822e6a0a8d7d4bc6cb41c08c1026c17b210aaaba12e810c03f4e",
+    "PR143_144_145_146coverage_149_150_parity": true,
+    "source_group_audit": {
+      "sire": {
+        "candidate_missing_or_conflicting": 0,
+        "relevant_parent_ids": 432,
+        "parent_id_name_conflicts": 0,
+        "candidate_parent_overlap": 0
+      },
+      "dam": {
+        "candidate_missing_or_conflicting": 0,
+        "relevant_parent_ids": 7308,
+        "parent_id_name_conflicts": 0,
+        "candidate_parent_overlap": 0
+      },
+      "cross_role_id_overlap": 0
+    },
+    "join_audit": {
+      "old_candidate_starts": 99987,
+      "old_candidate_horses": 10827,
+      "old_complete_event_keys": 99987,
+      "old_ambiguous_key_rows": 0,
+      "event_runner_matches": 99596,
+      "comparable_sex_rows": 99596,
+      "sex_disagreement_rows": 0,
+      "identity_context_matches": 96515,
+      "rank_disagreement_rows": 0,
+      "rank_agree_matches": 96515,
+      "quote_matched_rows": 96515
+    },
+    "all_candidates": {
+      "male": {
+        "status": "OBSERVED_ENTRY_ALIGNMENT",
+        "candidates": 5846,
+        "positive": 37,
+        "original_child_links": 2726,
+        "observed_group_squares": [
+          0.1063069441647122,
+          0.07683192036637754,
+          0.02947502379833466
+        ],
+        "nulls": {
+          "base": {
+            "status": "CONDITIONAL_ENTRY_NULL",
+            "support": {
+              "strata": 9,
+              "movable_strata": 6,
+              "movable_candidates": 4102,
+              "movable_positives": 37
+            },
+            "metrics": {
+              "combined": {
+                "observed": 0.1063069441647122,
+                "null_mean": 0.05289931190476036,
+                "null_central95": [
+                  0.046089665482853204,
+                  0.0626425178470945
+                ],
+                "upper_tail": 0.0005,
+                "exact_expected": 0.053046922375086555,
+                "observed_to_expected": 2.0040171871429657
+              },
+              "sire": {
+                "observed": 0.07683192036637754,
+                "null_mean": 0.026170191006524252,
+                "null_central95": [
+                  0.01933866643004248,
+                  0.03594524356502365
+                ],
+                "upper_tail": 0.0005,
+                "exact_expected": 0.02632204536019153,
+                "observed_to_expected": 2.918919077716325
+              },
+              "dam": {
+                "observed": 0.02947502379833466,
+                "null_mean": 0.02672912089823611,
+                "null_central95": [
+                  0.026553532523356096,
+                  0.02808623309648236
+                ],
+                "upper_tail": 0.001,
+                "exact_expected": 0.026724877014895024,
+                "observed_to_expected": 1.1029058723790142
+              },
+              "rank_entry_differential": {
+                "observed": 1.4532042695358163,
+                "null_mean": -0.0013428768795441845,
+                "null_central95": [
+                  -0.3557467064950408,
+                  0.37398085773940387
+                ],
+                "upper_tail": 0.0005
+              }
+            },
+            "analytic_group_components": {
+              "sire": {
+                "mean_placement": 3.458892127294581e-36,
+                "within_stratum_randomization": 0.02632204536019153,
+                "expected_group_square": 0.02632204536019153
+              },
+              "dam": {
+                "mean_placement": 2.2848671444108213e-37,
+                "within_stratum_randomization": 0.026724877014895024,
+                "expected_group_square": 0.026724877014895024
+              }
+            }
+          },
+          "rank100": {
+            "status": "CONDITIONAL_ENTRY_NULL",
+            "support": {
+              "strata": 64,
+              "movable_strata": 16,
+              "movable_candidates": 1496,
+              "movable_positives": 37
+            },
+            "metrics": {
+              "combined": {
+                "observed": 0.1063069441647122,
+                "null_mean": 0.05612230465650449,
+                "null_central95": [
+                  0.0466517637662106,
+                  0.07243468039458048
+                ],
+                "upper_tail": 0.0005,
+                "exact_expected": 0.05631930259877222,
+                "observed_to_expected": 1.8875756491883429
+              },
+              "sire": {
+                "observed": 0.07683192036637754,
+                "null_mean": 0.029372508546022642,
+                "null_central95": [
+                  0.020002733503119128,
+                  0.04577904910046767
+                ],
+                "upper_tail": 0.0005,
+                "exact_expected": 0.02957757954335463,
+                "observed_to_expected": 2.5976405626348766
+              },
+              "dam": {
+                "observed": 0.02947502379833466,
+                "null_mean": 0.02674979611048185,
+                "null_central95": [
+                  0.026553532771528037,
+                  0.028103076394516868
+                ],
+                "upper_tail": 0.0015,
+                "exact_expected": 0.026741723055417593,
+                "observed_to_expected": 1.102211093026907
+              },
+              "rank_entry_differential": {
+                "observed": 1.4532042695358163,
+                "null_mean": 1.1942423639279016,
+                "null_central95": [
+                  1.0891072721332347,
+                  1.321653110101676
+                ],
+                "upper_tail": 0.0005
+              }
+            },
+            "analytic_group_components": {
+              "sire": {
+                "mean_placement": 0.004344533843466221,
+                "within_stratum_randomization": 0.025233045699888407,
+                "expected_group_square": 0.02957757954335463
+              },
+              "dam": {
+                "mean_placement": 0.0007657350675784214,
+                "within_stratum_randomization": 0.02597598798783917,
+                "expected_group_square": 0.026741723055417593
+              }
+            }
+          },
+          "rank50": {
+            "status": "CONDITIONAL_ENTRY_NULL",
+            "support": {
+              "strata": 123,
+              "movable_strata": 22,
+              "movable_candidates": 1056,
+              "movable_positives": 37
+            },
+            "metrics": {
+              "combined": {
+                "observed": 0.1063069441647122,
+                "null_mean": 0.05847188579667942,
+                "null_central95": [
+                  0.047004541520801746,
+                  0.0786651788942925
+                ],
+                "upper_tail": 0.001,
+                "exact_expected": 0.05845887977857123,
+                "observed_to_expected": 1.818490955820201
+              },
+              "sire": {
+                "observed": 0.07683192036637754,
+                "null_mean": 0.03171880531859951,
+                "null_central95": [
+                  0.02015153083128877,
+                  0.05195052986790814
+                ],
+                "upper_tail": 0.0015,
+                "exact_expected": 0.03171345396924388,
+                "observed_to_expected": 2.422691657644422
+              },
+              "dam": {
+                "observed": 0.02947502379833466,
+                "null_mean": 0.026753080478079904,
+                "null_central95": [
+                  0.026563755805943508,
+                  0.028104006036104495
+                ],
+                "upper_tail": 0.0015,
+                "exact_expected": 0.026745425809327344,
+                "observed_to_expected": 1.1020584980948547
+              },
+              "rank_entry_differential": {
+                "observed": 1.4532042695358163,
+                "null_mean": 1.34592490977289,
+                "null_central95": [
+                  1.26030039705217,
+                  1.4545337527408093
+                ],
+                "upper_tail": 0.028
+              }
+            },
+            "analytic_group_components": {
+              "sire": {
+                "mean_placement": 0.007155641206086734,
+                "within_stratum_randomization": 0.02455781276315715,
+                "expected_group_square": 0.03171345396924388
+              },
+              "dam": {
+                "mean_placement": 0.0012766068066629496,
+                "within_stratum_randomization": 0.025468819002664397,
+                "expected_group_square": 0.026745425809327344
+              }
+            }
+          },
+          "rank20": {
+            "status": "CONDITIONAL_ENTRY_NULL",
+            "support": {
+              "strata": 297,
+              "movable_strata": 28,
+              "movable_candidates": 555,
+              "movable_positives": 37
+            },
+            "metrics": {
+              "combined": {
+                "observed": 0.1063069441647122,
+                "null_mean": 0.058764547314269305,
+                "null_central95": [
+                  0.04779473419209957,
+                  0.08044593080251146
+                ],
+                "upper_tail": 0.0015,
+                "exact_expected": 0.05880145798925371,
+                "observed_to_expected": 1.8078963991699046
+              },
+              "sire": {
+                "observed": 0.07683192036637754,
+                "null_mean": 0.03204919692108611,
+                "null_central95": [
+                  0.021094792644655313,
+                  0.05378302206193558
+                ],
+                "upper_tail": 0.0015,
+                "exact_expected": 0.03207857994704974,
+                "observed_to_expected": 2.3951160086637113
+              },
+              "dam": {
+                "observed": 0.02947502379833466,
+                "null_mean": 0.02671535039318319,
+                "null_central95": [
+                  0.026542152032215,
+                  0.028074602523009026
+                ],
+                "upper_tail": 0.0015,
+                "exact_expected": 0.026722878042203965,
+                "observed_to_expected": 1.1029883739238033
+              },
+              "rank_entry_differential": {
+                "observed": 1.4532042695358163,
+                "null_mean": 1.4107391991233027,
+                "null_central95": [
+                  1.3540024331544551,
+                  1.4776838021605996
+                ],
+                "upper_tail": 0.109
+              }
+            },
+            "analytic_group_components": {
+              "sire": {
+                "mean_placement": 0.008122813007186716,
+                "within_stratum_randomization": 0.023955766939863028,
+                "expected_group_square": 0.03207857994704974
+              },
+              "dam": {
+                "mean_placement": 0.001907461121523886,
+                "within_stratum_randomization": 0.024815416920680077,
+                "expected_group_square": 0.026722878042203965
+              }
+            }
+          }
+        }
+      },
+      "female": {
+        "status": "OBSERVED_ENTRY_ALIGNMENT",
+        "candidates": 4981,
+        "positive": 1863,
+        "original_child_links": 3460,
+        "observed_group_squares": [
+          0.004330578369677483,
+          0.0039826458888795905,
+          0.00034793248079789224
+        ],
+        "nulls": {
+          "base": {
+            "status": "CONDITIONAL_ENTRY_NULL",
+            "support": {
+              "strata": 9,
+              "movable_strata": 9,
+              "movable_candidates": 4981,
+              "movable_positives": 1863
+            },
+            "metrics": {
+              "combined": {
+                "observed": 0.004330578369677483,
+                "null_mean": 0.0006139007941687031,
+                "null_central95": [
+                  0.0005262465849502783,
+                  0.000728810597363997
+                ],
+                "upper_tail": 0.0005,
+                "exact_expected": 0.0006132839864334695,
+                "observed_to_expected": 7.06129373255252
+              },
+              "sire": {
+                "observed": 0.0039826458888795905,
+                "null_mean": 0.0003048165965288458,
+                "null_central95": [
+                  0.00021715621216312667,
+                  0.00042162669051779245
+                ],
+                "upper_tail": 0.0005,
+                "exact_expected": 0.000304232639479352,
+                "observed_to_expected": 13.09079096738366
+              },
+              "dam": {
+                "observed": 0.00034793248079789224,
+                "null_mean": 0.00030908419763985733,
+                "null_central95": [
+                  0.00030100690505144566,
+                  0.00031673183076474877
+                ],
+                "upper_tail": 0.0005,
+                "exact_expected": 0.00030905134695411753,
+                "observed_to_expected": 1.1258080064266702
+              },
+              "rank_entry_differential": {
+                "observed": 0.34538167671819964,
+                "null_mean": 0.000043897191071912236,
+                "null_central95": [
+                  -0.04077425602124675,
+                  0.040497182106457814
+                ],
+                "upper_tail": 0.0005
+              }
+            },
+            "analytic_group_components": {
+              "sire": {
+                "mean_placement": 3.685909473797135e-36,
+                "within_stratum_randomization": 0.000304232639479352,
+                "expected_group_square": 0.000304232639479352
+              },
+              "dam": {
+                "mean_placement": 3.842397159250352e-37,
+                "within_stratum_randomization": 0.00030905134695411753,
+                "expected_group_square": 0.00030905134695411753
+              }
+            }
+          },
+          "rank100": {
+            "status": "CONDITIONAL_ENTRY_NULL",
+            "support": {
+              "strata": 55,
+              "movable_strata": 55,
+              "movable_candidates": 4981,
+              "movable_positives": 1863
+            },
+            "metrics": {
+              "combined": {
+                "observed": 0.004330578369677483,
+                "null_mean": 0.0007694042627905751,
+                "null_central95": [
+                  0.0006211531467031372,
+                  0.0009476924542964178
+                ],
+                "upper_tail": 0.0005,
+                "exact_expected": 0.0007691595055504686,
+                "observed_to_expected": 5.630273484793241
+              },
+              "sire": {
+                "observed": 0.0039826458888795905,
+                "null_mean": 0.00045901701273970533,
+                "null_central95": [
+                  0.00031305332371539264,
+                  0.0006359140323780184
+                ],
+                "upper_tail": 0.0005,
+                "exact_expected": 0.0004589733622865877,
+                "observed_to_expected": 8.67729200892662
+              },
+              "dam": {
+                "observed": 0.00034793248079789224,
+                "null_mean": 0.0003103872500508698,
+                "null_central95": [
+                  0.000302848110106708,
+                  0.00031798737127071533
+                ],
+                "upper_tail": 0.0005,
+                "exact_expected": 0.0003101861432638809,
+                "observed_to_expected": 1.1216893093186946
+              },
+              "rank_entry_differential": {
+                "observed": 0.34538167671819964,
+                "null_mean": 0.32121083855229204,
+                "null_central95": [
+                  0.31044686107934144,
+                  0.33130216006413904
+                ],
+                "upper_tail": 0.0005
+              }
+            },
+            "analytic_group_components": {
+              "sire": {
+                "mean_placement": 0.0001788779707899218,
+                "within_stratum_randomization": 0.00028009539149666593,
+                "expected_group_square": 0.0004589733622865877
+              },
+              "dam": {
+                "mean_placement": 0.00002507084070419028,
+                "within_stratum_randomization": 0.00028511530255969064,
+                "expected_group_square": 0.0003101861432638809
+              }
+            }
+          },
+          "rank50": {
+            "status": "CONDITIONAL_ENTRY_NULL",
+            "support": {
+              "strata": 105,
+              "movable_strata": 105,
+              "movable_candidates": 4981,
+              "movable_positives": 1863
+            },
+            "metrics": {
+              "combined": {
+                "observed": 0.004330578369677483,
+                "null_mean": 0.0007898575578535268,
+                "null_central95": [
+                  0.0006369945700380494,
+                  0.0009791486106681825
+                ],
+                "upper_tail": 0.0005,
+                "exact_expected": 0.0007891139095975815,
+                "observed_to_expected": 5.487900183999944
+              },
+              "sire": {
+                "observed": 0.0039826458888795905,
+                "null_mean": 0.0004796797175442544,
+                "null_central95": [
+                  0.0003273852847024873,
+                  0.0006703273736383091
+                ],
+                "upper_tail": 0.0005,
+                "exact_expected": 0.00047893731249464255,
+                "observed_to_expected": 8.315589086461374
+              },
+              "dam": {
+                "observed": 0.00034793248079789224,
+                "null_mean": 0.0003101778403092724,
+                "null_central95": [
+                  0.0003026538572873227,
+                  0.00031797517923831935
+                ],
+                "upper_tail": 0.0005,
+                "exact_expected": 0.000310176597102939,
+                "observed_to_expected": 1.1217238310291446
+              },
+              "rank_entry_differential": {
+                "observed": 0.34538167671819964,
+                "null_mean": 0.3341378951606489,
+                "null_central95": [
+                  0.3276945110402137,
+                  0.3406015876545053
+                ],
+                "upper_tail": 0.0005
+              }
+            },
+            "analytic_group_components": {
+              "sire": {
+                "mean_placement": 0.00020205622289727268,
+                "within_stratum_randomization": 0.00027688108959736987,
+                "expected_group_square": 0.00047893731249464255
+              },
+              "dam": {
+                "mean_placement": 0.000028313669320345003,
+                "within_stratum_randomization": 0.000281862927782594,
+                "expected_group_square": 0.000310176597102939
+              }
+            }
+          },
+          "rank20": {
+            "status": "CONDITIONAL_ENTRY_NULL",
+            "support": {
+              "strata": 253,
+              "movable_strata": 251,
+              "movable_candidates": 4942,
+              "movable_positives": 1863
+            },
+            "metrics": {
+              "combined": {
+                "observed": 0.004330578369677483,
+                "null_mean": 0.0008336370208950681,
+                "null_central95": [
+                  0.0006691371937792357,
+                  0.001043932995397704
+                ],
+                "upper_tail": 0.0005,
+                "exact_expected": 0.0008355332617729246,
+                "observed_to_expected": 5.183011338756754
+              },
+              "sire": {
+                "observed": 0.0039826458888795905,
+                "null_mean": 0.0005228279660322055,
+                "null_central95": [
+                  0.00035918309558396035,
+                  0.0007338640439513087
+                ],
+                "upper_tail": 0.0005,
+                "exact_expected": 0.0005248709085135252,
+                "observed_to_expected": 7.5878579366472225
+              },
+              "dam": {
+                "observed": 0.00034793248079789224,
+                "null_mean": 0.0003108090548628626,
+                "null_central95": [
+                  0.0003033779092492093,
+                  0.0003186034999523424
+                ],
+                "upper_tail": 0.0005,
+                "exact_expected": 0.00031066235325939934,
+                "observed_to_expected": 1.1199698873953123
+              },
+              "rank_entry_differential": {
+                "observed": 0.34538167671819964,
+                "null_mean": 0.3446697318715652,
+                "null_central95": [
+                  0.34142886333330713,
+                  0.3478938967917177
+                ],
+                "upper_tail": 0.338
+              }
+            },
+            "analytic_group_components": {
+              "sire": {
+                "mean_placement": 0.0002574336191755863,
+                "within_stratum_randomization": 0.0002674372893379389,
+                "expected_group_square": 0.0005248709085135252
+              },
+              "dam": {
+                "mean_placement": 0.000038616452327310865,
+                "within_stratum_randomization": 0.0002720459009320885,
+                "expected_group_square": 0.00031066235325939934
+              }
+            }
+          }
+        }
+      }
+    },
+    "quote_coverage": {
+      "full": {
+        "male": {
+          "coverage": {
+            "retained": {
+              "candidates": 5438,
+              "positive": 31,
+              "child_links": 2626,
+              "mean_original_performance": 0.4785414832635439,
+              "mean_original_starts": 9.734461198970209
+            },
+            "excluded": {
+              "candidates": 408,
+              "positive": 6,
+              "child_links": 100,
+              "mean_original_performance": 0.542724408316883,
+              "mean_original_starts": 11.325980392156863
+            }
+          },
+          "entry_alignment": {
+            "status": "OBSERVED_ENTRY_ALIGNMENT",
+            "candidates": 5438,
+            "positive": 31,
+            "original_child_links": 2626,
+            "observed_group_squares": [
+              0.1432883139839506,
+              0.10742857793301833,
+              0.03585973605093226
+            ],
+            "nulls": {
+              "base": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 9,
+                  "movable_strata": 6,
+                  "movable_candidates": 3768,
+                  "movable_positives": 31
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.1432883139839506,
+                    "null_mean": 0.06322791087270999,
+                    "null_central95": [
+                      0.054564814933425514,
+                      0.07582355493341024
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.06328908805061104,
+                    "observed_to_expected": 2.2640287354016815
+                  },
+                  "sire": {
+                    "observed": 0.10742857793301833,
+                    "null_mean": 0.03132428373545912,
+                    "null_central95": [
+                      0.022720035617397147,
+                      0.04374878618910851
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.03138452493694622,
+                    "observed_to_expected": 3.4229792596462785
+                  },
+                  "dam": {
+                    "observed": 0.03585973605093226,
+                    "null_mean": 0.03190362713725087,
+                    "null_central95": [
+                      0.03171588825943104,
+                      0.03383039995809285
+                    ],
+                    "upper_tail": 0.001,
+                    "exact_expected": 0.031904563113664824,
+                    "observed_to_expected": 1.1239688794100247
+                  },
+                  "rank_entry_differential": {
+                    "observed": 1.5645629613857064,
+                    "null_mean": 0.0003532602300215028,
+                    "null_central95": [
+                      -0.4408049612419719,
+                      0.43778492836587235
+                    ],
+                    "upper_tail": 0.0005
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 1.3508326645550677,
+                    "null_mean": 0.002729566268817017,
+                    "null_central95": [
+                      -0.4409716265327015,
+                      0.43016762878462556
+                    ],
+                    "upper_tail": 0.0005
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 1.9348637014534852e-35,
+                    "within_stratum_randomization": 0.03138452493694622,
+                    "expected_group_square": 0.03138452493694622
+                  },
+                  "dam": {
+                    "mean_placement": 1.83964865903688e-36,
+                    "within_stratum_randomization": 0.031904563113664824,
+                    "expected_group_square": 0.031904563113664824
+                  }
+                }
+              },
+              "rank100": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 59,
+                  "movable_strata": 14,
+                  "movable_candidates": 1277,
+                  "movable_positives": 31
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.1432883139839506,
+                    "null_mean": 0.06811308096158064,
+                    "null_central95": [
+                      0.05514861294999054,
+                      0.0913281218547586
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.06820823768946521,
+                    "observed_to_expected": 2.1007479277841177
+                  },
+                  "sire": {
+                    "observed": 0.10742857793301833,
+                    "null_mean": 0.03619544158382209,
+                    "null_central95": [
+                      0.02330093126747821,
+                      0.05938927351877308
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.03627215788999137,
+                    "observed_to_expected": 2.9617366096286553
+                  },
+                  "dam": {
+                    "observed": 0.03585973605093226,
+                    "null_mean": 0.03191763937775854,
+                    "null_central95": [
+                      0.0317131816195719,
+                      0.03385405935861677
+                    ],
+                    "upper_tail": 0.0015,
+                    "exact_expected": 0.03193607979947384,
+                    "observed_to_expected": 1.1228596708204326
+                  },
+                  "rank_entry_differential": {
+                    "observed": 1.5645629613857064,
+                    "null_mean": 1.2137600075711297,
+                    "null_central95": [
+                      1.0895205118159161,
+                      1.3832313767627766
+                    ],
+                    "upper_tail": 0.0005
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 1.3508326645550677,
+                    "null_mean": 1.0297416598122857,
+                    "null_central95": [
+                      0.8029257852127659,
+                      1.2571753572774333
+                    ],
+                    "upper_tail": 0.0015
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0.006493534532735032,
+                    "within_stratum_randomization": 0.02977862335725634,
+                    "expected_group_square": 0.03627215788999137
+                  },
+                  "dam": {
+                    "mean_placement": 0.001109746062126439,
+                    "within_stratum_randomization": 0.0308263337373474,
+                    "expected_group_square": 0.03193607979947384
+                  }
+                }
+              },
+              "rank100_assessment3": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 177,
+                  "movable_strata": 19,
+                  "movable_candidates": 584,
+                  "movable_positives": 31
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.1432883139839506,
+                    "null_mean": 0.07742869335023621,
+                    "null_central95": [
+                      0.05780391983403665,
+                      0.11390154443068577
+                    ],
+                    "upper_tail": 0.003,
+                    "exact_expected": 0.07788621883672528,
+                    "observed_to_expected": 1.8397133167335966
+                  },
+                  "sire": {
+                    "observed": 0.10742857793301833,
+                    "null_mean": 0.04546868875365689,
+                    "null_central95": [
+                      0.02597632279775722,
+                      0.08205738530982357
+                    ],
+                    "upper_tail": 0.003,
+                    "exact_expected": 0.04592021993605437,
+                    "observed_to_expected": 2.3394613110001794
+                  },
+                  "dam": {
+                    "observed": 0.03585973605093226,
+                    "null_mean": 0.03196000459657932,
+                    "null_central95": [
+                      0.03175147795997225,
+                      0.03389427745705505
+                    ],
+                    "upper_tail": 0.0015,
+                    "exact_expected": 0.031965998900670915,
+                    "observed_to_expected": 1.1218087118866673
+                  },
+                  "rank_entry_differential": {
+                    "observed": 1.5645629613857064,
+                    "null_mean": 1.280070866698919,
+                    "null_central95": [
+                      1.1400156810087796,
+                      1.439155401401613
+                    ],
+                    "upper_tail": 0.0005
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 1.3508326645550677,
+                    "null_mean": 1.253452696145912,
+                    "null_central95": [
+                      1.1499734360413914,
+                      1.3771720131397533
+                    ],
+                    "upper_tail": 0.054
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0.017853316395391894,
+                    "within_stratum_randomization": 0.02806690354066248,
+                    "expected_group_square": 0.04592021993605437
+                  },
+                  "dam": {
+                    "mean_placement": 0.0024080631251869574,
+                    "within_stratum_randomization": 0.029557935775483955,
+                    "expected_group_square": 0.031965998900670915
+                  }
+                }
+              },
+              "rank50": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 113,
+                  "movable_strata": 18,
+                  "movable_candidates": 870,
+                  "movable_positives": 31
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.1432883139839506,
+                    "null_mean": 0.06959921067749687,
+                    "null_central95": [
+                      0.05590654802309326,
+                      0.09490447522216812
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.06989552698664393,
+                    "observed_to_expected": 2.0500355339095018
+                  },
+                  "sire": {
+                    "observed": 0.10742857793301833,
+                    "null_mean": 0.037655716122744425,
+                    "null_central95": [
+                      0.024019082420329126,
+                      0.06307247941690518
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.03794154410417812,
+                    "observed_to_expected": 2.8314234559891913
+                  },
+                  "dam": {
+                    "observed": 0.03585973605093226,
+                    "null_mean": 0.03194349455475245,
+                    "null_central95": [
+                      0.03170831507901627,
+                      0.033879330255392054
+                    ],
+                    "upper_tail": 0.001,
+                    "exact_expected": 0.031953982882465815,
+                    "observed_to_expected": 1.1222305583261003
+                  },
+                  "rank_entry_differential": {
+                    "observed": 1.5645629613857064,
+                    "null_mean": 1.366015006092018,
+                    "null_central95": [
+                      1.2627144300520072,
+                      1.5053856746608256
+                    ],
+                    "upper_tail": 0.0035
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 1.3508326645550677,
+                    "null_mean": 1.1131457943421244,
+                    "null_central95": [
+                      0.883139014830438,
+                      1.3308136786788418
+                    ],
+                    "upper_tail": 0.0165
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0.008854684956350993,
+                    "within_stratum_randomization": 0.029086859147827125,
+                    "expected_group_square": 0.03794154410417812
+                  },
+                  "dam": {
+                    "mean_placement": 0.0016661683493322914,
+                    "within_stratum_randomization": 0.03028781453313352,
+                    "expected_group_square": 0.031953982882465815
+                  }
+                }
+              },
+              "rank50_assessment3": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 339,
+                  "movable_strata": 23,
+                  "movable_candidates": 378,
+                  "movable_positives": 31
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.1432883139839506,
+                    "null_mean": 0.07884530366251731,
+                    "null_central95": [
+                      0.058696237469516147,
+                      0.11566909280366568
+                    ],
+                    "upper_tail": 0.004,
+                    "exact_expected": 0.07873001771160569,
+                    "observed_to_expected": 1.8199959576895697
+                  },
+                  "sire": {
+                    "observed": 0.10742857793301833,
+                    "null_mean": 0.04689426850835899,
+                    "null_central95": [
+                      0.026817168365422923,
+                      0.08383304041369836
+                    ],
+                    "upper_tail": 0.005,
+                    "exact_expected": 0.04676929012979319,
+                    "observed_to_expected": 2.296989704887218
+                  },
+                  "dam": {
+                    "observed": 0.03585973605093226,
+                    "null_mean": 0.031951035154158314,
+                    "null_central95": [
+                      0.03172334358384359,
+                      0.03387427703750431
+                    ],
+                    "upper_tail": 0.0015,
+                    "exact_expected": 0.0319607275818125,
+                    "observed_to_expected": 1.1219937330631522
+                  },
+                  "rank_entry_differential": {
+                    "observed": 1.5645629613857064,
+                    "null_mean": 1.4180858818693867,
+                    "null_central95": [
+                      1.3018130853216259,
+                      1.529505091697737
+                    ],
+                    "upper_tail": 0.003
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 1.3508326645550677,
+                    "null_mean": 1.3105978808123482,
+                    "null_central95": [
+                      1.2183598512072369,
+                      1.4192854546233937
+                    ],
+                    "upper_tail": 0.197
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0.019580728068295184,
+                    "within_stratum_randomization": 0.027188562061498004,
+                    "expected_group_square": 0.04676929012979319
+                  },
+                  "dam": {
+                    "mean_placement": 0.003273545112570904,
+                    "within_stratum_randomization": 0.028687182469241596,
+                    "expected_group_square": 0.0319607275818125
+                  }
+                }
+              }
+            }
+          }
+        },
+        "female": {
+          "coverage": {
+            "retained": {
+              "candidates": 4686,
+              "positive": 1705,
+              "child_links": 3174,
+              "mean_original_performance": 0.420947749936377,
+              "mean_original_starts": 8.393085787451984
+            },
+            "excluded": {
+              "candidates": 295,
+              "positive": 158,
+              "child_links": 286,
+              "mean_original_performance": 0.4881277138528351,
+              "mean_original_starts": 10.508474576271187
+            }
+          },
+          "entry_alignment": {
+            "status": "OBSERVED_ENTRY_ALIGNMENT",
+            "candidates": 4686,
+            "positive": 1705,
+            "original_child_links": 3174,
+            "observed_group_squares": [
+              0.004969367788141257,
+              0.004586218052433817,
+              0.00038314973570743925
+            ],
+            "nulls": {
+              "base": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 9,
+                  "movable_strata": 9,
+                  "movable_candidates": 4686,
+                  "movable_positives": 1705
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.004969367788141257,
+                    "null_mean": 0.0006761404993261663,
+                    "null_central95": [
+                      0.0005798904759079833,
+                      0.0008015743236140834
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0006765283808965376,
+                    "observed_to_expected": 7.345394411326594
+                  },
+                  "sire": {
+                    "observed": 0.004586218052433817,
+                    "null_mean": 0.000335152374082636,
+                    "null_central95": [
+                      0.00024093227041698917,
+                      0.0004604800095801107
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.000335453877268397,
+                    "observed_to_expected": 13.671679963217057
+                  },
+                  "dam": {
+                    "observed": 0.00038314973570743925,
+                    "null_mean": 0.00034098812524353036,
+                    "null_central95": [
+                      0.0003323466070901646,
+                      0.0003496157670732093
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0003410745036281407,
+                    "observed_to_expected": 1.1233608247808855
+                  },
+                  "rank_entry_differential": {
+                    "observed": 0.35536404896372725,
+                    "null_mean": -0.000498206667003044,
+                    "null_central95": [
+                      -0.03999225521148719,
+                      0.03968532449943101
+                    ],
+                    "upper_tail": 0.0005
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 0.4682656276073206,
+                    "null_mean": -0.0004331149021984299,
+                    "null_central95": [
+                      -0.04069422422949944,
+                      0.04001652434816588
+                    ],
+                    "upper_tail": 0.0005
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0,
+                    "within_stratum_randomization": 0.000335453877268397,
+                    "expected_group_square": 0.000335453877268397
+                  },
+                  "dam": {
+                    "mean_placement": 0,
+                    "within_stratum_randomization": 0.0003410745036281407,
+                    "expected_group_square": 0.0003410745036281407
+                  }
+                }
+              },
+              "rank100": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 51,
+                  "movable_strata": 51,
+                  "movable_candidates": 4686,
+                  "movable_positives": 1705
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.004969367788141257,
+                    "null_mean": 0.0008475849693932738,
+                    "null_central95": [
+                      0.0006806219523126858,
+                      0.0010602791211006333
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0008507017254490672,
+                    "observed_to_expected": 5.841492546071931
+                  },
+                  "sire": {
+                    "observed": 0.004586218052433817,
+                    "null_mean": 0.0005050001875334344,
+                    "null_central95": [
+                      0.0003401597061889015,
+                      0.0007159309263014957
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0005082181824500132,
+                    "observed_to_expected": 9.02411249893623
+                  },
+                  "dam": {
+                    "observed": 0.00038314973570743925,
+                    "null_mean": 0.00034258478185983935,
+                    "null_central95": [
+                      0.00033435523640142013,
+                      0.0003509498610952614
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.000342483542999054,
+                    "observed_to_expected": 1.1187391147390038
+                  },
+                  "rank_entry_differential": {
+                    "observed": 0.35536404896372725,
+                    "null_mean": 0.327376216585938,
+                    "null_central95": [
+                      0.3160734852141722,
+                      0.33935275960520606
+                    ],
+                    "upper_tail": 0.0005
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 0.4682656276073206,
+                    "null_mean": 0.2681753035118989,
+                    "null_central95": [
+                      0.2410178198064938,
+                      0.2953197432545012
+                    ],
+                    "upper_tail": 0.0005
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0.00019875026764596296,
+                    "within_stratum_randomization": 0.0003094679148040502,
+                    "expected_group_square": 0.0005082181824500132
+                  },
+                  "dam": {
+                    "mean_placement": 0.000027037424385003602,
+                    "within_stratum_randomization": 0.00031544611861405043,
+                    "expected_group_square": 0.000342483542999054
+                  }
+                }
+              },
+              "rank100_assessment3": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 153,
+                  "movable_strata": 152,
+                  "movable_candidates": 4656,
+                  "movable_positives": 1705
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.004969367788141257,
+                    "null_mean": 0.0012482616033433634,
+                    "null_central95": [
+                      0.000993277420980843,
+                      0.0015219950490705785
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.001250175872155444,
+                    "observed_to_expected": 3.9749349662088
+                  },
+                  "sire": {
+                    "observed": 0.004586218052433817,
+                    "null_mean": 0.0009033071002433592,
+                    "null_central95": [
+                      0.0006475717434753813,
+                      0.0011792168243089183
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0009053204809168968,
+                    "observed_to_expected": 5.065850324946759
+                  },
+                  "dam": {
+                    "observed": 0.00038314973570743925,
+                    "null_mean": 0.00034495450310000417,
+                    "null_central95": [
+                      0.00033635775066306254,
+                      0.0003535908376994307
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0003448553912385472,
+                    "observed_to_expected": 1.1110446449201739
+                  },
+                  "rank_entry_differential": {
+                    "observed": 0.35536404896372725,
+                    "null_mean": 0.3535584598051624,
+                    "null_central95": [
+                      0.3434667473388044,
+                      0.363371875666148
+                    ],
+                    "upper_tail": 0.354
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 0.4682656276073206,
+                    "null_mean": 0.4289079377782697,
+                    "null_central95": [
+                      0.4170779399011199,
+                      0.4411430730896458
+                    ],
+                    "upper_tail": 0.0005
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0.000616928637035588,
+                    "within_stratum_randomization": 0.00028839184388130884,
+                    "expected_group_square": 0.0009053204809168968
+                  },
+                  "dam": {
+                    "mean_placement": 0.00005004450360042439,
+                    "within_stratum_randomization": 0.0002948108876381228,
+                    "expected_group_square": 0.0003448553912385472
+                  }
+                }
+              },
+              "rank50": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 98,
+                  "movable_strata": 98,
+                  "movable_candidates": 4686,
+                  "movable_positives": 1705
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.004969367788141257,
+                    "null_mean": 0.0008799377344977529,
+                    "null_central95": [
+                      0.0007060404071558463,
+                      0.001087207135402125
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0008767646482676788,
+                    "observed_to_expected": 5.667846893644478
+                  },
+                  "sire": {
+                    "observed": 0.004586218052433817,
+                    "null_mean": 0.0005377300806976257,
+                    "null_central95": [
+                      0.000363467196706426,
+                      0.0007465507160665882
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0005345298095970915,
+                    "observed_to_expected": 8.579910736672922
+                  },
+                  "dam": {
+                    "observed": 0.00038314973570743925,
+                    "null_mean": 0.0003422076538001272,
+                    "null_central95": [
+                      0.00033360748326694586,
+                      0.0003507725126519639
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0003422348386705873,
+                    "observed_to_expected": 1.1195521098780767
+                  },
+                  "rank_entry_differential": {
+                    "observed": 0.35536404896372725,
+                    "null_mean": 0.34600434816051395,
+                    "null_central95": [
+                      0.3387421578093644,
+                      0.3532796906579203
+                    ],
+                    "upper_tail": 0.008
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 0.4682656276073206,
+                    "null_mean": 0.2866023516738941,
+                    "null_central95": [
+                      0.2621866110323151,
+                      0.3120049553658793
+                    ],
+                    "upper_tail": 0.0005
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0.00022911678334514374,
+                    "within_stratum_randomization": 0.00030541302625194776,
+                    "expected_group_square": 0.0005345298095970915
+                  },
+                  "dam": {
+                    "mean_placement": 0.00003097711645372878,
+                    "within_stratum_randomization": 0.00031125772221685853,
+                    "expected_group_square": 0.0003422348386705873
+                  }
+                }
+              },
+              "rank50_assessment3": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 294,
+                  "movable_strata": 285,
+                  "movable_candidates": 4543,
+                  "movable_positives": 1705
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.004969367788141257,
+                    "null_mean": 0.0012639222282030058,
+                    "null_central95": [
+                      0.00101107112648943,
+                      0.0015742477272228483
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0012678551231775526,
+                    "observed_to_expected": 3.919507597750455
+                  },
+                  "sire": {
+                    "observed": 0.004586218052433817,
+                    "null_mean": 0.0009193470120694855,
+                    "null_central95": [
+                      0.0006672395251543033,
+                      0.001227832883578484
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0009231343852313457,
+                    "observed_to_expected": 4.968093622993439
+                  },
+                  "dam": {
+                    "observed": 0.00038314973570743925,
+                    "null_mean": 0.0003445752161335203,
+                    "null_central95": [
+                      0.0003361951487008791,
+                      0.00035311110396395347
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.00034472073794620693,
+                    "observed_to_expected": 1.111478636272904
+                  },
+                  "rank_entry_differential": {
+                    "observed": 0.35536404896372725,
+                    "null_mean": 0.3554946761903493,
+                    "null_central95": [
+                      0.34933805617980573,
+                      0.3613387807486902
+                    ],
+                    "upper_tail": 0.527
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 0.4682656276073206,
+                    "null_mean": 0.43308528359438275,
+                    "null_central95": [
+                      0.4216445629927843,
+                      0.44514238228266734
+                    ],
+                    "upper_tail": 0.0005
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0.0006406482934005687,
+                    "within_stratum_randomization": 0.000282486091830777,
+                    "expected_group_square": 0.0009231343852313457
+                  },
+                  "dam": {
+                    "mean_placement": 0.00005615485278976042,
+                    "within_stratum_randomization": 0.0002885658851564465,
+                    "expected_group_square": 0.00034472073794620693
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "partial80": {
+        "male": {
+          "coverage": {
+            "retained": {
+              "candidates": 5621,
+              "positive": 31,
+              "child_links": 2626,
+              "mean_original_performance": 0.4812817090819679,
+              "mean_original_starts": 9.869951965842377
+            },
+            "excluded": {
+              "candidates": 225,
+              "positive": 6,
+              "child_links": 100,
+              "mean_original_performance": 0.5264695903586605,
+              "mean_original_starts": 9.235555555555555
+            }
+          },
+          "entry_alignment": {
+            "status": "OBSERVED_ENTRY_ALIGNMENT",
+            "candidates": 5621,
+            "positive": 31,
+            "original_child_links": 2626,
+            "observed_group_squares": [
+              0.14331256459389558,
+              0.10745785823822818,
+              0.035854706355667385
+            ],
+            "nulls": {
+              "base": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 9,
+                  "movable_strata": 6,
+                  "movable_candidates": 3939,
+                  "movable_positives": 31
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.14331256459389558,
+                    "null_mean": 0.06324209327221375,
+                    "null_central95": [
+                      0.05442082763930482,
+                      0.0756829758813582
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.06333473527659143,
+                    "observed_to_expected": 2.2627798784984265
+                  },
+                  "sire": {
+                    "observed": 0.10745785823822818,
+                    "null_mean": 0.031319599171368256,
+                    "null_central95": [
+                      0.02252635149622966,
+                      0.043698110986574404
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0314084693160841,
+                    "observed_to_expected": 3.4213019793103903
+                  },
+                  "dam": {
+                    "observed": 0.035854706355667385,
+                    "null_mean": 0.03192249410084549,
+                    "null_central95": [
+                      0.03173905248216775,
+                      0.03387647215827758
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.031926265960507336,
+                    "observed_to_expected": 1.1230472865201184
+                  },
+                  "rank_entry_differential": {
+                    "observed": 1.569440343770892,
+                    "null_mean": -0.003958014895993601,
+                    "null_central95": [
+                      -0.43378006983082495,
+                      0.4367923685278892
+                    ],
+                    "upper_tail": 0.0005
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 1.3510900872979528,
+                    "null_mean": -0.00268228093244543,
+                    "null_central95": [
+                      -0.43289291074173475,
+                      0.4419074209381838
+                    ],
+                    "upper_tail": 0.0005
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0,
+                    "within_stratum_randomization": 0.0314084693160841,
+                    "expected_group_square": 0.0314084693160841
+                  },
+                  "dam": {
+                    "mean_placement": 0,
+                    "within_stratum_randomization": 0.031926265960507336,
+                    "expected_group_square": 0.031926265960507336
+                  }
+                }
+              },
+              "rank100": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 61,
+                  "movable_strata": 14,
+                  "movable_candidates": 1286,
+                  "movable_positives": 31
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.14331256459389558,
+                    "null_mean": 0.06773092543178388,
+                    "null_central95": [
+                      0.054963807207792946,
+                      0.09123806630587612
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.06782235156250183,
+                    "observed_to_expected": 2.113058030166141
+                  },
+                  "sire": {
+                    "observed": 0.10745785823822818,
+                    "null_mean": 0.03577474786155114,
+                    "null_central95": [
+                      0.02307341896001674,
+                      0.059350785568545485
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.03586480016222891,
+                    "observed_to_expected": 2.996192861863417
+                  },
+                  "dam": {
+                    "observed": 0.035854706355667385,
+                    "null_mean": 0.031956177570232745,
+                    "null_central95": [
+                      0.03172766992747859,
+                      0.03389104318712516
+                    ],
+                    "upper_tail": 0.001,
+                    "exact_expected": 0.03195755140027291,
+                    "observed_to_expected": 1.1219478584758278
+                  },
+                  "rank_entry_differential": {
+                    "observed": 1.569440343770892,
+                    "null_mean": 1.2180847996166306,
+                    "null_central95": [
+                      1.097728443756691,
+                      1.3855656669497927
+                    ],
+                    "upper_tail": 0.0005
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 1.3510900872979528,
+                    "null_mean": 1.0297729476354045,
+                    "null_central95": [
+                      0.8101812669098596,
+                      1.238910008101734
+                    ],
+                    "upper_tail": 0.002
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0.005956963060276971,
+                    "within_stratum_randomization": 0.029907837101951943,
+                    "expected_group_square": 0.03586480016222891
+                  },
+                  "dam": {
+                    "mean_placement": 0.0010418468867348187,
+                    "within_stratum_randomization": 0.030915704513538096,
+                    "expected_group_square": 0.03195755140027291
+                  }
+                }
+              },
+              "rank100_assessment3": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 183,
+                  "movable_strata": 20,
+                  "movable_candidates": 614,
+                  "movable_positives": 31
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.14331256459389558,
+                    "null_mean": 0.0751179029691836,
+                    "null_central95": [
+                      0.058164763385526924,
+                      0.10626447133435207
+                    ],
+                    "upper_tail": 0.001,
+                    "exact_expected": 0.07541892849845629,
+                    "observed_to_expected": 1.9002201098206928
+                  },
+                  "sire": {
+                    "observed": 0.10745785823822818,
+                    "null_mean": 0.04311093859202615,
+                    "null_central95": [
+                      0.026210974898611683,
+                      0.07393291338157314
+                    ],
+                    "upper_tail": 0.001,
+                    "exact_expected": 0.043446839009907756,
+                    "observed_to_expected": 2.473318213408417
+                  },
+                  "dam": {
+                    "observed": 0.035854706355667385,
+                    "null_mean": 0.03200696437715744,
+                    "null_central95": [
+                      0.03176134492677944,
+                      0.03390851011187657
+                    ],
+                    "upper_tail": 0.002,
+                    "exact_expected": 0.03197208948854853,
+                    "observed_to_expected": 1.1214376954784109
+                  },
+                  "rank_entry_differential": {
+                    "observed": 1.569440343770892,
+                    "null_mean": 1.2821174585049475,
+                    "null_central95": [
+                      1.135327825236383,
+                      1.4337824747501744
+                    ],
+                    "upper_tail": 0.0005
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 1.3510900872979528,
+                    "null_mean": 1.2468635847879421,
+                    "null_central95": [
+                      1.1465075495623154,
+                      1.3657597575639036
+                    ],
+                    "upper_tail": 0.039
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0.015086940238823583,
+                    "within_stratum_randomization": 0.028359898771084174,
+                    "expected_group_square": 0.043446839009907756
+                  },
+                  "dam": {
+                    "mean_placement": 0.0022007320866668607,
+                    "within_stratum_randomization": 0.02977135740188167,
+                    "expected_group_square": 0.03197208948854853
+                  }
+                }
+              },
+              "rank50": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 117,
+                  "movable_strata": 18,
+                  "movable_candidates": 872,
+                  "movable_positives": 31
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.14331256459389558,
+                    "null_mean": 0.0701950932117842,
+                    "null_central95": [
+                      0.05613592130357714,
+                      0.09481747928647292
+                    ],
+                    "upper_tail": 0.0015,
+                    "exact_expected": 0.0700105583663978,
+                    "observed_to_expected": 2.0470135924909254
+                  },
+                  "sire": {
+                    "observed": 0.10745785823822818,
+                    "null_mean": 0.03823742270951589,
+                    "null_central95": [
+                      0.02422053181605007,
+                      0.06243197150685208
+                    ],
+                    "upper_tail": 0.0015,
+                    "exact_expected": 0.0380439665942121,
+                    "observed_to_expected": 2.824570302681753
+                  },
+                  "dam": {
+                    "observed": 0.035854706355667385,
+                    "null_mean": 0.031957670502268325,
+                    "null_central95": [
+                      0.03172882544481338,
+                      0.033888092646275604
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.03196659177218571,
+                    "observed_to_expected": 1.1216305639084347
+                  },
+                  "rank_entry_differential": {
+                    "observed": 1.569440343770892,
+                    "null_mean": 1.3776343931602404,
+                    "null_central95": [
+                      1.2799419187442793,
+                      1.5066333697120955
+                    ],
+                    "upper_tail": 0.0015
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 1.3510900872979528,
+                    "null_mean": 1.1340668691744462,
+                    "null_central95": [
+                      0.9172079763902651,
+                      1.338382447993539
+                    ],
+                    "upper_tail": 0.017
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0.008937434463278415,
+                    "within_stratum_randomization": 0.029106532130933685,
+                    "expected_group_square": 0.0380439665942121
+                  },
+                  "dam": {
+                    "mean_placement": 0.0016912392071506345,
+                    "within_stratum_randomization": 0.03027535256503507,
+                    "expected_group_square": 0.03196659177218571
+                  }
+                }
+              },
+              "rank50_assessment3": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 351,
+                  "movable_strata": 23,
+                  "movable_candidates": 378,
+                  "movable_positives": 31
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.14331256459389558,
+                    "null_mean": 0.07793457576104916,
+                    "null_central95": [
+                      0.05860097836924724,
+                      0.11435421193045231
+                    ],
+                    "upper_tail": 0.003,
+                    "exact_expected": 0.07880947626013692,
+                    "observed_to_expected": 1.8184686841572801
+                  },
+                  "sire": {
+                    "observed": 0.10745785823822818,
+                    "null_mean": 0.04593400736279439,
+                    "null_central95": [
+                      0.026668349333149318,
+                      0.08216719031344971
+                    ],
+                    "upper_tail": 0.0035,
+                    "exact_expected": 0.04680037468237422,
+                    "observed_to_expected": 2.2960896994420548
+                  },
+                  "dam": {
+                    "observed": 0.035854706355667385,
+                    "null_mean": 0.03200056839825477,
+                    "null_central95": [
+                      0.03174354100865382,
+                      0.03391754170974942
+                    ],
+                    "upper_tail": 0.002,
+                    "exact_expected": 0.0320091015777627,
+                    "observed_to_expected": 1.1201409782952576
+                  },
+                  "rank_entry_differential": {
+                    "observed": 1.569440343770892,
+                    "null_mean": 1.430233631587163,
+                    "null_central95": [
+                      1.3082578224344024,
+                      1.5379926690781187
+                    ],
+                    "upper_tail": 0.0045
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 1.3510900872979528,
+                    "null_mean": 1.3245648629370355,
+                    "null_central95": [
+                      1.2249729295042031,
+                      1.4330193735508188
+                    ],
+                    "upper_tail": 0.2795
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0.019671679633523634,
+                    "within_stratum_randomization": 0.02712869504885058,
+                    "expected_group_square": 0.04680037468237422
+                  },
+                  "dam": {
+                    "mean_placement": 0.0033214090189493733,
+                    "within_stratum_randomization": 0.028687692558813326,
+                    "expected_group_square": 0.0320091015777627
+                  }
+                }
+              }
+            }
+          }
+        },
+        "female": {
+          "coverage": {
+            "retained": {
+              "candidates": 4833,
+              "positive": 1765,
+              "child_links": 3270,
+              "mean_original_performance": 0.4236492133741273,
+              "mean_original_starts": 8.541899441340782
+            },
+            "excluded": {
+              "candidates": 148,
+              "positive": 98,
+              "child_links": 190,
+              "mean_original_performance": 0.4666363753465652,
+              "mean_original_starts": 7.75
+            }
+          },
+          "entry_alignment": {
+            "status": "OBSERVED_ENTRY_ALIGNMENT",
+            "candidates": 4833,
+            "positive": 1765,
+            "original_child_links": 3270,
+            "observed_group_squares": [
+              0.004874421113671411,
+              0.004504294774196723,
+              0.0003701263394746882
+            ],
+            "nulls": {
+              "base": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 9,
+                  "movable_strata": 9,
+                  "movable_candidates": 4833,
+                  "movable_positives": 1765
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.004874421113671411,
+                    "null_mean": 0.0006534534369282677,
+                    "null_central95": [
+                      0.0005573845035883699,
+                      0.0007689565607174752
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0006538706227880147,
+                    "observed_to_expected": 7.454718018814712
+                  },
+                  "sire": {
+                    "observed": 0.004504294774196723,
+                    "null_mean": 0.0003238509123156668,
+                    "null_central95": [
+                      0.00022749403744772132,
+                      0.00044010841550703355
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.00032422302740589066,
+                    "observed_to_expected": 13.892581320443517
+                  },
+                  "dam": {
+                    "observed": 0.0003701263394746882,
+                    "null_mean": 0.00032960252461260083,
+                    "null_central95": [
+                      0.00032106153843633353,
+                      0.00033798822633419217
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.00032964759538212405,
+                    "observed_to_expected": 1.1227939917039031
+                  },
+                  "rank_entry_differential": {
+                    "observed": 0.35391328038771136,
+                    "null_mean": -0.0003001852662523781,
+                    "null_central95": [
+                      -0.04261809062225634,
+                      0.04099218322075193
+                    ],
+                    "upper_tail": 0.0005
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 0.4643108670164594,
+                    "null_mean": -0.000336678004096458,
+                    "null_central95": [
+                      -0.04083069409269352,
+                      0.039873583377709895
+                    ],
+                    "upper_tail": 0.0005
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 1.2953947746061608e-35,
+                    "within_stratum_randomization": 0.00032422302740589066,
+                    "expected_group_square": 0.00032422302740589066
+                  },
+                  "dam": {
+                    "mean_placement": 7.846424791738769e-37,
+                    "within_stratum_randomization": 0.00032964759538212405,
+                    "expected_group_square": 0.00032964759538212405
+                  }
+                }
+              },
+              "rank100": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 53,
+                  "movable_strata": 53,
+                  "movable_candidates": 4833,
+                  "movable_positives": 1765
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.004874421113671411,
+                    "null_mean": 0.0008284682261167708,
+                    "null_central95": [
+                      0.0006679481444680263,
+                      0.0010274818628540675
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.000831458183227187,
+                    "observed_to_expected": 5.8624970106759156
+                  },
+                  "sire": {
+                    "observed": 0.004504294774196723,
+                    "null_mean": 0.0004977590615825231,
+                    "null_central95": [
+                      0.00033721496563993055,
+                      0.0006959939082795133
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0005004940859684115,
+                    "observed_to_expected": 8.9996963010688
+                  },
+                  "dam": {
+                    "observed": 0.0003701263394746882,
+                    "null_mean": 0.00033070916453424766,
+                    "null_central95": [
+                      0.0003226571191685015,
+                      0.00033907797259926715
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.00033096409725877547,
+                    "observed_to_expected": 1.1183277658823894
+                  },
+                  "rank_entry_differential": {
+                    "observed": 0.35391328038771136,
+                    "null_mean": 0.32706101205401783,
+                    "null_central95": [
+                      0.31567486174151393,
+                      0.3382527678262
+                    ],
+                    "upper_tail": 0.0005
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 0.4643108670164594,
+                    "null_mean": 0.2680623728375154,
+                    "null_central95": [
+                      0.24205606414293296,
+                      0.29282748697511607
+                    ],
+                    "upper_tail": 0.0005
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0.0002016624620693934,
+                    "within_stratum_randomization": 0.0002988316238990181,
+                    "expected_group_square": 0.0005004940859684115
+                  },
+                  "dam": {
+                    "mean_placement": 0.00002643506141093319,
+                    "within_stratum_randomization": 0.00030452903584784227,
+                    "expected_group_square": 0.00033096409725877547
+                  }
+                }
+              },
+              "rank100_assessment3": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 159,
+                  "movable_strata": 158,
+                  "movable_candidates": 4803,
+                  "movable_positives": 1765
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.004874421113671411,
+                    "null_mean": 0.0011908878274548365,
+                    "null_central95": [
+                      0.0009504934322483313,
+                      0.001486290866931328
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.00119775101857732,
+                    "observed_to_expected": 4.069644724210891
+                  },
+                  "sire": {
+                    "observed": 0.004504294774196723,
+                    "null_mean": 0.0008578332434291593,
+                    "null_central95": [
+                      0.0006166855647287348,
+                      0.0011509658098876286
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0008645448627193209,
+                    "observed_to_expected": 5.210018552454306
+                  },
+                  "dam": {
+                    "observed": 0.0003701263394746882,
+                    "null_mean": 0.0003330545840256772,
+                    "null_central95": [
+                      0.00032496921922059094,
+                      0.0003417936779807854
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0003332061558579991,
+                    "observed_to_expected": 1.1108028257209726
+                  },
+                  "rank_entry_differential": {
+                    "observed": 0.35391328038771136,
+                    "null_mean": 0.3527059074532471,
+                    "null_central95": [
+                      0.3434738638104942,
+                      0.36229891871936076
+                    ],
+                    "upper_tail": 0.397
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 0.4643108670164594,
+                    "null_mean": 0.4284953305587716,
+                    "null_central95": [
+                      0.4168289463414818,
+                      0.4408072351705299
+                    ],
+                    "upper_tail": 0.0005
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0.0005857778083546916,
+                    "within_stratum_randomization": 0.0002787670543646293,
+                    "expected_group_square": 0.0008645448627193209
+                  },
+                  "dam": {
+                    "mean_placement": 0.00004829126490396998,
+                    "within_stratum_randomization": 0.00028491489095402913,
+                    "expected_group_square": 0.0003332061558579991
+                  }
+                }
+              },
+              "rank50": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 100,
+                  "movable_strata": 100,
+                  "movable_candidates": 4833,
+                  "movable_positives": 1765
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.004874421113671411,
+                    "null_mean": 0.0008614989602988241,
+                    "null_central95": [
+                      0.0006837576255373977,
+                      0.0010802813852531226
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0008636795559652464,
+                    "observed_to_expected": 5.643784294770956
+                  },
+                  "sire": {
+                    "observed": 0.004504294774196723,
+                    "null_mean": 0.000530649336986217,
+                    "null_central95": [
+                      0.0003527007115413685,
+                      0.0007505363097968467
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0005328378686368027,
+                    "observed_to_expected": 8.453405884458594
+                  },
+                  "dam": {
+                    "observed": 0.0003701263394746882,
+                    "null_mean": 0.0003308496233126072,
+                    "null_central95": [
+                      0.0003227458455021254,
+                      0.00033874716356667244
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.00033084168732844374,
+                    "observed_to_expected": 1.1187415421057398
+                  },
+                  "rank_entry_differential": {
+                    "observed": 0.35391328038771136,
+                    "null_mean": 0.3454380532040741,
+                    "null_central95": [
+                      0.3384007220210901,
+                      0.35234486754980565
+                    ],
+                    "upper_tail": 0.0125
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 0.4643108670164594,
+                    "null_mean": 0.28549597289933604,
+                    "null_central95": [
+                      0.2607545364167839,
+                      0.30941294989423695
+                    ],
+                    "upper_tail": 0.0005
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0.00023839524262810838,
+                    "within_stratum_randomization": 0.0002944426260086942,
+                    "expected_group_square": 0.0005328378686368027
+                  },
+                  "dam": {
+                    "mean_placement": 0.00003078240593549415,
+                    "within_stratum_randomization": 0.00030005928139294956,
+                    "expected_group_square": 0.00033084168732844374
+                  }
+                }
+              },
+              "rank50_assessment3": {
+                "status": "CONDITIONAL_ENTRY_NULL",
+                "support": {
+                  "strata": 300,
+                  "movable_strata": 291,
+                  "movable_candidates": 4689,
+                  "movable_positives": 1765
+                },
+                "metrics": {
+                  "combined": {
+                    "observed": 0.004874421113671411,
+                    "null_mean": 0.001232385147307617,
+                    "null_central95": [
+                      0.0009829749361025516,
+                      0.0015151126911069816
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0012269808075421442,
+                    "observed_to_expected": 3.9726954844841655
+                  },
+                  "sire": {
+                    "observed": 0.004504294774196723,
+                    "null_mean": 0.0008990071109739868,
+                    "null_central95": [
+                      0.000649022191776119,
+                      0.0011815174383943698
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.0008936069037653663,
+                    "observed_to_expected": 5.040577411854254
+                  },
+                  "dam": {
+                    "observed": 0.0003701263394746882,
+                    "null_mean": 0.00033337803633363023,
+                    "null_central95": [
+                      0.0003250347939602298,
+                      0.0003417732087563491
+                    ],
+                    "upper_tail": 0.0005,
+                    "exact_expected": 0.000333373903776778,
+                    "observed_to_expected": 1.1102438891633193
+                  },
+                  "rank_entry_differential": {
+                    "observed": 0.35391328038771136,
+                    "null_mean": 0.35457881406374353,
+                    "null_central95": [
+                      0.34840195227012144,
+                      0.36073466770880425
+                    ],
+                    "upper_tail": 0.589
+                  },
+                  "assessment_entry_differential": {
+                    "observed": 0.4643108670164594,
+                    "null_mean": 0.42991766665354064,
+                    "null_central95": [
+                      0.41853131062167276,
+                      0.44138266460330017
+                    ],
+                    "upper_tail": 0.0005
+                  }
+                },
+                "analytic_group_components": {
+                  "sire": {
+                    "mean_placement": 0.0006218482694787421,
+                    "within_stratum_randomization": 0.00027175863428662424,
+                    "expected_group_square": 0.0008936069037653663
+                  },
+                  "dam": {
+                    "mean_placement": 0.00005569769862011973,
+                    "within_stratum_randomization": 0.0002776762051566583,
+                    "expected_group_square": 0.000333373903776778
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "limits": [
+      "Binary observed offspring entry is not actual breeding participation.",
+      "Source parent-group alignment, not genetic drift or effective population size.",
+      "Continuous score balance remains approximate; conditional diagnostics not causal. Same source, unadjusted exploratory tests."
+    ]
+  }
+}
