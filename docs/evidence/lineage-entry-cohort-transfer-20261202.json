@@ -1,0 +1,1559 @@
+{
+  "source_commit": "2b3d43e81e3f9377c1b44455e9248e13034875c9",
+  "run_id": 46816878411,
+  "job_id": 143240607738,
+  "artifact_id": 15574265400,
+  "artifact_digest": "sha256:04ac9c1b41b0008748abd3cb1289601a4aceb4d62e46d6b31640ed347ee5aef4",
+  "verification": "Successful job output and artifact metadata/upload-log digest agree; ZIP bytes not independently extracted.",
+  "result": {
+    "status": "HELDOUT_COHORT_LINEAGE_TRANSFER",
+    "source_sha256": "c72d280ce82b583686caca6773fd1a7589917f9b10b96a25f8d4e96f9b7a4a8f",
+    "second_csv_sha256": "f3f585bf3ed7822e6a0a8d7d4bc6cb41c08c1026c17b210aaaba12e810c03f4e",
+    "PR143_145_149_150_151_parity": true,
+    "source_group_audit": {
+      "sire": {
+        "candidate_missing_or_conflicting": 0,
+        "relevant_parent_ids": 432,
+        "parent_id_name_conflicts": 0,
+        "candidate_parent_overlap": 0
+      },
+      "dam": {
+        "candidate_missing_or_conflicting": 0,
+        "relevant_parent_ids": 7308,
+        "parent_id_name_conflicts": 0,
+        "candidate_parent_overlap": 0
+      },
+      "cross_role_id_overlap": 0
+    },
+    "join_audit": {
+      "old_candidate_starts": 99987,
+      "old_candidate_horses": 10827,
+      "old_complete_event_keys": 99987,
+      "old_ambiguous_key_rows": 0,
+      "event_runner_matches": 99596,
+      "comparable_sex_rows": 99596,
+      "sex_disagreement_rows": 0,
+      "identity_context_matches": 96515,
+      "rank_disagreement_rows": 0,
+      "rank_agree_matches": 96515,
+      "quote_matched_rows": 96515
+    },
+    "all_candidates": {
+      "male": {
+        "candidates": 5846,
+        "positive": 37,
+        "folds": {
+          "2008": {
+            "train": {
+              "train_candidates": 3901,
+              "train_positive": 24,
+              "gradient_max": 0.0000035136105112076876,
+              "iterations": 40,
+              "solver": "L-BFGS-B"
+            },
+            "test_candidates": 1945,
+            "test_positive": 13,
+            "roles": {
+              "sire": {
+                "support": {
+                  "train_supported_groups": 80,
+                  "test_candidates": 1477,
+                  "test_positive": 11,
+                  "test_groups": 66,
+                  "all_test_candidates": 1945,
+                  "all_test_positive": 13
+                },
+                "penalties": {
+                  "2": {
+                    "candidates": 1477,
+                    "positive": 11,
+                    "observed_rate": 0.007447528774542992,
+                    "base_log_loss": 0.03217558656927985,
+                    "group_log_loss": 0.03137764465515648,
+                    "log_loss_gain": 0.0007979419141233609,
+                    "base_brier": 0.0069956082334362915,
+                    "group_brier": 0.006880424122862664,
+                    "brier_gain": 0.00011518411057362697,
+                    "base_mean_probability": 0.007272291799648175,
+                    "group_mean_probability": 0.008409966970774193
+                  },
+                  "10": {
+                    "candidates": 1477,
+                    "positive": 11,
+                    "observed_rate": 0.007447528774542992,
+                    "base_log_loss": 0.03217558656927985,
+                    "group_log_loss": 0.03171479634132102,
+                    "log_loss_gain": 0.0004607902279588256,
+                    "base_brier": 0.0069956082334362915,
+                    "group_brier": 0.006963560506174439,
+                    "brier_gain": 0.000032047727261852824,
+                    "base_mean_probability": 0.007272291799648175,
+                    "group_mean_probability": 0.007582917340832529
+                  }
+                },
+                "status": "OBSERVED_HELDOUT_COHORT"
+              },
+              "dam": {
+                "support": {
+                  "train_supported_groups": 367,
+                  "test_candidates": 86,
+                  "test_positive": 0,
+                  "test_groups": 86,
+                  "all_test_candidates": 1945,
+                  "all_test_positive": 13
+                },
+                "penalties": {},
+                "status": "HOLD_FOLD_SUPPORT"
+              }
+            }
+          },
+          "2009": {
+            "train": {
+              "train_candidates": 3818,
+              "train_positive": 22,
+              "gradient_max": 8.963558702033275e-7,
+              "iterations": 35,
+              "solver": "L-BFGS-B"
+            },
+            "test_candidates": 2028,
+            "test_positive": 15,
+            "roles": {
+              "sire": {
+                "support": {
+                  "train_supported_groups": 71,
+                  "test_candidates": 1420,
+                  "test_positive": 12,
+                  "test_groups": 71,
+                  "all_test_candidates": 2028,
+                  "all_test_positive": 15
+                },
+                "penalties": {
+                  "2": {
+                    "candidates": 1420,
+                    "positive": 12,
+                    "observed_rate": 0.008450704225352112,
+                    "base_log_loss": 0.0345485530443345,
+                    "group_log_loss": 0.033008038048787235,
+                    "log_loss_gain": 0.0015405149955472616,
+                    "base_brier": 0.007689743841386702,
+                    "group_brier": 0.007473074923871434,
+                    "brier_gain": 0.0002166689175152684,
+                    "base_mean_probability": 0.006095375606543034,
+                    "group_mean_probability": 0.0068804634215900665
+                  },
+                  "10": {
+                    "candidates": 1420,
+                    "positive": 12,
+                    "observed_rate": 0.008450704225352112,
+                    "base_log_loss": 0.0345485530443345,
+                    "group_log_loss": 0.033884771309559934,
+                    "log_loss_gain": 0.0006637817347745573,
+                    "base_brier": 0.007689743841386702,
+                    "group_brier": 0.0076164242134444705,
+                    "brier_gain": 0.00007331962794223373,
+                    "base_mean_probability": 0.006095375606543034,
+                    "group_mean_probability": 0.006333824627357881
+                  }
+                },
+                "status": "OBSERVED_HELDOUT_COHORT"
+              },
+              "dam": {
+                "support": {
+                  "train_supported_groups": 336,
+                  "test_candidates": 86,
+                  "test_positive": 1,
+                  "test_groups": 86,
+                  "all_test_candidates": 2028,
+                  "all_test_positive": 15
+                },
+                "penalties": {},
+                "status": "HOLD_FOLD_SUPPORT"
+              }
+            }
+          },
+          "2010": {
+            "train": {
+              "train_candidates": 3973,
+              "train_positive": 28,
+              "gradient_max": 0.00000408326940171122,
+              "iterations": 38,
+              "solver": "L-BFGS-B"
+            },
+            "test_candidates": 1873,
+            "test_positive": 9,
+            "roles": {
+              "sire": {
+                "support": {
+                  "train_supported_groups": 81,
+                  "test_candidates": 1248,
+                  "test_positive": 4,
+                  "test_groups": 76,
+                  "all_test_candidates": 1873,
+                  "all_test_positive": 9
+                },
+                "penalties": {},
+                "status": "HOLD_FOLD_SUPPORT"
+              },
+              "dam": {
+                "support": {
+                  "train_supported_groups": 406,
+                  "test_candidates": 86,
+                  "test_positive": 1,
+                  "test_groups": 86,
+                  "all_test_candidates": 1873,
+                  "all_test_positive": 9
+                },
+                "penalties": {},
+                "status": "HOLD_FOLD_SUPPORT"
+              }
+            }
+          }
+        },
+        "pooled": {
+          "sire/2": {
+            "status": "HOLD_ALL_FOLDS",
+            "supported_folds": 2
+          },
+          "sire/10": {
+            "status": "HOLD_ALL_FOLDS",
+            "supported_folds": 2
+          },
+          "dam/2": {
+            "status": "HOLD_ALL_FOLDS",
+            "supported_folds": 0
+          },
+          "dam/10": {
+            "status": "HOLD_ALL_FOLDS",
+            "supported_folds": 0
+          }
+        }
+      },
+      "female": {
+        "candidates": 4981,
+        "positive": 1863,
+        "folds": {
+          "2008": {
+            "train": {
+              "train_candidates": 3325,
+              "train_positive": 1265,
+              "gradient_max": 0.0000846925588851577,
+              "iterations": 65,
+              "solver": "L-BFGS-B"
+            },
+            "test_candidates": 1656,
+            "test_positive": 598,
+            "roles": {
+              "sire": {
+                "support": {
+                  "train_supported_groups": 71,
+                  "test_candidates": 1232,
+                  "test_positive": 473,
+                  "test_groups": 57,
+                  "all_test_candidates": 1656,
+                  "all_test_positive": 598
+                },
+                "penalties": {
+                  "2": {
+                    "candidates": 1232,
+                    "positive": 473,
+                    "observed_rate": 0.38392857142857145,
+                    "base_log_loss": 0.5948702903856894,
+                    "group_log_loss": 0.5562026121503555,
+                    "log_loss_gain": 0.038667678235333916,
+                    "base_brier": 0.2035349792924406,
+                    "group_brier": 0.18721504869676947,
+                    "brier_gain": 0.016319930595671106,
+                    "base_mean_probability": 0.3801002836587682,
+                    "group_mean_probability": 0.3878342050532605
+                  },
+                  "10": {
+                    "candidates": 1232,
+                    "positive": 473,
+                    "observed_rate": 0.38392857142857145,
+                    "base_log_loss": 0.5948702903856894,
+                    "group_log_loss": 0.5629990506239798,
+                    "log_loss_gain": 0.03187123976170956,
+                    "base_brier": 0.2035349792924406,
+                    "group_brier": 0.18995836833257676,
+                    "brier_gain": 0.013576610959863856,
+                    "base_mean_probability": 0.3801002836587682,
+                    "group_mean_probability": 0.39473030970300693
+                  }
+                },
+                "status": "OBSERVED_HELDOUT_COHORT"
+              },
+              "dam": {
+                "support": {
+                  "train_supported_groups": 328,
+                  "test_candidates": 81,
+                  "test_positive": 41,
+                  "test_groups": 81,
+                  "all_test_candidates": 1656,
+                  "all_test_positive": 598
+                },
+                "penalties": {},
+                "status": "HOLD_FOLD_SUPPORT"
+              }
+            }
+          },
+          "2009": {
+            "train": {
+              "train_candidates": 3302,
+              "train_positive": 1225,
+              "gradient_max": 8.002754015024038e-11,
+              "iterations": 51,
+              "solver": "damped_newton"
+            },
+            "test_candidates": 1679,
+            "test_positive": 638,
+            "roles": {
+              "sire": {
+                "support": {
+                  "train_supported_groups": 65,
+                  "test_candidates": 1181,
+                  "test_positive": 459,
+                  "test_groups": 65,
+                  "all_test_candidates": 1679,
+                  "all_test_positive": 638
+                },
+                "penalties": {
+                  "2": {
+                    "candidates": 1181,
+                    "positive": 459,
+                    "observed_rate": 0.388653683319221,
+                    "base_log_loss": 0.5828397539945089,
+                    "group_log_loss": 0.5315989739087218,
+                    "log_loss_gain": 0.05124078008578715,
+                    "base_brier": 0.19750906425217168,
+                    "group_brier": 0.175858608592219,
+                    "brier_gain": 0.021650455659952696,
+                    "base_mean_probability": 0.3858392040479755,
+                    "group_mean_probability": 0.4038056682958883
+                  },
+                  "10": {
+                    "candidates": 1181,
+                    "positive": 459,
+                    "observed_rate": 0.388653683319221,
+                    "base_log_loss": 0.5828397539945089,
+                    "group_log_loss": 0.543181449890438,
+                    "log_loss_gain": 0.039658304104070806,
+                    "base_brier": 0.19750906425217168,
+                    "group_brier": 0.18066363566475224,
+                    "brier_gain": 0.01684542858741942,
+                    "base_mean_probability": 0.3858392040479755,
+                    "group_mean_probability": 0.4066432136714969
+                  }
+                },
+                "status": "OBSERVED_HELDOUT_COHORT"
+              },
+              "dam": {
+                "support": {
+                  "train_supported_groups": 307,
+                  "test_candidates": 81,
+                  "test_positive": 36,
+                  "test_groups": 81,
+                  "all_test_candidates": 1679,
+                  "all_test_positive": 638
+                },
+                "penalties": {},
+                "status": "HOLD_FOLD_SUPPORT"
+              }
+            }
+          },
+          "2010": {
+            "train": {
+              "train_candidates": 3335,
+              "train_positive": 1236,
+              "gradient_max": 0.0000269361087693043,
+              "iterations": 56,
+              "solver": "L-BFGS-B"
+            },
+            "test_candidates": 1646,
+            "test_positive": 627,
+            "roles": {
+              "sire": {
+                "support": {
+                  "train_supported_groups": 66,
+                  "test_candidates": 1092,
+                  "test_positive": 430,
+                  "test_groups": 64,
+                  "all_test_candidates": 1646,
+                  "all_test_positive": 627
+                },
+                "penalties": {
+                  "2": {
+                    "candidates": 1092,
+                    "positive": 430,
+                    "observed_rate": 0.39377289377289376,
+                    "base_log_loss": 0.6177798787266796,
+                    "group_log_loss": 0.5788260510439861,
+                    "log_loss_gain": 0.03895382768269344,
+                    "base_brier": 0.21391112945005816,
+                    "group_brier": 0.19618386953146263,
+                    "brier_gain": 0.017727259918595535,
+                    "base_mean_probability": 0.37719590467118114,
+                    "group_mean_probability": 0.40167490079335555
+                  },
+                  "10": {
+                    "candidates": 1092,
+                    "positive": 430,
+                    "observed_rate": 0.39377289377289376,
+                    "base_log_loss": 0.6177798787266796,
+                    "group_log_loss": 0.5833327181945821,
+                    "log_loss_gain": 0.03444716053209757,
+                    "base_brier": 0.21391112945005816,
+                    "group_brier": 0.1987302814638213,
+                    "brier_gain": 0.01518084798623687,
+                    "base_mean_probability": 0.37719590467118114,
+                    "group_mean_probability": 0.40315643558293507
+                  }
+                },
+                "status": "OBSERVED_HELDOUT_COHORT"
+              },
+              "dam": {
+                "support": {
+                  "train_supported_groups": 338,
+                  "test_candidates": 81,
+                  "test_positive": 38,
+                  "test_groups": 81,
+                  "all_test_candidates": 1646,
+                  "all_test_positive": 627
+                },
+                "penalties": {},
+                "status": "HOLD_FOLD_SUPPORT"
+              }
+            }
+          }
+        },
+        "pooled": {
+          "sire/2": {
+            "status": "OBSERVED_HELDOUT_COHORT",
+            "metrics": {
+              "candidates": 3505,
+              "positive": 1362,
+              "observed_rate": 0.3885877318116976,
+              "base_log_loss": 0.5979542296126158,
+              "group_log_loss": 0.5549609284152557,
+              "log_loss_gain": 0.042993301197360126,
+              "base_brier": 0.20473730463040374,
+              "group_brier": 0.1861828080656741,
+              "brier_gain": 0.0185544965647296,
+              "base_mean_probability": 0.381129123352123,
+              "group_mean_probability": 0.3975278820397733
+            },
+            "sire_cluster": {
+              "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+              "clusters": 69,
+              "log_loss_gain_95": [
+                0.01981199432645939,
+                0.06931468712335401
+              ],
+              "brier_gain_95": [
+                0.008022884132317533,
+                0.031263580481701185
+              ]
+            },
+            "dam_cluster": {
+              "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+              "clusters": 2968,
+              "log_loss_gain_95": [
+                0.03378496982717897,
+                0.052228327909514385
+              ],
+              "brier_gain_95": [
+                0.014714400879219018,
+                0.02236975963822864
+              ]
+            }
+          },
+          "sire/10": {
+            "status": "OBSERVED_HELDOUT_COHORT",
+            "metrics": {
+              "candidates": 3505,
+              "positive": 1362,
+              "observed_rate": 0.3885877318116976,
+              "base_log_loss": 0.5979542296126158,
+              "group_log_loss": 0.5626566193888257,
+              "log_loss_gain": 0.03529761022379011,
+              "base_brier": 0.20473730463040374,
+              "group_brier": 0.1895594667230527,
+              "brier_gain": 0.015177837907351003,
+              "base_mean_probability": 0.381129123352123,
+              "group_mean_probability": 0.40136953054399643
+            },
+            "sire_cluster": {
+              "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+              "clusters": 69,
+              "log_loss_gain_95": [
+                0.015376496727815277,
+                0.05834171781035605
+              ],
+              "brier_gain_95": [
+                0.006137416803433235,
+                0.025968865179650677
+              ]
+            },
+            "dam_cluster": {
+              "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+              "clusters": 2968,
+              "log_loss_gain_95": [
+                0.029320043836099822,
+                0.04119534187118596
+              ],
+              "brier_gain_95": [
+                0.012540498801197371,
+                0.01782712691535438
+              ]
+            }
+          },
+          "dam/2": {
+            "status": "HOLD_ALL_FOLDS",
+            "supported_folds": 0
+          },
+          "dam/10": {
+            "status": "HOLD_ALL_FOLDS",
+            "supported_folds": 0
+          }
+        }
+      }
+    },
+    "quote_coverage": {
+      "full": {
+        "male": {
+          "coverage": {
+            "retained": {
+              "candidates": 5438,
+              "positive": 31,
+              "child_links": 2626,
+              "mean_original_performance": 0.4785414832635439,
+              "mean_original_starts": 9.734461198970209
+            },
+            "excluded": {
+              "candidates": 408,
+              "positive": 6,
+              "child_links": 100,
+              "mean_original_performance": 0.542724408316883,
+              "mean_original_starts": 11.325980392156863
+            }
+          },
+          "transfer": {
+            "candidates": 5438,
+            "positive": 31,
+            "folds": {
+              "2008": {
+                "train": {
+                  "train_candidates": 3674,
+                  "train_positive": 19,
+                  "gradient_max": 0.000007754377385760236,
+                  "iterations": 47,
+                  "solver": "L-BFGS-B"
+                },
+                "test_candidates": 1764,
+                "test_positive": 12,
+                "roles": {
+                  "sire": {
+                    "support": {
+                      "train_supported_groups": 80,
+                      "test_candidates": 1382,
+                      "test_positive": 11,
+                      "test_groups": 65,
+                      "all_test_candidates": 1764,
+                      "all_test_positive": 12
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1382,
+                        "positive": 11,
+                        "observed_rate": 0.007959479015918957,
+                        "base_log_loss": 0.033430498642266895,
+                        "group_log_loss": 0.03255279020253089,
+                        "log_loss_gain": 0.0008777084397360055,
+                        "base_brier": 0.007340065177198265,
+                        "group_brier": 0.007174722504422369,
+                        "brier_gain": 0.00016534267277589716,
+                        "base_mean_probability": 0.006268404535340938,
+                        "group_mean_probability": 0.007454055141448367
+                      },
+                      "10": {
+                        "candidates": 1382,
+                        "positive": 11,
+                        "observed_rate": 0.007959479015918957,
+                        "base_log_loss": 0.033430498642266895,
+                        "group_log_loss": 0.03295119447054962,
+                        "log_loss_gain": 0.00047930417171727945,
+                        "base_brier": 0.007340065177198265,
+                        "group_brier": 0.007296760848420121,
+                        "brier_gain": 0.00004330432877814397,
+                        "base_mean_probability": 0.006268404535340938,
+                        "group_mean_probability": 0.0065997572112894
+                      }
+                    },
+                    "status": "OBSERVED_HELDOUT_COHORT"
+                  },
+                  "dam": {
+                    "support": {
+                      "train_supported_groups": 347,
+                      "test_candidates": 71,
+                      "test_positive": 0,
+                      "test_groups": 71,
+                      "all_test_candidates": 1764,
+                      "all_test_positive": 12
+                    },
+                    "penalties": {},
+                    "status": "HOLD_FOLD_SUPPORT"
+                  }
+                }
+              },
+              "2009": {
+                "train": {
+                  "train_candidates": 3526,
+                  "train_positive": 18,
+                  "gradient_max": 0.0000010395496175541474,
+                  "iterations": 40,
+                  "solver": "L-BFGS-B"
+                },
+                "test_candidates": 1912,
+                "test_positive": 13,
+                "roles": {
+                  "sire": {
+                    "support": {
+                      "train_supported_groups": 68,
+                      "test_candidates": 1365,
+                      "test_positive": 12,
+                      "test_groups": 68,
+                      "all_test_candidates": 1912,
+                      "all_test_positive": 13
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1365,
+                        "positive": 12,
+                        "observed_rate": 0.008791208791208791,
+                        "base_log_loss": 0.03685626145562152,
+                        "group_log_loss": 0.035327012578205294,
+                        "log_loss_gain": 0.0015292488774162184,
+                        "base_brier": 0.008095270650773256,
+                        "group_brier": 0.007880328657144458,
+                        "brier_gain": 0.00021494199362879653,
+                        "base_mean_probability": 0.005907489361800544,
+                        "group_mean_probability": 0.006873501090161118
+                      },
+                      "10": {
+                        "candidates": 1365,
+                        "positive": 12,
+                        "observed_rate": 0.008791208791208791,
+                        "base_log_loss": 0.03685626145562152,
+                        "group_log_loss": 0.036191419402883784,
+                        "log_loss_gain": 0.0006648420527377376,
+                        "base_brier": 0.008095270650773256,
+                        "group_brier": 0.008024874081974982,
+                        "brier_gain": 0.00007039656879827359,
+                        "base_mean_probability": 0.005907489361800544,
+                        "group_mean_probability": 0.006192158072053977
+                      }
+                    },
+                    "status": "OBSERVED_HELDOUT_COHORT"
+                  },
+                  "dam": {
+                    "support": {
+                      "train_supported_groups": 300,
+                      "test_candidates": 71,
+                      "test_positive": 1,
+                      "test_groups": 71,
+                      "all_test_candidates": 1912,
+                      "all_test_positive": 13
+                    },
+                    "penalties": {},
+                    "status": "HOLD_FOLD_SUPPORT"
+                  }
+                }
+              },
+              "2010": {
+                "train": {
+                  "train_candidates": 3676,
+                  "train_positive": 25,
+                  "gradient_max": 0.00000316423695584378,
+                  "iterations": 47,
+                  "solver": "L-BFGS-B"
+                },
+                "test_candidates": 1762,
+                "test_positive": 6,
+                "roles": {
+                  "sire": {
+                    "support": {
+                      "train_supported_groups": 76,
+                      "test_candidates": 1212,
+                      "test_positive": 4,
+                      "test_groups": 72,
+                      "all_test_candidates": 1762,
+                      "all_test_positive": 6
+                    },
+                    "penalties": {},
+                    "status": "HOLD_FOLD_SUPPORT"
+                  },
+                  "dam": {
+                    "support": {
+                      "train_supported_groups": 364,
+                      "test_candidates": 71,
+                      "test_positive": 1,
+                      "test_groups": 71,
+                      "all_test_candidates": 1762,
+                      "all_test_positive": 6
+                    },
+                    "penalties": {},
+                    "status": "HOLD_FOLD_SUPPORT"
+                  }
+                }
+              }
+            },
+            "pooled": {
+              "sire/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2
+              },
+              "sire/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2
+              },
+              "dam/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 0
+              },
+              "dam/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 0
+              }
+            }
+          }
+        },
+        "female": {
+          "coverage": {
+            "retained": {
+              "candidates": 4686,
+              "positive": 1705,
+              "child_links": 3174,
+              "mean_original_performance": 0.420947749936377,
+              "mean_original_starts": 8.393085787451984
+            },
+            "excluded": {
+              "candidates": 295,
+              "positive": 158,
+              "child_links": 286,
+              "mean_original_performance": 0.4881277138528351,
+              "mean_original_starts": 10.508474576271187
+            }
+          },
+          "transfer": {
+            "candidates": 4686,
+            "positive": 1705,
+            "folds": {
+              "2008": {
+                "train": {
+                  "train_candidates": 3154,
+                  "train_positive": 1170,
+                  "gradient_max": 3.842698381717469e-11,
+                  "iterations": 91,
+                  "solver": "damped_newton"
+                },
+                "test_candidates": 1532,
+                "test_positive": 535,
+                "roles": {
+                  "sire": {
+                    "support": {
+                      "train_supported_groups": 71,
+                      "test_candidates": 1157,
+                      "test_positive": 443,
+                      "test_groups": 57,
+                      "all_test_candidates": 1532,
+                      "all_test_positive": 535
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1157,
+                        "positive": 443,
+                        "observed_rate": 0.3828867761452031,
+                        "base_log_loss": 0.5807811825692487,
+                        "group_log_loss": 0.5573827969777426,
+                        "log_loss_gain": 0.023398385591505918,
+                        "base_brier": 0.19717737189836904,
+                        "group_brier": 0.18762540128126493,
+                        "brier_gain": 0.009551970617104095,
+                        "base_mean_probability": 0.3752351215927771,
+                        "group_mean_probability": 0.38631686268914567
+                      },
+                      "10": {
+                        "candidates": 1157,
+                        "positive": 443,
+                        "observed_rate": 0.3828867761452031,
+                        "base_log_loss": 0.5807811825692487,
+                        "group_log_loss": 0.561068084768462,
+                        "log_loss_gain": 0.019713097800786644,
+                        "base_brier": 0.19717737189836904,
+                        "group_brier": 0.18938750910982755,
+                        "brier_gain": 0.0077898627885414915,
+                        "base_mean_probability": 0.3752351215927771,
+                        "group_mean_probability": 0.3895550048481432
+                      }
+                    },
+                    "status": "OBSERVED_HELDOUT_COHORT"
+                  },
+                  "dam": {
+                    "support": {
+                      "train_supported_groups": 307,
+                      "test_candidates": 68,
+                      "test_positive": 35,
+                      "test_groups": 68,
+                      "all_test_candidates": 1532,
+                      "all_test_positive": 535
+                    },
+                    "penalties": {},
+                    "status": "HOLD_FOLD_SUPPORT"
+                  }
+                }
+              },
+              "2009": {
+                "train": {
+                  "train_candidates": 3103,
+                  "train_positive": 1121,
+                  "gradient_max": 3.076960908288129e-11,
+                  "iterations": 111,
+                  "solver": "damped_newton"
+                },
+                "test_candidates": 1583,
+                "test_positive": 584,
+                "roles": {
+                  "sire": {
+                    "support": {
+                      "train_supported_groups": 65,
+                      "test_candidates": 1144,
+                      "test_positive": 443,
+                      "test_groups": 64,
+                      "all_test_candidates": 1583,
+                      "all_test_positive": 584
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1144,
+                        "positive": 443,
+                        "observed_rate": 0.38723776223776224,
+                        "base_log_loss": 0.5573126236590372,
+                        "group_log_loss": 0.5232652702017694,
+                        "log_loss_gain": 0.03404735345726784,
+                        "base_brier": 0.1872932791561599,
+                        "group_brier": 0.17337108612075294,
+                        "brier_gain": 0.01392219303540696,
+                        "base_mean_probability": 0.37766360508240643,
+                        "group_mean_probability": 0.39552797406806345
+                      },
+                      "10": {
+                        "candidates": 1144,
+                        "positive": 443,
+                        "observed_rate": 0.38723776223776224,
+                        "base_log_loss": 0.5573126236590372,
+                        "group_log_loss": 0.5301748839499978,
+                        "log_loss_gain": 0.02713773970903944,
+                        "base_brier": 0.1872932791561599,
+                        "group_brier": 0.17608560579436455,
+                        "brier_gain": 0.011207673361795376,
+                        "base_mean_probability": 0.37766360508240643,
+                        "group_mean_probability": 0.3960956795125252
+                      }
+                    },
+                    "status": "OBSERVED_HELDOUT_COHORT"
+                  },
+                  "dam": {
+                    "support": {
+                      "train_supported_groups": 281,
+                      "test_candidates": 68,
+                      "test_positive": 27,
+                      "test_groups": 68,
+                      "all_test_candidates": 1583,
+                      "all_test_positive": 584
+                    },
+                    "penalties": {},
+                    "status": "HOLD_FOLD_SUPPORT"
+                  }
+                }
+              },
+              "2010": {
+                "train": {
+                  "train_candidates": 3115,
+                  "train_positive": 1119,
+                  "gradient_max": 0.000057525737792579745,
+                  "iterations": 123,
+                  "solver": "L-BFGS-B"
+                },
+                "test_candidates": 1571,
+                "test_positive": 586,
+                "roles": {
+                  "sire": {
+                    "support": {
+                      "train_supported_groups": 64,
+                      "test_candidates": 1076,
+                      "test_positive": 423,
+                      "test_groups": 62,
+                      "all_test_candidates": 1571,
+                      "all_test_positive": 586
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1076,
+                        "positive": 423,
+                        "observed_rate": 0.39312267657992567,
+                        "base_log_loss": 0.594333584776336,
+                        "group_log_loss": 0.5696076129135214,
+                        "log_loss_gain": 0.02472597186281467,
+                        "base_brier": 0.20359191160031817,
+                        "group_brier": 0.19188801099420266,
+                        "brier_gain": 0.011703900606115529,
+                        "base_mean_probability": 0.3777502573570127,
+                        "group_mean_probability": 0.40250937202605175
+                      },
+                      "10": {
+                        "candidates": 1076,
+                        "positive": 423,
+                        "observed_rate": 0.39312267657992567,
+                        "base_log_loss": 0.594333584776336,
+                        "group_log_loss": 0.5711002352283254,
+                        "log_loss_gain": 0.023233349548010474,
+                        "base_brier": 0.20359191160031817,
+                        "group_brier": 0.19331180323238598,
+                        "brier_gain": 0.010280108367932205,
+                        "base_mean_probability": 0.3777502573570127,
+                        "group_mean_probability": 0.4019695438781543
+                      }
+                    },
+                    "status": "OBSERVED_HELDOUT_COHORT"
+                  },
+                  "dam": {
+                    "support": {
+                      "train_supported_groups": 298,
+                      "test_candidates": 68,
+                      "test_positive": 31,
+                      "test_groups": 68,
+                      "all_test_candidates": 1571,
+                      "all_test_positive": 586
+                    },
+                    "penalties": {},
+                    "status": "HOLD_FOLD_SUPPORT"
+                  }
+                }
+              }
+            },
+            "pooled": {
+              "sire/2": {
+                "status": "OBSERVED_HELDOUT_COHORT",
+                "metrics": {
+                  "candidates": 3377,
+                  "positive": 1309,
+                  "observed_rate": 0.38762214983713356,
+                  "base_log_loss": 0.5771490692679588,
+                  "group_log_loss": 0.5497202122324611,
+                  "log_loss_gain": 0.027428857035497578,
+                  "base_brier": 0.19587285387118814,
+                  "group_brier": 0.18415475618428398,
+                  "brier_gain": 0.011718097686904148,
+                  "base_mean_probability": 0.3768591876853011,
+                  "group_mean_probability": 0.39459659365272065
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 67,
+                  "log_loss_gain_95": [
+                    0.009992686314928102,
+                    0.047096150599018734
+                  ],
+                  "brier_gain_95": [
+                    0.0039848075399577,
+                    0.020089610285489595
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2879,
+                  "log_loss_gain_95": [
+                    0.019483896000647233,
+                    0.03662312315222531
+                  ],
+                  "brier_gain_95": [
+                    0.008495577232179377,
+                    0.015235089215288402
+                  ]
+                }
+              },
+              "sire/10": {
+                "status": "OBSERVED_HELDOUT_COHORT",
+                "metrics": {
+                  "candidates": 3377,
+                  "positive": 1309,
+                  "observed_rate": 0.38762214983713356,
+                  "base_log_loss": 0.5771490692679588,
+                  "group_log_loss": 0.5537991395977454,
+                  "log_loss_gain": 0.02334992967021337,
+                  "base_brier": 0.19587285387118814,
+                  "group_brier": 0.18613170901595227,
+                  "brier_gain": 0.009741144855235851,
+                  "base_mean_probability": 0.3768591876853011,
+                  "group_mean_probability": 0.39572633319056105
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 67,
+                  "log_loss_gain_95": [
+                    0.00882076395963445,
+                    0.04005481715317734
+                  ],
+                  "brier_gain_95": [
+                    0.003408677597521694,
+                    0.016790742656057008
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2879,
+                  "log_loss_gain_95": [
+                    0.018351494067362313,
+                    0.0289800670323127
+                  ],
+                  "brier_gain_95": [
+                    0.007679965407330033,
+                    0.01210275404833087
+                  ]
+                }
+              },
+              "dam/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 0
+              },
+              "dam/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 0
+              }
+            }
+          }
+        }
+      },
+      "partial80": {
+        "male": {
+          "coverage": {
+            "retained": {
+              "candidates": 5621,
+              "positive": 31,
+              "child_links": 2626,
+              "mean_original_performance": 0.4812817090819679,
+              "mean_original_starts": 9.869951965842377
+            },
+            "excluded": {
+              "candidates": 225,
+              "positive": 6,
+              "child_links": 100,
+              "mean_original_performance": 0.5264695903586605,
+              "mean_original_starts": 9.235555555555555
+            }
+          },
+          "transfer": {
+            "candidates": 5621,
+            "positive": 31,
+            "folds": {
+              "2008": {
+                "train": {
+                  "train_candidates": 3749,
+                  "train_positive": 19,
+                  "gradient_max": 9.69244116300061e-7,
+                  "iterations": 45,
+                  "solver": "L-BFGS-B"
+                },
+                "test_candidates": 1872,
+                "test_positive": 12,
+                "roles": {
+                  "sire": {
+                    "support": {
+                      "train_supported_groups": 80,
+                      "test_candidates": 1470,
+                      "test_positive": 11,
+                      "test_groups": 65,
+                      "all_test_candidates": 1872,
+                      "all_test_positive": 12
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1470,
+                        "positive": 11,
+                        "observed_rate": 0.007482993197278911,
+                        "base_log_loss": 0.0320333242269921,
+                        "group_log_loss": 0.031220007126608433,
+                        "log_loss_gain": 0.0008133171003836714,
+                        "base_brier": 0.006938389832151759,
+                        "group_brier": 0.006781817922233506,
+                        "brier_gain": 0.00015657190991825214,
+                        "base_mean_probability": 0.006333300184301492,
+                        "group_mean_probability": 0.007468080032866905
+                      },
+                      "10": {
+                        "candidates": 1470,
+                        "positive": 11,
+                        "observed_rate": 0.007482993197278911,
+                        "base_log_loss": 0.0320333242269921,
+                        "group_log_loss": 0.031587076508391126,
+                        "log_loss_gain": 0.00044624771860098035,
+                        "base_brier": 0.006938389832151759,
+                        "group_brier": 0.0068980860686678955,
+                        "brier_gain": 0.000040303763483863415,
+                        "base_mean_probability": 0.006333300184301492,
+                        "group_mean_probability": 0.0066511868111111426
+                      }
+                    },
+                    "status": "OBSERVED_HELDOUT_COHORT"
+                  },
+                  "dam": {
+                    "support": {
+                      "train_supported_groups": 362,
+                      "test_candidates": 83,
+                      "test_positive": 0,
+                      "test_groups": 83,
+                      "all_test_candidates": 1872,
+                      "all_test_positive": 12
+                    },
+                    "penalties": {},
+                    "status": "HOLD_FOLD_SUPPORT"
+                  }
+                }
+              },
+              "2009": {
+                "train": {
+                  "train_candidates": 3664,
+                  "train_positive": 18,
+                  "gradient_max": 0.0000012312071719852713,
+                  "iterations": 47,
+                  "solver": "L-BFGS-B"
+                },
+                "test_candidates": 1957,
+                "test_positive": 13,
+                "roles": {
+                  "sire": {
+                    "support": {
+                      "train_supported_groups": 70,
+                      "test_candidates": 1408,
+                      "test_positive": 12,
+                      "test_groups": 70,
+                      "all_test_candidates": 1957,
+                      "all_test_positive": 13
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1408,
+                        "positive": 12,
+                        "observed_rate": 0.008522727272727272,
+                        "base_log_loss": 0.03595550609377986,
+                        "group_log_loss": 0.03437552058387832,
+                        "log_loss_gain": 0.0015799855099015423,
+                        "base_brier": 0.007864378793838582,
+                        "group_brier": 0.007649772121854715,
+                        "brier_gain": 0.000214606671983866,
+                        "base_mean_probability": 0.0055699733725461465,
+                        "group_mean_probability": 0.006501414575659823
+                      },
+                      "10": {
+                        "candidates": 1408,
+                        "positive": 12,
+                        "observed_rate": 0.008522727272727272,
+                        "base_log_loss": 0.03595550609377986,
+                        "group_log_loss": 0.03527875125883548,
+                        "log_loss_gain": 0.0006767548349443892,
+                        "base_brier": 0.007864378793838582,
+                        "group_brier": 0.007794724257902229,
+                        "brier_gain": 0.00006965453593635113,
+                        "base_mean_probability": 0.0055699733725461465,
+                        "group_mean_probability": 0.00584304614183285
+                      }
+                    },
+                    "status": "OBSERVED_HELDOUT_COHORT"
+                  },
+                  "dam": {
+                    "support": {
+                      "train_supported_groups": 328,
+                      "test_candidates": 83,
+                      "test_positive": 1,
+                      "test_groups": 83,
+                      "all_test_candidates": 1957,
+                      "all_test_positive": 13
+                    },
+                    "penalties": {},
+                    "status": "HOLD_FOLD_SUPPORT"
+                  }
+                }
+              },
+              "2010": {
+                "train": {
+                  "train_candidates": 3829,
+                  "train_positive": 25,
+                  "gradient_max": 0.0000014780856236544163,
+                  "iterations": 42,
+                  "solver": "L-BFGS-B"
+                },
+                "test_candidates": 1792,
+                "test_positive": 6,
+                "roles": {
+                  "sire": {
+                    "support": {
+                      "train_supported_groups": 80,
+                      "test_candidates": 1242,
+                      "test_positive": 4,
+                      "test_groups": 76,
+                      "all_test_candidates": 1792,
+                      "all_test_positive": 6
+                    },
+                    "penalties": {},
+                    "status": "HOLD_FOLD_SUPPORT"
+                  },
+                  "dam": {
+                    "support": {
+                      "train_supported_groups": 401,
+                      "test_candidates": 83,
+                      "test_positive": 1,
+                      "test_groups": 83,
+                      "all_test_candidates": 1792,
+                      "all_test_positive": 6
+                    },
+                    "penalties": {},
+                    "status": "HOLD_FOLD_SUPPORT"
+                  }
+                }
+              }
+            },
+            "pooled": {
+              "sire/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2
+              },
+              "sire/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 2
+              },
+              "dam/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 0
+              },
+              "dam/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 0
+              }
+            }
+          }
+        },
+        "female": {
+          "coverage": {
+            "retained": {
+              "candidates": 4833,
+              "positive": 1765,
+              "child_links": 3270,
+              "mean_original_performance": 0.4236492133741273,
+              "mean_original_starts": 8.541899441340782
+            },
+            "excluded": {
+              "candidates": 148,
+              "positive": 98,
+              "child_links": 190,
+              "mean_original_performance": 0.4666363753465652,
+              "mean_original_starts": 7.75
+            }
+          },
+          "transfer": {
+            "candidates": 4833,
+            "positive": 1765,
+            "folds": {
+              "2008": {
+                "train": {
+                  "train_candidates": 3227,
+                  "train_positive": 1200,
+                  "gradient_max": 0.0000888012460076304,
+                  "iterations": 84,
+                  "solver": "L-BFGS-B"
+                },
+                "test_candidates": 1606,
+                "test_positive": 565,
+                "roles": {
+                  "sire": {
+                    "support": {
+                      "train_supported_groups": 71,
+                      "test_candidates": 1222,
+                      "test_positive": 470,
+                      "test_groups": 57,
+                      "all_test_candidates": 1606,
+                      "all_test_positive": 565
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1222,
+                        "positive": 470,
+                        "observed_rate": 0.38461538461538464,
+                        "base_log_loss": 0.582427560577477,
+                        "group_log_loss": 0.5608772387935506,
+                        "log_loss_gain": 0.02155032178392656,
+                        "base_brier": 0.19790862261739564,
+                        "group_brier": 0.18937097252900334,
+                        "brier_gain": 0.008537650088392294,
+                        "base_mean_probability": 0.3801424659781921,
+                        "group_mean_probability": 0.3903231710767002
+                      },
+                      "10": {
+                        "candidates": 1222,
+                        "positive": 470,
+                        "observed_rate": 0.38461538461538464,
+                        "base_log_loss": 0.582427560577477,
+                        "group_log_loss": 0.5633617350824999,
+                        "log_loss_gain": 0.01906582549497719,
+                        "base_brier": 0.19790862261739564,
+                        "group_brier": 0.19050112227908905,
+                        "brier_gain": 0.007407500338306604,
+                        "base_mean_probability": 0.3801424659781921,
+                        "group_mean_probability": 0.39415286404193406
+                      }
+                    },
+                    "status": "OBSERVED_HELDOUT_COHORT"
+                  },
+                  "dam": {
+                    "support": {
+                      "train_supported_groups": 320,
+                      "test_candidates": 76,
+                      "test_positive": 38,
+                      "test_groups": 76,
+                      "all_test_candidates": 1606,
+                      "all_test_positive": 565
+                    },
+                    "penalties": {},
+                    "status": "HOLD_FOLD_SUPPORT"
+                  }
+                }
+              },
+              "2009": {
+                "train": {
+                  "train_candidates": 3206,
+                  "train_positive": 1162,
+                  "gradient_max": 1.3456194492000861e-11,
+                  "iterations": 100,
+                  "solver": "damped_newton"
+                },
+                "test_candidates": 1627,
+                "test_positive": 603,
+                "roles": {
+                  "sire": {
+                    "support": {
+                      "train_supported_groups": 65,
+                      "test_candidates": 1177,
+                      "test_positive": 457,
+                      "test_groups": 64,
+                      "all_test_candidates": 1627,
+                      "all_test_positive": 603
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1177,
+                        "positive": 457,
+                        "observed_rate": 0.3882752761257434,
+                        "base_log_loss": 0.5630285036218167,
+                        "group_log_loss": 0.5296208700009936,
+                        "log_loss_gain": 0.03340763362082316,
+                        "base_brier": 0.18975029109976477,
+                        "group_brier": 0.17585787234775435,
+                        "brier_gain": 0.013892418752010409,
+                        "base_mean_probability": 0.3777481786190467,
+                        "group_mean_probability": 0.3957091609588384
+                      },
+                      "10": {
+                        "candidates": 1177,
+                        "positive": 457,
+                        "observed_rate": 0.3882752761257434,
+                        "base_log_loss": 0.5630285036218167,
+                        "group_log_loss": 0.536158191416777,
+                        "log_loss_gain": 0.026870312205039663,
+                        "base_brier": 0.18975029109976477,
+                        "group_brier": 0.17852459150380395,
+                        "brier_gain": 0.01122569959596081,
+                        "base_mean_probability": 0.3777481786190467,
+                        "group_mean_probability": 0.3963333206119919
+                      }
+                    },
+                    "status": "OBSERVED_HELDOUT_COHORT"
+                  },
+                  "dam": {
+                    "support": {
+                      "train_supported_groups": 300,
+                      "test_candidates": 76,
+                      "test_positive": 32,
+                      "test_groups": 76,
+                      "all_test_candidates": 1627,
+                      "all_test_positive": 603
+                    },
+                    "penalties": {},
+                    "status": "HOLD_FOLD_SUPPORT"
+                  }
+                }
+              },
+              "2010": {
+                "train": {
+                  "train_candidates": 3233,
+                  "train_positive": 1168,
+                  "gradient_max": 0.00008110750290174495,
+                  "iterations": 98,
+                  "solver": "L-BFGS-B"
+                },
+                "test_candidates": 1600,
+                "test_positive": 597,
+                "roles": {
+                  "sire": {
+                    "support": {
+                      "train_supported_groups": 65,
+                      "test_candidates": 1089,
+                      "test_positive": 429,
+                      "test_groups": 63,
+                      "all_test_candidates": 1600,
+                      "all_test_positive": 597
+                    },
+                    "penalties": {
+                      "2": {
+                        "candidates": 1089,
+                        "positive": 429,
+                        "observed_rate": 0.3939393939393939,
+                        "base_log_loss": 0.5953987852144464,
+                        "group_log_loss": 0.5717054057819221,
+                        "log_loss_gain": 0.02369337943252441,
+                        "base_brier": 0.20410862197292481,
+                        "group_brier": 0.19274270529518522,
+                        "brier_gain": 0.011365916677739592,
+                        "base_mean_probability": 0.3774583760586283,
+                        "group_mean_probability": 0.40243839327732817
+                      },
+                      "10": {
+                        "candidates": 1089,
+                        "positive": 429,
+                        "observed_rate": 0.3939393939393939,
+                        "base_log_loss": 0.5953987852144464,
+                        "group_log_loss": 0.5725398523587477,
+                        "log_loss_gain": 0.022858932855698712,
+                        "base_brier": 0.20410862197292481,
+                        "group_brier": 0.19395259622302927,
+                        "brier_gain": 0.01015602574989558,
+                        "base_mean_probability": 0.3774583760586283,
+                        "group_mean_probability": 0.40190666175735995
+                      }
+                    },
+                    "status": "OBSERVED_HELDOUT_COHORT"
+                  },
+                  "dam": {
+                    "support": {
+                      "train_supported_groups": 330,
+                      "test_candidates": 76,
+                      "test_positive": 35,
+                      "test_groups": 76,
+                      "all_test_candidates": 1600,
+                      "all_test_positive": 597
+                    },
+                    "penalties": {},
+                    "status": "HOLD_FOLD_SUPPORT"
+                  }
+                }
+              }
+            },
+            "pooled": {
+              "sire/2": {
+                "status": "OBSERVED_HELDOUT_COHORT",
+                "metrics": {
+                  "candidates": 3488,
+                  "positive": 1356,
+                  "observed_rate": 0.38876146788990823,
+                  "base_log_loss": 0.5799312800708393,
+                  "group_log_loss": 0.5537107043272366,
+                  "log_loss_gain": 0.026220575743602693,
+                  "base_brier": 0.1970913758002855,
+                  "group_brier": 0.18586377587448558,
+                  "brier_gain": 0.011227599925799898,
+                  "base_mean_probability": 0.37849652270292866,
+                  "group_mean_probability": 0.39592316736906275
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 68,
+                  "log_loss_gain_95": [
+                    0.008517906579303222,
+                    0.04431771470149213
+                  ],
+                  "brier_gain_95": [
+                    0.0034522539700642795,
+                    0.019611241229324793
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2953,
+                  "log_loss_gain_95": [
+                    0.018453002722318663,
+                    0.03495860285992547
+                  ],
+                  "brier_gain_95": [
+                    0.0080791659172084,
+                    0.014705080356368782
+                  ]
+                }
+              },
+              "sire/10": {
+                "status": "OBSERVED_HELDOUT_COHORT",
+                "metrics": {
+                  "candidates": 3488,
+                  "positive": 1356,
+                  "observed_rate": 0.38876146788990823,
+                  "base_log_loss": 0.5799312800708393,
+                  "group_log_loss": 0.557047629239403,
+                  "log_loss_gain": 0.02288365083143627,
+                  "base_brier": 0.1970913758002855,
+                  "group_brier": 0.18753732594951344,
+                  "brier_gain": 0.009554049850772028,
+                  "base_mean_probability": 0.37849652270292866,
+                  "group_mean_probability": 0.39730948190175536
+                },
+                "sire_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 68,
+                  "log_loss_gain_95": [
+                    0.008452512397493431,
+                    0.038625789861628956
+                  ],
+                  "brier_gain_95": [
+                    0.0032492736994016035,
+                    0.01653685273163858
+                  ]
+                },
+                "dam_cluster": {
+                  "status": "CONDITIONAL_CLUSTER_BOOTSTRAP",
+                  "clusters": 2953,
+                  "log_loss_gain_95": [
+                    0.018022019705684043,
+                    0.028521575004279542
+                  ],
+                  "brier_gain_95": [
+                    0.007539344477286839,
+                    0.011853337702051835
+                  ]
+                }
+              },
+              "dam/2": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 0
+              },
+              "dam/10": {
+                "status": "HOLD_ALL_FOLDS",
+                "supported_folds": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "limits": [
+      "Retrospective held-out birth cohorts, not prospective or independent replication.",
+      "Observed racing offspring entry not true breeding participation.",
+      "Group offsets may capture shared environment, management or phenotype differences, not genetic effects.",
+      "Conditional bootstrap on fixed model; no crossed/fitting uncertainty."
+    ]
+  }
+}
