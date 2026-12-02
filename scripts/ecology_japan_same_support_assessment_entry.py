@@ -205,8 +205,16 @@ def analyze(old,archive,newzip,paths):
                 if r["status"]!=t["status"]:raise ValueError("HOLD_PR159_STATUS")
                 if "results" not in r:continue
                 if r["candidates"]!=t["candidates"] or r["groups"]!=t["groups"]:raise ValueError("HOLD_PR159_POOLED_SUPPORT")
-                for m,z in r["results"]["metrics"].items():same(z["group_gain"],t["results"]["metrics"][m]["group_gain"],"PR159_GAIN")
-                for m,z in r["results"]["contrasts"].items():same(z["mean"],t["results"]["contrasts"][m]["mean"],"PR159_CONTRAST")
+                for m,z in r["results"]["metrics"].items():
+                    got=z["group_gain"];want=t["results"]["metrics"][m]["group_gain"]
+                    if not np.isclose(got,want,rtol=0,atol=1e-10):
+                        print(json.dumps({"status":"HOLD_PR159_GAIN_DETAIL","depth":k,"sex":sex,"penalty":pen,"metric":m,"actual":got,"prior":want,"difference":got-want},allow_nan=False),flush=True)
+                    same(got,want,"PR159_GAIN")
+                for m,z in r["results"]["contrasts"].items():
+                    got=z["mean"];want=t["results"]["contrasts"][m]["mean"]
+                    if not np.isclose(got,want,rtol=0,atol=1e-10):
+                        print(json.dumps({"status":"HOLD_PR159_CONTRAST_DETAIL","depth":k,"sex":sex,"penalty":pen,"metric":m,"actual":got,"prior":want,"difference":got-want},allow_nan=False),flush=True)
+                    same(got,want,"PR159_CONTRAST")
             out[str(k)]["sex"][sex]=cross_endpoint(frames["late"],q,prof,prior,SEED+9000+100*k+20*i)
     return {"status":"SAME_SUPPORT_ASSESSMENT_ENTRY","source_sha256":SOURCE_SHA,"second_csv_sha256":CSV,
         "PR143_145_146_151_158_159_parity":True,"results":out,
