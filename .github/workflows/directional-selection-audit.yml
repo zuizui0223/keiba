@@ -1,0 +1,52 @@
+name: Aggregate missing-entry bound and figure raster QA
+on:
+  push:
+    branches: [analysis/directional-selection-integrated-manuscript-20261202]
+    paths:
+      - "scripts/check_lineage_missing_entry_bound.py"
+      - "docs/evidence/lineage-missing-entry-bound-20261202.json"
+      - ".github/workflows/directional-selection-audit.yml"
+      - "scripts/render_directional_selection_figures.mjs"
+      - "docs/manuscript/figures/**"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install numpy==2.2.6 cairosvg==2.7.1 pillow==11.1.0
+      - run: python scripts/check_lineage_missing_entry_bound.py --check
+      - run: node scripts/render_directional_selection_figures.mjs --check
+      - name: Render each figure
+        run: |
+          mkdir -p tmp/figure-qa
+          python - <<'PY'
+          import base64, pathlib, cairosvg
+          from PIL import Image
+          from io import BytesIO
+          files=sorted(pathlib.Path("docs/manuscript/figures").glob("fig*.svg"))
+          assert len(files)==6
+          for p in files:
+              f=pathlib.Path("tmp/figure-qa")/(p.stem+".png")
+              cairosvg.svg2png(url=str(p),write_to=str(f))
+              im=Image.open(f).convert("RGB")
+              assert im.width==1080 and im.height>=400
+              im.thumbnail((900,700))
+              buf=BytesIO()
+              im.save(buf,format="JPEG",quality=80,optimize=True)
+              print("VISUAL_QA_"+p.stem+":"+base64.b64encode(buf.getvalue()).decode("ascii"),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: manuscript-figure-raster-qa
+          path: tmp/figure-qa/*.png
+          if-no-files-found: error
+          retention-days: 14

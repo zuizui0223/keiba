@@ -1,0 +1,145 @@
+{
+  "status": "AGGREGATE_ONLY_MISSING_ENTRY_BOUND",
+  "date": "2026-12-02",
+  "source_path": "docs/evidence/lineage-entry-assessment-20261202.json",
+  "source_blob_sha": "a136fbb3fdc42cd8f26286c29eb0df31c141d9bb",
+  "assumptions": [
+    "Observed E=1 entries are true positives for the target registered-offspring-in-window endpoint; hidden positives added only among existing candidate zeros.",
+    "Fixed candidates, base birth/effort cells, source parent groups and permutation partitions; no false positives, ID errors, omitted candidates or changed eligibility.",
+    "Worst-case triangle and Minkowski bound; sufficient condition for observed G above exact null expectation only, not significance or necessary tipping point."
+  ],
+  "rows": [
+    {
+      "sex": "male",
+      "partition": "base",
+      "component": "combined",
+      "observed_positives": 37,
+      "observed_G": 0.1063069441647122,
+      "expected_G": 0.053046922375086555,
+      "C": 2,
+      "strict_threshold": 0.8854866077218002,
+      "guaranteed_max_H": 0
+    },
+    {
+      "sex": "male",
+      "partition": "base",
+      "component": "sire",
+      "observed_positives": 37,
+      "observed_G": 0.07683192036637754,
+      "expected_G": 0.02632204536019153,
+      "C": 1.4142135623730951,
+      "strict_threshold": 1.5036503613878898,
+      "guaranteed_max_H": 1
+    },
+    {
+      "sex": "male",
+      "partition": "base",
+      "component": "dam",
+      "observed_positives": 37,
+      "observed_G": 0.02947502379833466,
+      "expected_G": 0.026724877014895024,
+      "C": 1.4142135623730951,
+      "strict_threshold": 0.10733959358513437,
+      "guaranteed_max_H": 0
+    },
+    {
+      "sex": "male",
+      "partition": "rank20",
+      "component": "combined",
+      "observed_positives": 37,
+      "observed_G": 0.1063069441647122,
+      "expected_G": 0.05880145798925371,
+      "C": 2,
+      "strict_threshold": 0.7729053724014588,
+      "guaranteed_max_H": 0
+    },
+    {
+      "sex": "male",
+      "partition": "rank20",
+      "component": "sire",
+      "observed_positives": 37,
+      "observed_G": 0.07683192036637754,
+      "expected_G": 0.03207857994704974,
+      "C": 1.4142135623730951,
+      "strict_threshold": 1.2830412298141467,
+      "guaranteed_max_H": 1
+    },
+    {
+      "sex": "male",
+      "partition": "rank20",
+      "component": "dam",
+      "observed_positives": 37,
+      "observed_G": 0.02947502379833466,
+      "expected_G": 0.026722878042203965,
+      "C": 1.4142135623730951,
+      "strict_threshold": 0.10741957403814252,
+      "guaranteed_max_H": 0
+    },
+    {
+      "sex": "female",
+      "partition": "base",
+      "component": "combined",
+      "observed_positives": 1863,
+      "observed_G": 0.004330578369677483,
+      "expected_G": 0.0006132839864334695,
+      "C": 2,
+      "strict_threshold": 19.115571802155294,
+      "guaranteed_max_H": 19
+    },
+    {
+      "sex": "female",
+      "partition": "base",
+      "component": "sire",
+      "observed_positives": 1863,
+      "observed_G": 0.0039826458888795905,
+      "expected_G": 0.000304232639479352,
+      "C": 1.4142135623730951,
+      "strict_threshold": 30.078784419266018,
+      "guaranteed_max_H": 30
+    },
+    {
+      "sex": "female",
+      "partition": "base",
+      "component": "dam",
+      "observed_positives": 1863,
+      "observed_G": 0.00034793248079789224,
+      "expected_G": 0.00030905134695411753,
+      "C": 1.4142135623730951,
+      "strict_threshold": 0.7068134917427883,
+      "guaranteed_max_H": 0
+    },
+    {
+      "sex": "female",
+      "partition": "rank20",
+      "component": "combined",
+      "observed_positives": 1863,
+      "observed_G": 0.004330578369677483,
+      "expected_G": 0.0008355332617729246,
+      "C": 2,
+      "strict_threshold": 17.18689125791474,
+      "guaranteed_max_H": 17
+    },
+    {
+      "sex": "female",
+      "partition": "rank20",
+      "component": "sire",
+      "observed_positives": 1863,
+      "observed_G": 0.0039826458888795905,
+      "expected_G": 0.0005248709085135252,
+      "C": 1.4142135623730951,
+      "strict_threshold": 26.47731180438142,
+      "guaranteed_max_H": 26
+    },
+    {
+      "sex": "female",
+      "partition": "rank20",
+      "component": "dam",
+      "observed_positives": 1863,
+      "observed_G": 0.00034793248079789224,
+      "expected_G": 0.00031066235325939934,
+      "C": 1.4142135623730951,
+      "strict_threshold": 0.6766726815586166,
+      "guaranteed_max_H": 0
+    }
+  ]
+}
