@@ -1,0 +1,13 @@
+# Draft figures — manuscript v0.2
+Generated directly from pinned aggregate JSON receipts. Reproduce from repository root: `node scripts/render_directional_selection_figures.mjs`. Use `--check` for byte-for-byte regeneration and input blob checks. No raw race or horse data. SVG is editable vector output. Draft figure layout not yet visually rendered or submission-certified.
+
+| Figure | File | Evidence |
+|---|---|---|
+| 1 | [Historical](fig1-historical.svg) | PR142 primary matched contexts, long HOLD |
+| 2 | [Environment](fig2-environment.svg) | PR153 matched going, PR154 held-out gains, PR155 synthetic control |
+| 3 | [Sorting](fig3-sorting.svg) | PR144 entry/intensity, PR146 residualized traits; gray null ranges |
+| 4 | [Continuity](fig4-continuity.svg) | PR148 matched parent–offspring; gray null ranges |
+| 5 | [Lineage](fig5-lineage.svg) | PR151 binary G, PR152 female pooled cohort gain; gray conditional bootstrap intervals |
+| 6 | [Transmission](fig6-neutral.svg) | PR149/150 hypothetical neutral allocation variance |
+
+The source manifest pins every input Git blob. All panels are descriptive or conditional as indicated; not causal, actual breeding participation, heritability, genetic drift, Ne, or forecasting. Full adverse results and HOLDs remain in the receipts.

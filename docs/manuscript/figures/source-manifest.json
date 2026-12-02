@@ -1,0 +1,57 @@
+{
+  "hist": {
+    "path": "docs/evidence/historical-speed-relative-selection-20261201.json",
+    "blob_sha": "52b762126b7955a5a54516ea28f094d0d766985e",
+    "source_ref": "3221743b7a5d0f0e28b4b67b2bb53f5d46462e61"
+  },
+  "env": {
+    "path": "docs/evidence/environment-switch-speed-20261202.json",
+    "blob_sha": "487b9752d6c01bef12f2ca4fa5c04e70421f7eba",
+    "source_ref": "3221743b7a5d0f0e28b4b67b2bb53f5d46462e61"
+  },
+  "transfer": {
+    "path": "docs/evidence/context-speed-transfer-20261202.json",
+    "blob_sha": "8a4f306be172533df6ddb5d54f8f85b5ea739bd9",
+    "source_ref": "3221743b7a5d0f0e28b4b67b2bb53f5d46462e61"
+  },
+  "control": {
+    "path": "docs/evidence/context-positive-controls-20261202.json",
+    "blob_sha": "6e86458f7c82efc1941c5fbd4d134ef4db1db79b",
+    "source_ref": "defe3714f41141601e5a3c5e2acd69936ace4a59"
+  },
+  "entry": {
+    "path": "docs/evidence/context-pooling-entry-intensity-20261201.json",
+    "blob_sha": "01d61cfec86e7432309c6d379af4b03e81c21e16",
+    "source_ref": "3221743b7a5d0f0e28b4b67b2bb53f5d46462e61"
+  },
+  "traits": {
+    "path": "docs/evidence/selection-coverage-robustness-20261201.json",
+    "blob_sha": "69e5bb768a12ef6277d1ffa38a837f9145bd256a",
+    "source_ref": "45a28cfa99aa4562a3dadfd6c92bf656079c1ac8"
+  },
+  "offspring": {
+    "path": "docs/evidence/parent-offspring-contextual-speed-20261201.json",
+    "blob_sha": "563c6ac672a28f1b2817c8d2622178e26f8ee16d",
+    "source_ref": "3221743b7a5d0f0e28b4b67b2bb53f5d46462e61"
+  },
+  "alignment": {
+    "path": "docs/evidence/lineage-entry-assessment-20261202.json",
+    "blob_sha": "a136fbb3fdc42cd8f26286c29eb0df31c141d9bb",
+    "source_ref": "3221743b7a5d0f0e28b4b67b2bb53f5d46462e61"
+  },
+  "cohort": {
+    "path": "docs/evidence/lineage-entry-cohort-transfer-20261202.json",
+    "blob_sha": "d9def3021c94afe9acc8bb40e7f336a9c8da6872",
+    "source_ref": "3221743b7a5d0f0e28b4b67b2bb53f5d46462e61"
+  },
+  "neutral": {
+    "path": "docs/evidence/neutral-transmission-representation-20261201.json",
+    "blob_sha": "4f02c891ab0f29524a7077dc5f7a80abc6bb3b53",
+    "source_ref": "3221743b7a5d0f0e28b4b67b2bb53f5d46462e61"
+  },
+  "placement": {
+    "path": "docs/evidence/lineage-placement-performance-20261201.json",
+    "blob_sha": "423b91490d1f9aab77810b7a40a980c2bbcc0f00",
+    "source_ref": "3221743b7a5d0f0e28b4b67b2bb53f5d46462e61"
+  }
+}

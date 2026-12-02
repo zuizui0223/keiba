@@ -1,0 +1,21 @@
+name: Receipt-derived manuscript figures
+on:
+  push:
+    branches: [analysis/directional-selection-integrated-manuscript-20261202]
+    paths:
+      - "scripts/render_directional_selection_figures.mjs"
+      - "docs/manuscript/figures/**"
+      - ".github/workflows/directional-selection-figure-qa.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  figures:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node scripts/render_directional_selection_figures.mjs --check
+      - run: python -c 'import pathlib,xml.etree.ElementTree as E; f=list(pathlib.Path("docs/manuscript/figures").glob("fig*.svg")); assert len(f)==6; [E.parse(p) for p in f]; print("Six well-formed SVGs")'
