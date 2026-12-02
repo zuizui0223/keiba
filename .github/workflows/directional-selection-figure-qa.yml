@@ -18,4 +18,6 @@ jobs:
         with:
           node-version: "22"
       - run: node scripts/render_directional_selection_figures.mjs --check
+      - run: node scripts/render_directional_selection_supplement.mjs --check
+      - run: python -c 'import xml.etree.ElementTree as E; r=E.parse("docs/manuscript/figures/supp1-experience.svg").getroot(); assert r.attrib["width"]=="1120"; print("S1 SVG well formed")'
       - run: python -c 'import pathlib,xml.etree.ElementTree as E; f=list(pathlib.Path("docs/manuscript/figures").glob("fig*.svg")); assert len(f)==6; [E.parse(p) for p in f]; print("Six well-formed SVGs")'
