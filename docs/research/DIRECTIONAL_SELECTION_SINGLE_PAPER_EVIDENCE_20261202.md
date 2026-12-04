@@ -38,3 +38,7 @@ Same 1,943 females (943 observed positives, 51 groups), same prior context/perfo
 
 ## Figure QA and estimator sensitivity (2026-12-04)
 S1/S2 preview audit passed, all six main figures unchanged. [Audit](DIRECTIONAL_SELECTION_SUPPLEMENT_RASTER_AUDIT_20261204.md). PR161 freezes joint fitting of group effects with the same feature/likelihood designs and fixed penalties 2/10/50; no results incorporated yet. No registry/rights clearance.
+
+
+## PR161 joint fit (2026-12-04)
+Same female k3 CP support: joint fractional gains -.005629 assessment and .042094 entry, paired .047724 [.010483,.083131] at lambda2. Lambda10 .027792 [−.000598,.054123] and lambda50 .000332 [−.014810,.014116] unresolved. Entry gains supported at all three penalties. Joint-minus-sequential difference unresolved. k2 CP lambda50 slightly negative, male pooled HOLD. Nominal penalties not matched for Gaussian/Bernoulli curvature. [Results](JOINT_LINEAGE_CROSS_ENDPOINT_RESULTS_20261204.md). v0.9 updated. No causal, genetic or registry conclusion.

@@ -34,3 +34,7 @@ Retain PR111/116/117/118 as supplementary corroborating analyses of a different 
 
 ## Direct common-support test (PR160)
 Female CP fractional gain .006564 assessment vs .041901 entry, paired .035336 [.002461,.068248] on identical supported 1,943 candidates. Stronger shrinkage primary unresolved; k=2 supports both penalties. CPQ contrast positive, entry gain alone under primary penalty unresolved; male pooled HOLD. This is a comparison of model-dependent fractional squared-error reduction, not equal information units or a fitted Gaussian mechanism. [Full results](SAME_SUPPORT_ASSESSMENT_ENTRY_RESULTS_20261202.md).
+
+
+## Joint-fit robustness (PR161)
+Joint fitting reproduces the primary same-support female CP difference at lambda2 (.047724 [.010483,.083131]), but stronger shrinkage makes the contrast unresolved (lambda50 .000332). A common numeric group penalty does not equate local curvature between Gaussian and Bernoulli objectives, so do not claim universal cross-endpoint superiority. [Results](JOINT_LINEAGE_CROSS_ENDPOINT_RESULTS_20261204.md). No matched information amounts or actual reproductive contribution.
