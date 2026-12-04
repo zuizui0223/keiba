@@ -42,3 +42,7 @@ S1/S2 preview audit passed, all six main figures unchanged. [Audit](DIRECTIONAL_
 
 ## PR161 joint fit (2026-12-04)
 Same female k3 CP support: joint fractional gains -.005629 assessment and .042094 entry, paired .047724 [.010483,.083131] at lambda2. Lambda10 .027792 [−.000598,.054123] and lambda50 .000332 [−.014810,.014116] unresolved. Entry gains supported at all three penalties. Joint-minus-sequential difference unresolved. k2 CP lambda50 slightly negative, male pooled HOLD. Nominal penalties not matched for Gaussian/Bernoulli curvature. [Results](JOINT_LINEAGE_CROSS_ENDPOINT_RESULTS_20261204.md). v0.9 updated. No causal, genetic or registry conclusion.
+
+
+## PR162 calibrated shrinkage (2026-12-04)
+Exact PR160/161 replay. Same female k3 CP primary kappa=.5: assessment .007080 [−.018399,.034852], entry .036447 [.004304,.068241], paired .029367 [−.003266,.058083] conditional sire. Dam interval positive, sensitivity only. Female CP calibrated point contrasts positive but all three k3 sire intervals include zero. Entry gain supported at .5/2. CPQ secondary contrasts supported across female calibration lanes; entry alone unresolved in k3 .5 CPQ. Male pooled HOLD. [Results](CURVATURE_MATCHED_LINEAGE_RESULTS_20261204.md). v0.10 revises title/abstract/discussion and freezes shrinkage variants. Stronger conclusion is observed entry family structure beyond measured performance; universal cross-endpoint contrast not established. [Claim hierarchy](DIRECTIONAL_SELECTION_CLAIM_HIERARCHY_20261204.md).

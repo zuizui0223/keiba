@@ -38,3 +38,7 @@ Female CP fractional gain .006564 assessment vs .041901 entry, paired .035336 [.
 
 ## Joint-fit robustness (PR161)
 Joint fitting reproduces the primary same-support female CP difference at lambda2 (.047724 [.010483,.083131]), but stronger shrinkage makes the contrast unresolved (lambda50 .000332). A common numeric group penalty does not equate local curvature between Gaussian and Bernoulli objectives, so do not claim universal cross-endpoint superiority. [Results](JOINT_LINEAGE_CROSS_ENDPOINT_RESULTS_20261204.md). No matched information amounts or actual reproductive contribution.
+
+
+## Curvature-calibrated sensitivity (PR162)
+Female same-support CP primary kappa=.5: entry .036447 [.004304,.068241], assessment .007080 [−.018399,.034852], difference .029367 [−.003266,.058083] conditional sire. All calibrated k3 CP differences unresolved despite positive points. CPQ secondary contrast positive, entry gain alone primary uncertain. Thus the illustrative theoretical distinction is not established as a universal empirical contrast. Persistent observed-entry family association is the stronger finding. [Results](CURVATURE_MATCHED_LINEAGE_RESULTS_20261204.md). Stop penalty variants; preserve primary and sensitivity lanes.
