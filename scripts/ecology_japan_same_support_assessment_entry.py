@@ -38,7 +38,9 @@ def design(tr,te,p,q,current=False):
 
 def logistic(tr,te,p,q,current=False):
     X,T,pen=design(tr,te,p,q,current)
-    y=tr.W.gt(0).to_numpy(float)
+    return logistic_design(X,T,pen,tr.W.gt(0).to_numpy(float))
+
+def logistic_design(X,T,pen,y):
     if y.sum()==0 or y.sum()==len(y):raise ValueError("HOLD_TRAIN_ENTRY")
     def objective(b):
         z=np.asarray(X@b).ravel()
@@ -168,7 +170,7 @@ def cross_endpoint(late,c,prof,prior,seed):
         result["pooled"][str(lam)]={"status":"OBSERVED_SAME_SUPPORT","results":summarize(d,seed+1)}
     return result
 
-def analyze(old,archive,newzip,paths):
+def analyze(old,archive,newzip,paths,comparison_hook=None):
     R={k:json.loads(v.read_text())["result"] for k,v in paths.items()};cap={}
     def hook(c):cap["c"]=c
     p=representation(old,candidate_hook=hook);r=R["143"]["representation"]
@@ -216,6 +218,7 @@ def analyze(old,archive,newzip,paths):
                         print(json.dumps({"status":"HOLD_PR159_CONTRAST_DETAIL","depth":k,"sex":sex,"penalty":pen,"metric":m,"actual":got,"prior":want,"difference":got-want},allow_nan=False),flush=True)
                     same(got,want,"PR159_CONTRAST")
             out[str(k)]["sex"][sex]=cross_endpoint(frames["late"],q,prof,prior,SEED+9000+100*k+20*i)
+            if comparison_hook is not None:comparison_hook(k,sex,frames["late"],q,prof,out[str(k)]["sex"][sex])
     return {"status":"SAME_SUPPORT_ASSESSMENT_ENTRY","source_sha256":SOURCE_SHA,"second_csv_sha256":CSV,
         "PR143_145_146_151_158_159_parity":True,"results":out,
         "limits":["Retrospective cohort comparison, selected continuing horses, quote clock unverified.",
