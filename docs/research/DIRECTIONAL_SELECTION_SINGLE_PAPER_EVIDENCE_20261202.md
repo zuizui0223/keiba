@@ -33,4 +33,8 @@ Primary female same fourth-start target (1,943, 51 groups): source sire-group MS
 
 
 ## PR160 direct cross-endpoint comparison (2026-12-02)
-Same 1,943 females (943 observed positives, 51 groups), same prior context/performance CP, same cohort support: assessment fractional gain .006564 vs entry .041901; paired difference .035336 [.002461,.068248] conditional sire interval. Penalty10 interval crosses zero; both k=2 penalties support. CPQ difference .039439 [.009816,.069050] but entry alone primary interval crosses zero; male pooled HOLD. Not information units or causal difference in attenuation. [Results](SAME_SUPPORT_ASSESSMENT_ENTRY_RESULTS_20261202.md). v0.8 foregrounds this cross-endpoint contrast; S2 generated from receipt, raster QA pending. No registry/rights clearance.
+Same 1,943 females (943 observed positives, 51 groups), same prior context/performance CP, same cohort support: assessment fractional gain .006564 vs entry .041901; paired difference .035336 [.002461,.068248] conditional sire interval. Penalty10 interval crosses zero; both k=2 penalties support. CPQ difference .039439 [.009816,.069050] but entry alone primary interval crosses zero; male pooled HOLD. Not information units or causal difference in attenuation. [Results](SAME_SUPPORT_ASSESSMENT_ENTRY_RESULTS_20261202.md). v0.8 foregrounds this cross-endpoint contrast; S2 generated from receipt, raster and exact regeneration QA passed. Both supplemental previews visually inspected. No registry/rights clearance.
+
+
+## Figure QA and estimator sensitivity (2026-12-04)
+S1/S2 preview audit passed, all six main figures unchanged. [Audit](DIRECTIONAL_SELECTION_SUPPLEMENT_RASTER_AUDIT_20261204.md). PR161 freezes joint fitting of group effects with the same feature/likelihood designs and fixed penalties 2/10/50; no results incorporated yet. No registry/rights clearance.
