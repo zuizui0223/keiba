@@ -1,0 +1,139 @@
+{
+  "status": "ILLUSTRATIVE_GAUSSIAN_INFORMATION_SUBSTITUTION",
+  "parameter_grid_identity_checks": 270,
+  "example_parameters": {
+    "f": 1,
+    "u": 1,
+    "s": 2,
+    "beta": 1,
+    "gamma": [
+      0,
+      0.5
+    ]
+  },
+  "example": [
+    {
+      "n": 0,
+      "ability_only": 1,
+      "additional_group_association": 2.25
+    },
+    {
+      "n": 1,
+      "ability_only": 0.3333333333333333,
+      "additional_group_association": 1.020833333333333
+    },
+    {
+      "n": 2,
+      "ability_only": 0.16666666666666666,
+      "additional_group_association": 0.6666666666666666
+    },
+    {
+      "n": 3,
+      "ability_only": 0.10000000000000002,
+      "additional_group_association": 0.5062500000000001
+    },
+    {
+      "n": 4,
+      "ability_only": 0.06666666666666667,
+      "additional_group_association": 0.4166666666666666
+    },
+    {
+      "n": 6,
+      "ability_only": 0.03571428571428571,
+      "additional_group_association": 0.3214285714285714
+    },
+    {
+      "n": 10,
+      "ability_only": 0.015151515151515154,
+      "additional_group_association": 0.24242424242424246
+    },
+    {
+      "n": 20,
+      "ability_only": 0.004329004329004329,
+      "additional_group_association": 0.18290043290043295
+    },
+    {
+      "n": 100,
+      "ability_only": 0.00019413706076490002,
+      "additional_group_association": 0.13633275092215108
+    }
+  ],
+  "source_manifest": [
+    {
+      "path": "docs/evidence/japan-family-depth-unconstrained-20261127.json",
+      "source_ref": "034e695b483bbad92809bedd41171424b1ce8529",
+      "blob_sha": "9e148d37f1229e078db3214e1b3402c6b54c0053",
+      "already_in_branch": true
+    },
+    {
+      "path": "docs/research/JAPAN_FAMILY_DEPTH_UNCONSTRAINED_RESULTS_20261127.md",
+      "source_ref": "034e695b483bbad92809bedd41171424b1ce8529",
+      "blob_sha": "708c2c07f02689810b67d066c222ff967eccdafe",
+      "already_in_branch": true
+    },
+    {
+      "path": "docs/research/JAPAN_FAMILY_DEPTH_UNCONSTRAINED_PROTOCOL_20261127.md",
+      "source_ref": "034e695b483bbad92809bedd41171424b1ce8529",
+      "blob_sha": "6f1a3aedd430aa756a6474a04522da75a4924ca1",
+      "already_in_branch": true
+    },
+    {
+      "path": "docs/evidence/japan-parent-specificity-matched-donors-20261127.json",
+      "source_ref": "034e695b483bbad92809bedd41171424b1ce8529",
+      "blob_sha": "7633ad552bd90fe02c57b8df538592ffbb066ddc",
+      "already_in_branch": false
+    },
+    {
+      "path": "docs/research/JAPAN_PARENT_SPECIFICITY_MATCHED_DONORS_RESULTS_20261127.md",
+      "source_ref": "034e695b483bbad92809bedd41171424b1ce8529",
+      "blob_sha": "f566ab313c98cd1cdb931a8b2eff31f27ff8b534",
+      "already_in_branch": false
+    },
+    {
+      "path": "docs/research/JAPAN_PARENT_SPECIFICITY_MATCHED_DONORS_PROTOCOL_20261127.md",
+      "source_ref": "034e695b483bbad92809bedd41171424b1ce8529",
+      "blob_sha": "b701716b44b9f8d4ef93e40f7c84398c2d30234c",
+      "already_in_branch": false
+    },
+    {
+      "path": "docs/evidence/japan-within-focal-parent-specificity-20261127.json",
+      "source_ref": "034e695b483bbad92809bedd41171424b1ce8529",
+      "blob_sha": "c42d1b35982b16f51c94a945353ddbf37555d156",
+      "already_in_branch": false
+    },
+    {
+      "path": "docs/research/JAPAN_WITHIN_FOCAL_PARENT_SPECIFICITY_RESULTS_20261127.md",
+      "source_ref": "034e695b483bbad92809bedd41171424b1ce8529",
+      "blob_sha": "a875075aebf8821947ab13f72f39a1dedea2a16b",
+      "already_in_branch": false
+    },
+    {
+      "path": "docs/research/JAPAN_WITHIN_FOCAL_PARENT_SPECIFICITY_PROTOCOL_20261127.md",
+      "source_ref": "034e695b483bbad92809bedd41171424b1ce8529",
+      "blob_sha": "c1b2b95176fbc4baf284cb3f649ef81c5db28c3c",
+      "already_in_branch": false
+    },
+    {
+      "path": "docs/evidence/japan-fixed-target-own-score-rollback-20261127.json",
+      "source_ref": "034e695b483bbad92809bedd41171424b1ce8529",
+      "blob_sha": "3ede8c674eb8b08bc103badbf12c5a4ed45c2a0b",
+      "already_in_branch": false
+    },
+    {
+      "path": "docs/research/JAPAN_FIXED_TARGET_OWN_SCORE_ROLLBACK_RESULTS_20261127.md",
+      "source_ref": "034e695b483bbad92809bedd41171424b1ce8529",
+      "blob_sha": "d3f564d6df714e3bee6b80afa6cd6fda4f6b15c1",
+      "already_in_branch": false
+    },
+    {
+      "path": "docs/research/JAPAN_FIXED_TARGET_OWN_SCORE_ROLLBACK_PROTOCOL_20261127.md",
+      "source_ref": "034e695b483bbad92809bedd41171424b1ce8529",
+      "blob_sha": "432e935805f40d1c536579e5d69c9a7109445adb",
+      "already_in_branch": false
+    }
+  ],
+  "limits": [
+    "Illustrative Gaussian calculation, not fitted racing data or a causal model.",
+    "No cross-endpoint comparison of loss units; same archive not independent replication."
+  ]
+}

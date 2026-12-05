@@ -1,0 +1,2 @@
+# PR157 integration — 2026-12-02
+Parent manuscript ed96b8de073ded58bfa20e837706d5a03b3b323d; parent PR157 result 7544c680fdf08f49d4d222de7390a975efd33f4c. Compare both sides against shared ancestor: no overlapping changed paths. Copy all 6 PR157 changed source blobs with existing exact SHAs, then update evidence map and manuscript v0.5. New same-support table avoids subtracting losses across different sample supports. Original figure sources unchanged; final raster QA previously passed. No new registry acquisition, no rights clearance, no submission or main merge.

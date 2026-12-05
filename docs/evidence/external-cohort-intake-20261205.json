@@ -1,0 +1,81 @@
+{
+  "source_commit": "6028d30daac3aadbd74f377800464566d5177a84",
+  "run_id": 47507643951,
+  "job_id": 145635469415,
+  "artifact_id": 15927706215,
+  "artifact_digest": "sha256:26eef2cf6ca3fa4a7fb3b0ef0bc63d26a651693e164424cb41c51a38c15f3d0b",
+  "verification": "Job output and artifact metadata/upload-log digest agree; ZIP bytes not independently extracted.",
+  "result": {
+    "status": "EXTERNAL_COHORT_INTAKE",
+    "results": [
+      {
+        "source_key": "gb_speed",
+        "doi": "10.5061/dryad.qn82p",
+        "file": "1997_2012.xlsx",
+        "url": "https://datadryad.org/downloads/file_stream/91001",
+        "status": "HOLD_INTAKE",
+        "error_type": "HTTPError",
+        "http_status": 403
+      },
+      {
+        "source_key": "gb_parental",
+        "doi": "10.5061/dryad.qbzkh18m0",
+        "file": "parental_ageing_data.zip",
+        "url": "https://datadryad.org/downloads/file_stream/1885332",
+        "status": "HOLD_INTAKE",
+        "error_type": "HTTPError",
+        "http_status": 403
+      },
+      {
+        "source_key": "gb_parental_readme",
+        "doi": "10.5061/dryad.qbzkh18m0",
+        "file": "README.txt",
+        "url": "https://datadryad.org/downloads/file_stream/1885334",
+        "status": "HOLD_INTAKE",
+        "error_type": "HTTPError",
+        "http_status": 403
+      },
+      {
+        "source_key": "eur_anz",
+        "doi": "10.5061/dryad.rn8pk0pcr",
+        "file": "data_dryad_anon_codes.txt",
+        "url": "https://datadryad.org/downloads/file_stream/1563728",
+        "status": "HOLD_INTAKE",
+        "error_type": "HTTPError",
+        "http_status": 403
+      },
+      {
+        "source_key": "eur_anz_readme",
+        "doi": "10.5061/dryad.rn8pk0pcr",
+        "file": "README_file.txt",
+        "url": "https://datadryad.org/downloads/file_stream/1563729",
+        "status": "HOLD_INTAKE",
+        "error_type": "HTTPError",
+        "http_status": 403
+      },
+      {
+        "source_key": "north_america",
+        "doi": "10.5061/dryad.1jwstqjzf",
+        "file": "USA_data_public_FROH.csv",
+        "url": "https://datadryad.org/downloads/file_stream/1873311",
+        "status": "HOLD_INTAKE",
+        "error_type": "HTTPError",
+        "http_status": 403
+      },
+      {
+        "source_key": "north_america_readme",
+        "doi": "10.5061/dryad.1jwstqjzf",
+        "file": "README_file.txt",
+        "url": "https://datadryad.org/downloads/file_stream/1873310",
+        "status": "HOLD_INTAKE",
+        "error_type": "HTTPError",
+        "http_status": 403
+      }
+    ],
+    "limits": [
+      "Metadata/schema only; no actual reproductive census or independent empirical result.",
+      "File identities based on documented Dryad links; semantics and exact analytical support still require review.",
+      "No raw rows or individual-level data retained."
+    ]
+  }
+}

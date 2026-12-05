@@ -1,0 +1,24 @@
+# Prior own-record sensitivity of experience-stage sire-group associations
+2026-12-02 JST. [Frozen protocol](PRIOR_HISTORY_LINEAGE_SUBSTITUTION_PROTOCOL_20261202.md); [initial execution repair](PRIOR_HISTORY_LINEAGE_EXECUTION_AUDIT_20261202.md); [successful rerun](https://github.com/zuizui0223/keiba/actions/runs/46877035493); [aggregate receipt](../evidence/prior-history-lineage-substitution-20261202.json). All PR143/145/146/151/158 parity gates and categorical, strictly prior sequence and sparse-ridge oracles passed. Initial failure was a categorical missing-label conversion error; no outcomes or analysis definitions changed.
+
+## Fixed-support results
+k=3 primary first-six matched horses, target starts 1 and 4; k=2 first-four sensitivity, target starts 1 and 3. Context C uses recorded course/surface/distance, age, month, going, class, trainer and rider. P uses only individual rank and relative log speed from the first k strictly earlier observed starts. Q uses their archived assessments. No current/future rank/speed or total career length predictors. Candidate selection still requires later continuation and matching. Held-out birth-cohort rather than time split. Assessment clock and context availability unverified.
+
+Group gain = baseline MSE minus group-offset MSE for target standardized by training-stage SD. Positive is better, negative worse. Same later target/support for C/CP/CQ/CPQ; early C is a different target. Paired CP attenuation = G(late C)−G(late CP).
+
+| k | Role | Offset penalty | N | First C gain | Later C gain | Later CP gain | Later CQ gain | Later CPQ gain | CP attenuation | Conditional sire-cluster 95% |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
+| 2 | male | 2 | 3505 | 0.057286 | 0.018053 | 0.010717 | -0.005946 | -0.000353 | 0.007336 | [-0.003032, 0.017819] |
+| 2 | male | 10 | 3505 | 0.058286 | 0.021485 | 0.011963 | -0.002969 | 0.001546 | 0.009521 | [0.000077, 0.019021] |
+| 2 | female | 2 | 2870 | 0.058340 | 0.024163 | 0.006368 | -0.005732 | -0.003004 | 0.017795 | [-0.001489, 0.037085] |
+| 2 | female | 10 | 2870 | 0.059585 | 0.026839 | 0.008156 | -0.002379 | -0.000849 | 0.018682 | [0.001099, 0.036542] |
+| 3 | male | 2 | 2635 | 0.054570 | 0.011759 | 0.003445 | -0.008235 | -0.003437 | 0.008314 | [-0.004889, 0.022380] |
+| 3 | male | 10 | 2635 | 0.055824 | 0.016216 | 0.005887 | -0.004273 | -0.000719 | 0.010329 | [-0.001072, 0.023346] |
+| 3 | female | 2 | 1943 | 0.062636 | 0.031479 | 0.002666 | -0.012804 | -0.006061 | 0.028813 | [0.005773, 0.054250] |
+| 3 | female | 10 | 1943 | 0.063586 | 0.033105 | 0.005556 | -0.007454 | -0.002669 | 0.027549 | [0.006242, 0.051490] |
+
+Primary female k=3/lambda2 (1,943 supported horses, 51 source sire groups): later C gain .031479→CP .002666, paired attenuation .028813 [.005773,.054250], conditional dam interval [.014198,.042759]. Baseline MSE .798942→.406070 (gain .392872; conditional sire [.314520,.454421]); all three fold point contrasts for attenuation positive (.025733,.046347,.014117), only 2009 conditional sire interval excludes zero. Fixed stronger shrinkage attenuation .027549 [.006242,.051490]. Female k=2/lambda2 attenuation .017795 [−.001489,.037085] unresolved under sire resampling; lambda10 .018682 [.001099,.036542]. Male k=3/lambda2 .008314 [−.004889,.022380]; k=3/lambda10 also unresolved, and 2010 point direction adverse in the primary. Male k=2/lambda2 interval includes zero; stronger shrinkage just excludes zero. No sex interaction test or general claim that prior performance always substitutes for group information.
+
+Earlier archived assessment alone strongly attenuates group gains in primary male/female (paired .019994 and .044283; sire intervals [.003116,.038918] and [.018438,.071696]). This may reflect target-specific assessment persistence or correlated context/group structure, not evidence of evaluator learning. Female CPQ paired attenuation .037540 [.010573,.066771]; male CPQ primary sire interval crosses zero. Adverse CQ and CPQ group gains do not establish zero/negative genetic effect. They are properties of a fixed sequential residual-offset estimator, not equivalence tests.
+
+The primary female performance-only attenuation supports statistical redundancy between strictly earlier observed individual performance and a group-level association on an identical later assessment target. This strengthens, but does not causally explain, PR158 stage contrasts; the earlier competitive endpoint PR111/116/117/118 remains distinct and same-archive. Continuation, field and management sorting, retrospective quote semantics, nonchronological training, fixed conditional intervals and no independent replication remain. Neither actual cue use nor breeding selection, genotype, actual reproductive contribution or neutral evolution is established. No new provider acquisition, raw export, main merge or submission.
