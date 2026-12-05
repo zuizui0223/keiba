@@ -1,0 +1,1358 @@
+{
+  "source_commit": "7f7173b5967a6f56e5dfb94a8cfbe24b4095bcf4",
+  "run_id": 47508373971,
+  "job_id": 145637758698,
+  "artifact_id": 15927528550,
+  "artifact_digest": "sha256:67349716e1803a2b062daaee60c0aec834d0c115e0bd4b19187d4a70c23fcb44",
+  "verification": "Successful job output and artifact metadata/upload-log digest agree; ZIP bytes not independently extracted.",
+  "result": {
+    "status": "OFFSPRING_OBSERVATION_FILTER",
+    "source_sha256": "c72d280ce82b583686caca6773fd1a7589917f9b10b96a25f8d4e96f9b7a4a8f",
+    "PR143_PR151_parity": true,
+    "results": {
+      "male": {
+        "candidates": 5846,
+        "original": {
+          "positive_parents": 37,
+          "child_links": 2726,
+          "combined_G": 0.10630694416471219,
+          "sire_G": 0.07683192036637755,
+          "dam_G": 0.029475023798334637,
+          "entry_differential": 1.4532042695358163,
+          "weighted_differential": 1.8707151471417842,
+          "inverse_hhi": 13.935967593721283,
+          "status": "OBSERVED_SUBSET",
+          "rank20_exact_expected_G": 0.05880145798925371,
+          "rank20_ratio": 1.8078963991699044
+        },
+        "child_link_scope": {
+          "age2": 1908,
+          "age3": 2611,
+          "both_ages": 1793,
+          "JRA": 2294
+        },
+        "transitions": {
+          "age2_to_both": {
+            "base": {
+              "positive_parents": 37,
+              "child_links": 1908,
+              "combined_G": 0.10630694416471219,
+              "sire_G": 0.07683192036637755,
+              "dam_G": 0.029475023798334637,
+              "entry_differential": 1.4532042695358163,
+              "weighted_differential": 1.8590314626626077,
+              "inverse_hhi": 14.593260697019987,
+              "status": "OBSERVED_SUBSET",
+              "rank20_exact_expected_G": 0.05880145798925371,
+              "rank20_ratio": 1.8078963991699044
+            },
+            "retained": {
+              "positive_parents": 37,
+              "child_links": 1793,
+              "combined_G": 0.10630694416471219,
+              "sire_G": 0.07683192036637755,
+              "dam_G": 0.029475023798334637,
+              "entry_differential": 1.4532042695358163,
+              "weighted_differential": 1.859183382574182,
+              "inverse_hhi": 14.481497497713933,
+              "status": "OBSERVED_SUBSET",
+              "rank20_exact_expected_G": 0.05880145798925371,
+              "rank20_ratio": 1.8078963991699044
+            },
+            "status": "OBSERVED_FILTER_DIAGNOSTIC",
+            "retained_link_fraction": 0.939727463312369,
+            "retained_parent_fraction": 1,
+            "parent_equal_child_retention": 0.9385592677351937,
+            "vector_change": {
+              "delta_G": 0,
+              "aligned_cross_term": 0,
+              "change_vector_squared": 0
+            },
+            "thinning": {
+              "birth_effort_childbirth": {
+                "status": "CONDITIONAL_OBSERVED_LINK_THINNING",
+                "support": {
+                  "strata": 12,
+                  "movable_strata": 12,
+                  "movable_links": 1908,
+                  "movable_retained_links": 1793
+                },
+                "metrics": {
+                  "combined_G": {
+                    "observed": 0.10630694416471219,
+                    "null_mean": 0.10662135502893622,
+                    "observed_minus_null_mean": -0.00031441086422402675,
+                    "null_central95": [
+                      0.09995924378027062,
+                      0.11320231005609069
+                    ],
+                    "lower_tail": 0.89,
+                    "upper_tail": 0.943
+                  },
+                  "sire_G": {
+                    "observed": 0.07683192036637755,
+                    "null_mean": 0.07698305548249304,
+                    "observed_minus_null_mean": -0.0001511351161154889,
+                    "null_central95": [
+                      0.06956931091615365,
+                      0.08280011327242504
+                    ],
+                    "lower_tail": 0.893,
+                    "upper_tail": 0.94
+                  },
+                  "dam_G": {
+                    "observed": 0.029475023798334637,
+                    "null_mean": 0.02963829954644319,
+                    "observed_minus_null_mean": -0.00016327574810855172,
+                    "null_central95": [
+                      0.029475023798334637,
+                      0.03040219678366566
+                    ],
+                    "lower_tail": 0.833,
+                    "upper_tail": 1
+                  },
+                  "positive_parents": {
+                    "observed": 37,
+                    "null_mean": 36.82282282282282,
+                    "observed_minus_null_mean": 0.17717717717717818,
+                    "null_central95": [
+                      36,
+                      37
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 0.833
+                  },
+                  "entry_differential": {
+                    "observed": 1.4532042695358163,
+                    "null_mean": 1.4550020164267339,
+                    "observed_minus_null_mean": -0.0017977468909176064,
+                    "null_central95": [
+                      1.4532042695358163,
+                      1.4687990796695272
+                    ],
+                    "lower_tail": 0.843,
+                    "upper_tail": 0.99
+                  },
+                  "weighted_differential": {
+                    "observed": 1.859183382574182,
+                    "null_mean": 1.8573474265832823,
+                    "observed_minus_null_mean": 0.0018359559908995848,
+                    "null_central95": [
+                      1.8526733100640882,
+                      1.8619792200920124
+                    ],
+                    "lower_tail": 0.772,
+                    "upper_tail": 0.229
+                  },
+                  "inverse_hhi": {
+                    "observed": 14.481497497713933,
+                    "null_mean": 14.554324956325631,
+                    "observed_minus_null_mean": -0.07282745861169815,
+                    "null_central95": [
+                      14.424409852144695,
+                      14.692664384859505
+                    ],
+                    "lower_tail": 0.137,
+                    "upper_tail": 0.865
+                  }
+                }
+              },
+              "rank20_childbirth": {
+                "status": "CONDITIONAL_OBSERVED_LINK_THINNING",
+                "support": {
+                  "strata": 39,
+                  "movable_strata": 25,
+                  "movable_links": 1843,
+                  "movable_retained_links": 1728
+                },
+                "metrics": {
+                  "combined_G": {
+                    "observed": 0.10630694416471219,
+                    "null_mean": 0.10630694416471217,
+                    "observed_minus_null_mean": 1.3877787807814457e-17,
+                    "null_central95": [
+                      0.10630694416471219,
+                      0.10630694416471219
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 1
+                  },
+                  "sire_G": {
+                    "observed": 0.07683192036637755,
+                    "null_mean": 0.07683192036637755,
+                    "observed_minus_null_mean": 0,
+                    "null_central95": [
+                      0.07683192036637755,
+                      0.07683192036637755
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 1
+                  },
+                  "dam_G": {
+                    "observed": 0.029475023798334637,
+                    "null_mean": 0.029475023798334648,
+                    "observed_minus_null_mean": -1.0408340855860843e-17,
+                    "null_central95": [
+                      0.029475023798334637,
+                      0.029475023798334637
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 1
+                  },
+                  "positive_parents": {
+                    "observed": 37,
+                    "null_mean": 37,
+                    "observed_minus_null_mean": 0,
+                    "null_central95": [
+                      37,
+                      37
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 1
+                  },
+                  "entry_differential": {
+                    "observed": 1.4532042695358163,
+                    "null_mean": 1.4532042695358167,
+                    "observed_minus_null_mean": -4.440892098500626e-16,
+                    "null_central95": [
+                      1.4532042695358163,
+                      1.4532042695358163
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 1
+                  },
+                  "weighted_differential": {
+                    "observed": 1.859183382574182,
+                    "null_mean": 1.859121835141885,
+                    "observed_minus_null_mean": 0.00006154743229691562,
+                    "null_central95": [
+                      1.8583682287675594,
+                      1.8599150187372349
+                    ],
+                    "lower_tail": 0.582,
+                    "upper_tail": 0.419
+                  },
+                  "inverse_hhi": {
+                    "observed": 14.481497497713933,
+                    "null_mean": 14.466981935918255,
+                    "observed_minus_null_mean": 0.014515561795677812,
+                    "null_central95": [
+                      14.426254593451294,
+                      14.504770782499149
+                    ],
+                    "lower_tail": 0.758,
+                    "upper_tail": 0.246
+                  }
+                }
+              }
+            }
+          },
+          "all_to_JRA": {
+            "base": {
+              "positive_parents": 37,
+              "child_links": 2726,
+              "combined_G": 0.10630694416471219,
+              "sire_G": 0.07683192036637755,
+              "dam_G": 0.029475023798334637,
+              "entry_differential": 1.4532042695358163,
+              "weighted_differential": 1.8707151471417842,
+              "inverse_hhi": 13.935967593721283,
+              "status": "OBSERVED_SUBSET",
+              "rank20_exact_expected_G": 0.05880145798925371,
+              "rank20_ratio": 1.8078963991699044
+            },
+            "retained": {
+              "positive_parents": 35,
+              "child_links": 2294,
+              "combined_G": 0.11685155149199693,
+              "sire_G": 0.08551241534233636,
+              "dam_G": 0.031339136149660565,
+              "entry_differential": 1.556176447155354,
+              "weighted_differential": 1.919687707197245,
+              "inverse_hhi": 11.987161906670979,
+              "status": "OBSERVED_SUBSET",
+              "rank20_exact_expected_G": 0.06263486009476715,
+              "rank20_ratio": 1.8655993054857853
+            },
+            "status": "OBSERVED_FILTER_DIAGNOSTIC",
+            "retained_link_fraction": 0.8415260454878943,
+            "retained_parent_fraction": 0.9459459459459459,
+            "parent_equal_child_retention": 0.6912340247149982,
+            "vector_change": {
+              "delta_G": 0.010544607327284766,
+              "aligned_cross_term": 0.00718176876425111,
+              "change_vector_squared": 0.003362838563033638
+            },
+            "thinning": {
+              "birth_effort_childbirth": {
+                "status": "CONDITIONAL_OBSERVED_LINK_THINNING",
+                "support": {
+                  "strata": 12,
+                  "movable_strata": 12,
+                  "movable_links": 2726,
+                  "movable_retained_links": 2294
+                },
+                "metrics": {
+                  "combined_G": {
+                    "observed": 0.11685155149199693,
+                    "null_mean": 0.10638593618769702,
+                    "observed_minus_null_mean": 0.010465615304299902,
+                    "null_central95": [
+                      0.09995924378027062,
+                      0.11244025150485976
+                    ],
+                    "lower_tail": 0.992,
+                    "upper_tail": 0.009
+                  },
+                  "sire_G": {
+                    "observed": 0.08551241534233636,
+                    "null_mean": 0.07666011761838683,
+                    "observed_minus_null_mean": 0.008852297723949534,
+                    "null_central95": [
+                      0.06956931091615365,
+                      0.08205766942194502
+                    ],
+                    "lower_tail": 0.992,
+                    "upper_tail": 0.009
+                  },
+                  "dam_G": {
+                    "observed": 0.031339136149660565,
+                    "null_mean": 0.02972581856931021,
+                    "observed_minus_null_mean": 0.001613317580350354,
+                    "null_central95": [
+                      0.029475023798334637,
+                      0.03040219678366566
+                    ],
+                    "lower_tail": 0.982,
+                    "upper_tail": 0.019
+                  },
+                  "positive_parents": {
+                    "observed": 35,
+                    "null_mean": 36.725725725725724,
+                    "observed_minus_null_mean": -1.7257257257257237,
+                    "null_central95": [
+                      36,
+                      37
+                    ],
+                    "lower_tail": 0.019,
+                    "upper_tail": 1
+                  },
+                  "entry_differential": {
+                    "observed": 1.556176447155354,
+                    "null_mean": 1.4547126933272576,
+                    "observed_minus_null_mean": 0.10146375382809647,
+                    "null_central95": [
+                      1.3773052657407796,
+                      1.510699408982648
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 0.001
+                  },
+                  "weighted_differential": {
+                    "observed": 1.919687707197245,
+                    "null_mean": 1.8802005991202062,
+                    "observed_minus_null_mean": 0.0394871080770387,
+                    "null_central95": [
+                      1.8720473129077708,
+                      1.8883926903663362
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 0.001
+                  },
+                  "inverse_hhi": {
+                    "observed": 11.987161906670979,
+                    "null_mean": 12.981225904193485,
+                    "observed_minus_null_mean": -0.9940639975225061,
+                    "null_central95": [
+                      12.814699985106072,
+                      13.136100142240943
+                    ],
+                    "lower_tail": 0.001,
+                    "upper_tail": 1
+                  }
+                }
+              },
+              "rank20_childbirth": {
+                "status": "CONDITIONAL_OBSERVED_LINK_THINNING",
+                "support": {
+                  "strata": 39,
+                  "movable_strata": 30,
+                  "movable_links": 2703,
+                  "movable_retained_links": 2283
+                },
+                "metrics": {
+                  "combined_G": {
+                    "observed": 0.11685155149199693,
+                    "null_mean": 0.11685155149199696,
+                    "observed_minus_null_mean": -2.7755575615628914e-17,
+                    "null_central95": [
+                      0.11685155149199693,
+                      0.11685155149199693
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 1
+                  },
+                  "sire_G": {
+                    "observed": 0.08551241534233636,
+                    "null_mean": 0.08551241534233633,
+                    "observed_minus_null_mean": 2.7755575615628914e-17,
+                    "null_central95": [
+                      0.08551241534233636,
+                      0.08551241534233636
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 1
+                  },
+                  "dam_G": {
+                    "observed": 0.031339136149660565,
+                    "null_mean": 0.03133913614966055,
+                    "observed_minus_null_mean": 1.3877787807814457e-17,
+                    "null_central95": [
+                      0.031339136149660565,
+                      0.031339136149660565
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 1
+                  },
+                  "positive_parents": {
+                    "observed": 35,
+                    "null_mean": 35,
+                    "observed_minus_null_mean": 0,
+                    "null_central95": [
+                      35,
+                      35
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 1
+                  },
+                  "entry_differential": {
+                    "observed": 1.556176447155354,
+                    "null_mean": 1.5561764471553543,
+                    "observed_minus_null_mean": -2.220446049250313e-16,
+                    "null_central95": [
+                      1.556176447155354,
+                      1.556176447155354
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 1
+                  },
+                  "weighted_differential": {
+                    "observed": 1.919687707197245,
+                    "null_mean": 1.9185377706773037,
+                    "observed_minus_null_mean": 0.0011499365199412193,
+                    "null_central95": [
+                      1.9177096789009171,
+                      1.9194308114401963
+                    ],
+                    "lower_tail": 0.995,
+                    "upper_tail": 0.006
+                  },
+                  "inverse_hhi": {
+                    "observed": 11.987161906670979,
+                    "null_mean": 11.997920306309144,
+                    "observed_minus_null_mean": -0.010758399638165272,
+                    "null_central95": [
+                      11.946218774725262,
+                      12.046066099130163
+                    ],
+                    "lower_tail": 0.328,
+                    "upper_tail": 0.674
+                  }
+                }
+              }
+            }
+          },
+          "all_to_age2": {
+            "base": {
+              "positive_parents": 37,
+              "child_links": 2726,
+              "combined_G": 0.10630694416471219,
+              "sire_G": 0.07683192036637755,
+              "dam_G": 0.029475023798334637,
+              "entry_differential": 1.4532042695358163,
+              "weighted_differential": 1.8707151471417842,
+              "inverse_hhi": 13.935967593721283,
+              "status": "OBSERVED_SUBSET",
+              "rank20_exact_expected_G": 0.05880145798925371,
+              "rank20_ratio": 1.8078963991699044
+            },
+            "retained": {
+              "positive_parents": 37,
+              "child_links": 1908,
+              "combined_G": 0.10630694416471219,
+              "sire_G": 0.07683192036637755,
+              "dam_G": 0.029475023798334637,
+              "entry_differential": 1.4532042695358163,
+              "weighted_differential": 1.8590314626626077,
+              "inverse_hhi": 14.593260697019987,
+              "status": "OBSERVED_SUBSET",
+              "rank20_exact_expected_G": 0.05880145798925371,
+              "rank20_ratio": 1.8078963991699044
+            },
+            "status": "OBSERVED_FILTER_DIAGNOSTIC",
+            "retained_link_fraction": 0.6999266324284666,
+            "retained_parent_fraction": 1,
+            "parent_equal_child_retention": 0.7492320387078534,
+            "vector_change": {
+              "delta_G": 0,
+              "aligned_cross_term": 0,
+              "change_vector_squared": 0
+            },
+            "thinning": {
+              "birth_effort_childbirth": {
+                "status": "CONDITIONAL_OBSERVED_LINK_THINNING",
+                "support": {
+                  "strata": 12,
+                  "movable_strata": 12,
+                  "movable_links": 2726,
+                  "movable_retained_links": 1908
+                },
+                "metrics": {
+                  "combined_G": {
+                    "observed": 0.10630694416471219,
+                    "null_mean": 0.10663069190546721,
+                    "observed_minus_null_mean": -0.000323747740755026,
+                    "null_central95": [
+                      0.09995924378027062,
+                      0.11827609481219908
+                    ],
+                    "lower_tail": 0.702,
+                    "upper_tail": 0.701
+                  },
+                  "sire_G": {
+                    "observed": 0.07683192036637755,
+                    "null_mean": 0.07639431054092864,
+                    "observed_minus_null_mean": 0.00043760982544890914,
+                    "null_central95": [
+                      0.06956931091615365,
+                      0.0869210974314375
+                    ],
+                    "lower_tail": 0.736,
+                    "upper_tail": 0.667
+                  },
+                  "dam_G": {
+                    "observed": 0.029475023798334637,
+                    "null_mean": 0.030236381364538583,
+                    "observed_minus_null_mean": -0.0007613575662039455,
+                    "null_central95": [
+                      0.029475023798334637,
+                      0.03238408390927735
+                    ],
+                    "lower_tail": 0.403,
+                    "upper_tail": 1
+                  },
+                  "positive_parents": {
+                    "observed": 37,
+                    "null_mean": 36.18318318318318,
+                    "observed_minus_null_mean": 0.816816816816818,
+                    "null_central95": [
+                      34,
+                      37
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 0.403
+                  },
+                  "entry_differential": {
+                    "observed": 1.4532042695358163,
+                    "null_mean": 1.4655573584497026,
+                    "observed_minus_null_mean": -0.012353088913886312,
+                    "null_central95": [
+                      1.4421261977896997,
+                      1.5221177443675369
+                    ],
+                    "lower_tail": 0.444,
+                    "upper_tail": 0.959
+                  },
+                  "weighted_differential": {
+                    "observed": 1.8590314626626077,
+                    "null_mean": 1.870206736196378,
+                    "observed_minus_null_mean": -0.011175273533770236,
+                    "null_central95": [
+                      1.8608245923027555,
+                      1.8798477005562582
+                    ],
+                    "lower_tail": 0.015,
+                    "upper_tail": 0.986
+                  },
+                  "inverse_hhi": {
+                    "observed": 14.593260697019987,
+                    "null_mean": 14.204326740553443,
+                    "observed_minus_null_mean": 0.38893395646654483,
+                    "null_central95": [
+                      13.940067651360065,
+                      14.488601699943228
+                    ],
+                    "lower_tail": 0.996,
+                    "upper_tail": 0.005
+                  }
+                }
+              },
+              "rank20_childbirth": {
+                "status": "CONDITIONAL_OBSERVED_LINK_THINNING",
+                "support": {
+                  "strata": 39,
+                  "movable_strata": 30,
+                  "movable_links": 2696,
+                  "movable_retained_links": 1878
+                },
+                "metrics": {
+                  "combined_G": {
+                    "observed": 0.10630694416471219,
+                    "null_mean": 0.10647417227122909,
+                    "observed_minus_null_mean": -0.0001672281065168979,
+                    "null_central95": [
+                      0.10630694416471219,
+                      0.11130659053595786
+                    ],
+                    "lower_tail": 0.968,
+                    "upper_tail": 1
+                  },
+                  "sire_G": {
+                    "observed": 0.07683192036637755,
+                    "null_mean": 0.0769699016893124,
+                    "observed_minus_null_mean": -0.00013798132293485477,
+                    "null_central95": [
+                      0.07683192036637755,
+                      0.08092837294222428
+                    ],
+                    "lower_tail": 0.968,
+                    "upper_tail": 1
+                  },
+                  "dam_G": {
+                    "observed": 0.029475023798334637,
+                    "null_mean": 0.02950427058191671,
+                    "observed_minus_null_mean": -0.00002924678358207089,
+                    "null_central95": [
+                      0.029475023798334637,
+                      0.030378217593733575
+                    ],
+                    "lower_tail": 0.968,
+                    "upper_tail": 1
+                  },
+                  "positive_parents": {
+                    "observed": 37,
+                    "null_mean": 36.967967967967965,
+                    "observed_minus_null_mean": 0.03203203203203486,
+                    "null_central95": [
+                      36,
+                      37
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 0.968
+                  },
+                  "entry_differential": {
+                    "observed": 1.4532042695358163,
+                    "null_mean": 1.4528920188890246,
+                    "observed_minus_null_mean": 0.00031225064679163417,
+                    "null_central95": [
+                      1.4501338925022818,
+                      1.4532042695358163
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 0.968
+                  },
+                  "weighted_differential": {
+                    "observed": 1.8590314626626077,
+                    "null_mean": 1.8593461594766898,
+                    "observed_minus_null_mean": -0.00031469681408213823,
+                    "null_central95": [
+                      1.85755687747374,
+                      1.8611652916976293
+                    ],
+                    "lower_tail": 0.372,
+                    "upper_tail": 0.629
+                  },
+                  "inverse_hhi": {
+                    "observed": 14.593260697019987,
+                    "null_mean": 14.552613287863243,
+                    "observed_minus_null_mean": 0.04064740915674392,
+                    "null_central95": [
+                      14.445460260105166,
+                      14.654472264712986
+                    ],
+                    "lower_tail": 0.765,
+                    "upper_tail": 0.237
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "female": {
+        "candidates": 4981,
+        "original": {
+          "positive_parents": 1863,
+          "child_links": 3460,
+          "combined_G": 0.004330578369677483,
+          "sire_G": 0.0039826458888795905,
+          "dam_G": 0.00034793248079789235,
+          "entry_differential": 0.34538167671819964,
+          "weighted_differential": 0.3175459337472189,
+          "inverse_hhi": 1611.2516823687752,
+          "status": "OBSERVED_SUBSET",
+          "rank20_exact_expected_G": 0.0008355332617729246,
+          "rank20_ratio": 5.183011338756754
+        },
+        "child_link_scope": {
+          "age2": 2534,
+          "age3": 3301,
+          "both_ages": 2375,
+          "JRA": 2714
+        },
+        "transitions": {
+          "age2_to_both": {
+            "base": {
+              "positive_parents": 1591,
+              "child_links": 2534,
+              "combined_G": 0.004385615499681187,
+              "sire_G": 0.003940885660656123,
+              "dam_G": 0.00044472983902506334,
+              "entry_differential": 0.32892894900184855,
+              "weighted_differential": 0.286619616953259,
+              "inverse_hhi": 1336.6269775187343,
+              "status": "OBSERVED_SUBSET",
+              "rank20_exact_expected_G": 0.0010237917675798344,
+              "rank20_ratio": 4.283698734996128
+            },
+            "retained": {
+              "positive_parents": 1549,
+              "child_links": 2375,
+              "combined_G": 0.004459866657226523,
+              "sire_G": 0.003998980260612025,
+              "dam_G": 0.0004608863966144975,
+              "entry_differential": 0.3275451762187316,
+              "weighted_differential": 0.2915031919470306,
+              "inverse_hhi": 1300.5821996771963,
+              "status": "OBSERVED_SUBSET",
+              "rank20_exact_expected_G": 0.0010550873029082383,
+              "rank20_ratio": 4.227011968519918
+            },
+            "status": "OBSERVED_FILTER_DIAGNOSTIC",
+            "retained_link_fraction": 0.9372533543804262,
+            "retained_parent_fraction": 0.9736015084852294,
+            "parent_equal_child_retention": 0.9423842447098262,
+            "vector_change": {
+              "delta_G": 0.00007425115754533616,
+              "aligned_cross_term": 0.00003870073138964363,
+              "change_vector_squared": 0.00003555042615569343
+            },
+            "thinning": {
+              "birth_effort_childbirth": {
+                "status": "CONDITIONAL_OBSERVED_LINK_THINNING",
+                "support": {
+                  "strata": 27,
+                  "movable_strata": 27,
+                  "movable_links": 2534,
+                  "movable_retained_links": 2375
+                },
+                "metrics": {
+                  "combined_G": {
+                    "observed": 0.004459866657226523,
+                    "null_mean": 0.0044050539965789556,
+                    "observed_minus_null_mean": 0.00005481266064756747,
+                    "null_central95": [
+                      0.004222616675157369,
+                      0.00460378209040085
+                    ],
+                    "lower_tail": 0.709,
+                    "upper_tail": 0.292
+                  },
+                  "sire_G": {
+                    "observed": 0.003998980260612025,
+                    "null_mean": 0.003939808853513714,
+                    "observed_minus_null_mean": 0.000059171407098311014,
+                    "null_central95": [
+                      0.003755948338711261,
+                      0.004136704390823627
+                    ],
+                    "lower_tail": 0.726,
+                    "upper_tail": 0.275
+                  },
+                  "dam_G": {
+                    "observed": 0.0004608863966144975,
+                    "null_mean": 0.00046524514306524133,
+                    "observed_minus_null_mean": -0.000004358746450743814,
+                    "null_central95": [
+                      0.0004595424861080067,
+                      0.0004711160326651018
+                    ],
+                    "lower_tail": 0.069,
+                    "upper_tail": 0.932
+                  },
+                  "positive_parents": {
+                    "observed": 1549,
+                    "null_mean": 1538.7697697697697,
+                    "observed_minus_null_mean": 10.23023023023029,
+                    "null_central95": [
+                      1529,
+                      1549
+                    ],
+                    "lower_tail": 0.982,
+                    "upper_tail": 0.037
+                  },
+                  "entry_differential": {
+                    "observed": 0.3275451762187316,
+                    "null_mean": 0.32622274258543976,
+                    "observed_minus_null_mean": 0.0013224336332918196,
+                    "null_central95": [
+                      0.3164127952522952,
+                      0.3362215436225597
+                    ],
+                    "lower_tail": 0.599,
+                    "upper_tail": 0.402
+                  },
+                  "weighted_differential": {
+                    "observed": 0.2915031919470306,
+                    "null_mean": 0.28741135815335755,
+                    "observed_minus_null_mean": 0.004091833793673061,
+                    "null_central95": [
+                      0.2759668133529417,
+                      0.29885772209707506
+                    ],
+                    "lower_tail": 0.766,
+                    "upper_tail": 0.235
+                  },
+                  "inverse_hhi": {
+                    "observed": 1300.5821996771963,
+                    "null_mean": 1294.0046798823698,
+                    "observed_minus_null_mean": 6.577519794826458,
+                    "null_central95": [
+                      1284.587793213391,
+                      1303.5879362144674
+                    ],
+                    "lower_tail": 0.909,
+                    "upper_tail": 0.111
+                  }
+                }
+              },
+              "rank20_childbirth": {
+                "status": "CONDITIONAL_OBSERVED_LINK_THINNING",
+                "support": {
+                  "strata": 699,
+                  "movable_strata": 137,
+                  "movable_links": 660,
+                  "movable_retained_links": 509
+                },
+                "metrics": {
+                  "combined_G": {
+                    "observed": 0.004459866657226523,
+                    "null_mean": 0.0044854152464506615,
+                    "observed_minus_null_mean": -0.000025548589224138468,
+                    "null_central95": [
+                      0.004324703309479409,
+                      0.004643896027659024
+                    ],
+                    "lower_tail": 0.378,
+                    "upper_tail": 0.623
+                  },
+                  "sire_G": {
+                    "observed": 0.003998980260612025,
+                    "null_mean": 0.0040197024203880915,
+                    "observed_minus_null_mean": -0.000020722159776066437,
+                    "null_central95": [
+                      0.0038571384962833165,
+                      0.0041780710547263695
+                    ],
+                    "lower_tail": 0.407,
+                    "upper_tail": 0.594
+                  },
+                  "dam_G": {
+                    "observed": 0.0004608863966144975,
+                    "null_mean": 0.0004657128260625705,
+                    "observed_minus_null_mean": -0.000004826429448073007,
+                    "null_central95": [
+                      0.00046083056363864435,
+                      0.0004709431904369297
+                    ],
+                    "lower_tail": 0.029,
+                    "upper_tail": 0.972
+                  },
+                  "positive_parents": {
+                    "observed": 1549,
+                    "null_mean": 1539.5965965965966,
+                    "observed_minus_null_mean": 9.403403403403445,
+                    "null_central95": [
+                      1530,
+                      1549
+                    ],
+                    "lower_tail": 0.98,
+                    "upper_tail": 0.029
+                  },
+                  "entry_differential": {
+                    "observed": 0.3275451762187316,
+                    "null_mean": 0.32754906639113723,
+                    "observed_minus_null_mean": -0.000003890172405651704,
+                    "null_central95": [
+                      0.32100449941869713,
+                      0.33433620369639716
+                    ],
+                    "lower_tail": 0.497,
+                    "upper_tail": 0.504
+                  },
+                  "weighted_differential": {
+                    "observed": 0.2915031919470306,
+                    "null_mean": 0.2916225827823506,
+                    "observed_minus_null_mean": -0.00011939083531997685,
+                    "null_central95": [
+                      0.2908650082731262,
+                      0.29234881829505377
+                    ],
+                    "lower_tail": 0.353,
+                    "upper_tail": 0.648
+                  },
+                  "inverse_hhi": {
+                    "observed": 1300.5821996771963,
+                    "null_mean": 1294.9299069277515,
+                    "observed_minus_null_mean": 5.652292749444769,
+                    "null_central95": [
+                      1286.3161742517477,
+                      1304.1907514450868
+                    ],
+                    "lower_tail": 0.895,
+                    "upper_tail": 0.13
+                  }
+                }
+              }
+            }
+          },
+          "all_to_JRA": {
+            "base": {
+              "positive_parents": 1863,
+              "child_links": 3460,
+              "combined_G": 0.004330578369677483,
+              "sire_G": 0.0039826458888795905,
+              "dam_G": 0.00034793248079789235,
+              "entry_differential": 0.34538167671819964,
+              "weighted_differential": 0.3175459337472189,
+              "inverse_hhi": 1611.2516823687752,
+              "status": "OBSERVED_SUBSET",
+              "rank20_exact_expected_G": 0.0008355332617729246,
+              "rank20_ratio": 5.183011338756754
+            },
+            "retained": {
+              "positive_parents": 1626,
+              "child_links": 2714,
+              "combined_G": 0.005131530009637038,
+              "sire_G": 0.004706788987551338,
+              "dam_G": 0.0004247410220857001,
+              "entry_differential": 0.38703763487242976,
+              "weighted_differential": 0.3955945403169631,
+              "inverse_hhi": 1386.111403838916,
+              "status": "OBSERVED_SUBSET",
+              "rank20_exact_expected_G": 0.0010140733786857957,
+              "rank20_ratio": 5.060314290359663
+            },
+            "status": "OBSERVED_FILTER_DIAGNOSTIC",
+            "retained_link_fraction": 0.784393063583815,
+            "retained_parent_fraction": 0.8727858293075684,
+            "parent_equal_child_retention": 0.7835033100733583,
+            "vector_change": {
+              "delta_G": 0.0008009516399595578,
+              "aligned_cross_term": 0.0006048497135958381,
+              "change_vector_squared": 0.00019610192636371803
+            },
+            "thinning": {
+              "birth_effort_childbirth": {
+                "status": "CONDITIONAL_OBSERVED_LINK_THINNING",
+                "support": {
+                  "strata": 27,
+                  "movable_strata": 27,
+                  "movable_links": 3460,
+                  "movable_retained_links": 2714
+                },
+                "metrics": {
+                  "combined_G": {
+                    "observed": 0.005131530009637038,
+                    "null_mean": 0.004414798180032584,
+                    "observed_minus_null_mean": 0.0007167318296044545,
+                    "null_central95": [
+                      0.004117119701773496,
+                      0.004744000387053721
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 0.001
+                  },
+                  "sire_G": {
+                    "observed": 0.004706788987551338,
+                    "null_mean": 0.004015769879721233,
+                    "observed_minus_null_mean": 0.0006910191078301053,
+                    "null_central95": [
+                      0.0037145777555791953,
+                      0.004343133222252589
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 0.001
+                  },
+                  "dam_G": {
+                    "observed": 0.0004247410220857001,
+                    "null_mean": 0.00039902830031135017,
+                    "observed_minus_null_mean": 0.000025712721774349924,
+                    "null_central95": [
+                      0.00039102638350876424,
+                      0.0004080109792398376
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 0.001
+                  },
+                  "positive_parents": {
+                    "observed": 1626,
+                    "null_mean": 1690.923923923924,
+                    "observed_minus_null_mean": -64.9239239239239,
+                    "null_central95": [
+                      1672,
+                      1710.05
+                    ],
+                    "lower_tail": 0.001,
+                    "upper_tail": 1
+                  },
+                  "entry_differential": {
+                    "observed": 0.38703763487242976,
+                    "null_mean": 0.34242369476704726,
+                    "observed_minus_null_mean": 0.0446139401053825,
+                    "null_central95": [
+                      0.3254878376254542,
+                      0.35939759625591233
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 0.001
+                  },
+                  "weighted_differential": {
+                    "observed": 0.3955945403169631,
+                    "null_mean": 0.3190185565675996,
+                    "observed_minus_null_mean": 0.07657598374936353,
+                    "null_central95": [
+                      0.29775898729414446,
+                      0.3402155938715472
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 0.001
+                  },
+                  "inverse_hhi": {
+                    "observed": 1386.111403838916,
+                    "null_mean": 1441.9894115664345,
+                    "observed_minus_null_mean": -55.87800772751848,
+                    "null_central95": [
+                      1426.3741285824942,
+                      1457.9960411718132
+                    ],
+                    "lower_tail": 0.001,
+                    "upper_tail": 1
+                  }
+                }
+              },
+              "rank20_childbirth": {
+                "status": "CONDITIONAL_OBSERVED_LINK_THINNING",
+                "support": {
+                  "strata": 735,
+                  "movable_strata": 421,
+                  "movable_links": 2333,
+                  "movable_retained_links": 1632
+                },
+                "metrics": {
+                  "combined_G": {
+                    "observed": 0.005131530009637038,
+                    "null_mean": 0.0046023067016677886,
+                    "observed_minus_null_mean": 0.0005292233079692496,
+                    "null_central95": [
+                      0.004304768102395916,
+                      0.0049162845348276665
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 0.001
+                  },
+                  "sire_G": {
+                    "observed": 0.004706788987551338,
+                    "null_mean": 0.00420051678975503,
+                    "observed_minus_null_mean": 0.0005062721977963083,
+                    "null_central95": [
+                      0.0039062771358913005,
+                      0.004514043631465101
+                    ],
+                    "lower_tail": 0.999,
+                    "upper_tail": 0.002
+                  },
+                  "dam_G": {
+                    "observed": 0.0004247410220857001,
+                    "null_mean": 0.0004017899119127595,
+                    "observed_minus_null_mean": 0.0000229511101729406,
+                    "null_central95": [
+                      0.00039425813737415034,
+                      0.0004105230379192998
+                    ],
+                    "lower_tail": 1,
+                    "upper_tail": 0.001
+                  },
+                  "positive_parents": {
+                    "observed": 1626,
+                    "null_mean": 1678.4294294294293,
+                    "observed_minus_null_mean": -52.42942942942932,
+                    "null_central95": [
+                      1661,
+                      1696
+                    ],
+                    "lower_tail": 0.001,
+                    "upper_tail": 1
+                  },
+                  "entry_differential": {
+                    "observed": 0.38703763487242976,
+                    "null_mean": 0.38133883519403516,
+                    "observed_minus_null_mean": 0.005698799678394595,
+                    "null_central95": [
+                      0.3695817589556774,
+                      0.3936173611879289
+                    ],
+                    "lower_tail": 0.824,
+                    "upper_tail": 0.177
+                  },
+                  "weighted_differential": {
+                    "observed": 0.3955945403169631,
+                    "null_mean": 0.3951303337927014,
+                    "observed_minus_null_mean": 0.00046420652426171216,
+                    "null_central95": [
+                      0.39339281145464344,
+                      0.3966724156601207
+                    ],
+                    "lower_tail": 0.711,
+                    "upper_tail": 0.29
+                  },
+                  "inverse_hhi": {
+                    "observed": 1386.111403838916,
+                    "null_mean": 1431.5034604844325,
+                    "observed_minus_null_mean": -45.392056645516504,
+                    "null_central95": [
+                      1417.0169969366916,
+                      1445.9748723989007
+                    ],
+                    "lower_tail": 0.001,
+                    "upper_tail": 1
+                  }
+                }
+              }
+            }
+          },
+          "all_to_age2": {
+            "base": {
+              "positive_parents": 1863,
+              "child_links": 3460,
+              "combined_G": 0.004330578369677483,
+              "sire_G": 0.0039826458888795905,
+              "dam_G": 0.00034793248079789235,
+              "entry_differential": 0.34538167671819964,
+              "weighted_differential": 0.3175459337472189,
+              "inverse_hhi": 1611.2516823687752,
+              "status": "OBSERVED_SUBSET",
+              "rank20_exact_expected_G": 0.0008355332617729246,
+              "rank20_ratio": 5.183011338756754
+            },
+            "retained": {
+              "positive_parents": 1591,
+              "child_links": 2534,
+              "combined_G": 0.004385615499681187,
+              "sire_G": 0.003940885660656123,
+              "dam_G": 0.00044472983902506334,
+              "entry_differential": 0.32892894900184855,
+              "weighted_differential": 0.286619616953259,
+              "inverse_hhi": 1336.6269775187343,
+              "status": "OBSERVED_SUBSET",
+              "rank20_exact_expected_G": 0.0010237917675798344,
+              "rank20_ratio": 4.283698734996128
+            },
+            "status": "OBSERVED_FILTER_DIAGNOSTIC",
+            "retained_link_fraction": 0.7323699421965318,
+            "retained_parent_fraction": 0.8539989264626946,
+            "parent_equal_child_retention": 0.7241009125067096,
+            "vector_change": {
+              "delta_G": 0.00005503713000370395,
+              "aligned_cross_term": -0.0001246923257269494,
+              "change_vector_squared": 0.0001797294557306523
+            },
+            "thinning": {
+              "birth_effort_childbirth": {
+                "status": "CONDITIONAL_OBSERVED_LINK_THINNING",
+                "support": {
+                  "strata": 27,
+                  "movable_strata": 27,
+                  "movable_links": 3460,
+                  "movable_retained_links": 2534
+                },
+                "metrics": {
+                  "combined_G": {
+                    "observed": 0.004385615499681187,
+                    "null_mean": 0.004711861703407407,
+                    "observed_minus_null_mean": -0.00032624620372622044,
+                    "null_central95": [
+                      0.004302371543936338,
+                      0.005120755685276815
+                    ],
+                    "lower_tail": 0.067,
+                    "upper_tail": 0.934
+                  },
+                  "sire_G": {
+                    "observed": 0.003940885660656123,
+                    "null_mean": 0.004276772382264871,
+                    "observed_minus_null_mean": -0.00033588672160874723,
+                    "null_central95": [
+                      0.00387044940985136,
+                      0.004684041663999632
+                    ],
+                    "lower_tail": 0.06,
+                    "upper_tail": 0.941
+                  },
+                  "dam_G": {
+                    "observed": 0.00044472983902506334,
+                    "null_mean": 0.00043508932114253725,
+                    "observed_minus_null_mean": 0.000009640517882526084,
+                    "null_central95": [
+                      0.00042435091872091113,
+                      0.00044572362595939063
+                    ],
+                    "lower_tail": 0.962,
+                    "upper_tail": 0.039
+                  },
+                  "positive_parents": {
+                    "observed": 1591,
+                    "null_mean": 1617.8958958958958,
+                    "observed_minus_null_mean": -26.89589589589582,
+                    "null_central95": [
+                      1598,
+                      1639
+                    ],
+                    "lower_tail": 0.005,
+                    "upper_tail": 0.998
+                  },
+                  "entry_differential": {
+                    "observed": 0.32892894900184855,
+                    "null_mean": 0.33827420955888565,
+                    "observed_minus_null_mean": -0.009345260557037105,
+                    "null_central95": [
+                      0.32101736947021337,
+                      0.35439285788697905
+                    ],
+                    "lower_tail": 0.144,
+                    "upper_tail": 0.857
+                  },
+                  "weighted_differential": {
+                    "observed": 0.286619616953259,
+                    "null_mean": 0.31614925938509886,
+                    "observed_minus_null_mean": -0.029529642431839864,
+                    "null_central95": [
+                      0.2942713903396516,
+                      0.3370769033710311
+                    ],
+                    "lower_tail": 0.004,
+                    "upper_tail": 0.997
+                  },
+                  "inverse_hhi": {
+                    "observed": 1336.6269775187343,
+                    "null_mean": 1372.6551379231255,
+                    "observed_minus_null_mean": -36.0281604043912,
+                    "null_central95": [
+                      1354.1029101644876,
+                      1391.0649913344887
+                    ],
+                    "lower_tail": 0.001,
+                    "upper_tail": 1
+                  }
+                }
+              },
+              "rank20_childbirth": {
+                "status": "CONDITIONAL_OBSERVED_LINK_THINNING",
+                "support": {
+                  "strata": 735,
+                  "movable_strata": 464,
+                  "movable_links": 2665,
+                  "movable_retained_links": 1794
+                },
+                "metrics": {
+                  "combined_G": {
+                    "observed": 0.004385615499681187,
+                    "null_mean": 0.0046919806510305655,
+                    "observed_minus_null_mean": -0.0003063651513493786,
+                    "null_central95": [
+                      0.0043326236946740595,
+                      0.00507097387749786
+                    ],
+                    "lower_tail": 0.057,
+                    "upper_tail": 0.944
+                  },
+                  "sire_G": {
+                    "observed": 0.003940885660656123,
+                    "null_mean": 0.00425546537604142,
+                    "observed_minus_null_mean": -0.00031457971538529673,
+                    "null_central95": [
+                      0.003899168432501677,
+                      0.004629055005064728
+                    ],
+                    "lower_tail": 0.05,
+                    "upper_tail": 0.951
+                  },
+                  "dam_G": {
+                    "observed": 0.00044472983902506334,
+                    "null_mean": 0.0004365152749891448,
+                    "observed_minus_null_mean": 0.000008214564035918543,
+                    "null_central95": [
+                      0.0004274807843318637,
+                      0.00044643059583811495
+                    ],
+                    "lower_tail": 0.951,
+                    "upper_tail": 0.05
+                  },
+                  "positive_parents": {
+                    "observed": 1591,
+                    "null_mean": 1611.2882882882882,
+                    "observed_minus_null_mean": -20.288288288288186,
+                    "null_central95": [
+                      1592.95,
+                      1629
+                    ],
+                    "lower_tail": 0.02,
+                    "upper_tail": 0.985
+                  },
+                  "entry_differential": {
+                    "observed": 0.32892894900184855,
+                    "null_mean": 0.32313087721977785,
+                    "observed_minus_null_mean": 0.005798071782070702,
+                    "null_central95": [
+                      0.3111706927927734,
+                      0.3359471402429736
+                    ],
+                    "lower_tail": 0.832,
+                    "upper_tail": 0.169
+                  },
+                  "weighted_differential": {
+                    "observed": 0.286619616953259,
+                    "null_mean": 0.2871589475401257,
+                    "observed_minus_null_mean": -0.0005393305868667264,
+                    "null_central95": [
+                      0.2852438501582655,
+                      0.2891022038490457
+                    ],
+                    "lower_tail": 0.306,
+                    "upper_tail": 0.695
+                  },
+                  "inverse_hhi": {
+                    "observed": 1336.6269775187343,
+                    "null_mean": 1364.3043265374154,
+                    "observed_minus_null_mean": -27.67734901868107,
+                    "null_central95": [
+                      1347.849706129303,
+                      1380.3000859845229
+                    ],
+                    "lower_tail": 0.001,
+                    "upper_tail": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "limits": [
+      "Previously observed children only, no never-raced denominator or registered reproduction.",
+      "Random thinning conditions on source observed link counts; no causal mechanism or independent validation.",
+      "Role-specific exploratory null diagnostics, no direct sex comparison."
+    ]
+  }
+}

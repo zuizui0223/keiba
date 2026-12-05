@@ -27,3 +27,7 @@ PR163 implements [private registry intake and descriptive stage validation](REGI
 
 ## External validation search (2026-12-05)
 [PR164 intake](EXTERNAL_COHORT_INTAKE_RESULTS_20261205.md) found suitable external source candidates, but file access blocked in this environment. No independent effect estimate. Published external associations motivate explicit observation-stage modeling; they do not promote any claim tier or establish a between-region interaction. v0.11 updates literature/context only. No additional shrinkage searches, actual registry linkage, rights clearance or main merge.
+
+
+## Observed record-filter sensitivity (2026-12-05)
+[PR165](OFFSPRING_OBSERVATION_FILTER_RESULTS_20261205.md) does not support the frozen female age2→both-age combined-G departure. Secondary female JRA-only G exceeds fine random-link thinning, but represented parent count is also smaller and the candidate-null ratio does not increase. This is evidence of record-domain sensitivity within the original observed children, not survival, breeding or a change in genetic selection. Original all-circuit endpoint and A–E hierarchy unchanged. One targeted parent-block placement sensitivity may separate count concentration from family alignment; do not pursue alternative filters to obtain positive results. Registration, rights and independent validation remain HOLD.

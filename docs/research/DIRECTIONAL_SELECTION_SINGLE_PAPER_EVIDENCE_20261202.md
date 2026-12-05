@@ -54,3 +54,7 @@ PR163 [handoff](REGISTERED_OFFSPRING_VALIDATION_HANDOFF_20261205.md) specifies l
 
 ## External cohort intake (2026-12-05)
 [Protocol](EXTERNAL_COHORT_INTAKE_PROTOCOL_20261205.md), [results](EXTERNAL_COHORT_INTAKE_RESULTS_20261205.md). Four published Dryad archives identified, seven file links all HTTP 403 in automated intake; no source bytes or new results. Synthetic/local guards passed; automatic download on push disabled after one unintended retry. Published studies Fawcett 2021 and Hill 2022/2023 support treating reproduction and racing observation as distinct stages, not independent validation of Japanese family association. v0.11 literature/limitations only, estimates and model freeze unchanged.
+
+
+## PR165 observation-filter diagnostic (2026-12-05)
+All original PR143/151 gates passed. Female age2→both primary G .004386→.004460, fine upper .623 unresolved. Female all→JRA secondary G .004331→.005132, fine thinning mean .004602, upper .001; fewer represented parents than null (1,626 vs 1,678.43), lower inverse HHI, continuous performance within fine null. Candidate rank20 ratio 5.183→5.060 (changing denominator). Male fine binary JRA null degenerate. No causal selection, actual breeding or survival. [Results](OFFSPRING_OBSERVATION_FILTER_RESULTS_20261205.md); v0.12 supplementary diagnostic, original all-circuit endpoint retained. No rights clearance.

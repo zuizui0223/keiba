@@ -1,0 +1,44 @@
+name: Observed offspring record filter sensitivity
+on:
+  push:
+    branches: [analysis/offspring-observation-filter-20261205]
+    paths:
+      - "scripts/ecology_japan_offspring_observation_filter.py"
+      - ".github/workflows/ecology-japan-offspring-observation-filter.yml"
+      - "docs/research/OFFSPRING_OBSERVATION_FILTER_PROTOCOL_20261205.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  observed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONUNBUFFERED: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3
+      - run: python scripts/ecology_japan_offspring_observation_filter.py --self-test
+      - name: Reuse pinned original archive
+        run: |
+          mkdir -p tmp/private
+          chmod 700 tmp/private
+          PYTHONPATH=scripts python - <<'PY'
+          from pathlib import Path
+          from ecology_japan_archive_forward import download
+          download(Path("tmp/private/old.zip"))
+          PY
+      - run: python scripts/ecology_japan_offspring_observation_filter.py --archive tmp/private/old.zip --receipt143 docs/evidence/context-directional-representation-20261201.json --receipt151 docs/evidence/lineage-entry-assessment-20261202.json --output tmp/offspring-observation-filter-aggregate.json
+      - if: always()
+        run: rm -rf tmp/private
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offspring-observation-filter-aggregate-only
+          path: tmp/offspring-observation-filter-aggregate.json
+          if-no-files-found: error
+          retention-days: 14
