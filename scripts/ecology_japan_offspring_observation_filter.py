@@ -115,7 +115,7 @@ def child_summary(old,children):
     if v.birth_n.ne(1).any() or set(v.horse)!=set(children):raise ValueError("HOLD_CHILD_PROFILE")
     return v
 
-def analyze(old,r143,r151):
+def analyze(old,r143,r151,placement_hook=None):
     cap={}
     def hook(c,e,ch):cap.update(c=c,edges=e,child=ch)
     p=representation(old,edge_hook=hook);prior=json.loads(r143.read_text())["result"]["representation"]
@@ -158,6 +158,7 @@ def analyze(old,r143,r151):
             "child_link_scope":{"age2":int(a2.sum()),"age3":int(a3.sum()),"both_ages":int((a2&a3).sum()),"JRA":int(j.sum())},
             "transitions":{name:transition(a,q,b,t,cells,groups,fine,SEED+22000+1000*i+500*k)
                for k,(name,b,t) in enumerate([("age2_to_both",a2,a2&a3),("all_to_JRA",all_,j),("all_to_age2",all_,a2)])}}
+        if placement_hook is not None:placement_hook(sex,a,w,q,cells,groups,fine,out[sex])
     return {"status":"OFFSPRING_OBSERVATION_FILTER","source_sha256":SOURCE_SHA,"PR143_PR151_parity":True,"results":out,
         "limits":["Previously observed children only, no never-raced denominator or registered reproduction.",
                   "Random thinning conditions on source observed link counts; no causal mechanism or independent validation.",
