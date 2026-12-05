@@ -1,0 +1,29 @@
+name: External open research cohort intake
+on:
+  push:
+    branches: [analysis/external-cohort-intake-20261205]
+    paths:
+      - "scripts/audit_external_horse_cohorts.py"
+      - "docs/research/EXTERNAL_COHORT_INTAKE_PROTOCOL_20261205.md"
+      - ".github/workflows/external-horse-cohort-intake.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install openpyxl==3.1.5
+      - run: python scripts/audit_external_horse_cohorts.py --self-test
+      - run: python scripts/audit_external_horse_cohorts.py --output tmp/external-cohort-intake.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-cohort-intake-aggregate-only
+          path: tmp/external-cohort-intake.json
+          if-no-files-found: error
+          retention-days: 14
