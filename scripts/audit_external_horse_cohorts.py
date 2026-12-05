@@ -56,14 +56,22 @@ def inspect(b,kind):
         w.close()
         return {"sheets":out}
     raise ValueError("UNKNOWN_FORMAT")
-def one(item):
+def one(item,local=None):
     key,doi,name,fid,kind,limit=item
     url="https://datadryad.org/downloads/file_stream/"+str(fid)
     out={"source_key":key,"doi":doi,"file":name,"url":url}
     try:
-        req=urllib.request.Request(url,headers={"User-Agent":"Academic reproducibility source audit/1.0"})
-        with urllib.request.urlopen(req,timeout=90) as r:
-            b=r.read(limit+1)
+        if local is not None:
+            # Each DOI has its own directory to avoid duplicate README filenames.
+            path=local/doi.split("/",1)[1]/name
+            if path.is_symlink() or not path.resolve().is_relative_to(local.resolve()):raise ValueError("UNSAFE_LOCAL_PATH")
+            with path.open("rb") as src:b=src.read(limit+1)
+            out["acquisition"]="user_supplied_local_file"
+        else:
+            req=urllib.request.Request(url,headers={"User-Agent":"Academic reproducibility source audit/1.0"})
+            with urllib.request.urlopen(req,timeout=90) as r:
+                b=r.read(limit+1)
+            out["acquisition"]="official_file_link"
         if len(b)>limit:raise ValueError("DOWNLOAD_CAP")
         if not b:raise ValueError("EMPTY_FILE")
         out.update(bytes=len(b),sha256=sha(b))
@@ -82,15 +90,20 @@ def self_test():
     try:inspect(b"<!DOCTYPE html>not data","table")
     except ValueError as e:assert str(e)=="HTML_NOT_DATA"
     else:raise AssertionError("HTML accepted")
-    print("Synthetic schema/header and HTML guards passed")
+    with tempfile.TemporaryDirectory() as td:
+        root=Path(td);p=root/"dryad.test";p.mkdir()
+        f=p/"toy.csv";f.write_text("horse_id,sex,FROH,races\nabc,M,.25,4\n",encoding="utf-8")
+        r=one(("test","10.5061/dryad.test","toy.csv",1,"table",1024),root)
+        assert r["status"]=="INTAKE_SCHEMA_ONLY" and r["acquisition"]=="user_supplied_local_file"
+    print("Synthetic schema/header, HTML and local intake guards passed")
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");p.add_argument("--output",type=Path)
+    p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");p.add_argument("--output",type=Path);p.add_argument("--local-dir",type=Path)
     a=p.parse_args()
     if a.self_test:self_test();return
     if not a.output:p.error("--output required")
     results=[]
     for f in FILES:
-        r=one(f);results.append(r);print(json.dumps(r,allow_nan=False),flush=True)
+        r=one(f,a.local_dir);results.append(r);print(json.dumps(r,allow_nan=False),flush=True)
     out={"status":"EXTERNAL_COHORT_INTAKE","results":results,
          "limits":["Metadata/schema only; no actual reproductive census or independent empirical result.",
                    "File identities based on documented Dryad links; semantics and exact analytical support still require review.",
