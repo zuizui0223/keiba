@@ -50,3 +50,7 @@ Exact PR160/161 replay. Same female k3 CP primary kappa=.5: assessment .007080 [
 
 ## Registry-stage validation readiness (2026-12-05)
 PR163 [handoff](REGISTERED_OFFSPRING_VALIDATION_HANDOFF_20261205.md) specifies licensed private input for original candidate cohort and separates breeding status, service, registered offspring and observed racing links. [Synthetic QA](REGISTRY_STAGE_VALIDATION_QA_20261205.md): 380 integer HHI boundary checks and synthetic stage/coverage/linkage oracles passed. No actual registry data, independent validation, rights clearance or new empirical estimates. Existing v0.10 frozen; no new external numerical data in the public repo.
+
+
+## External cohort intake (2026-12-05)
+[Protocol](EXTERNAL_COHORT_INTAKE_PROTOCOL_20261205.md), [results](EXTERNAL_COHORT_INTAKE_RESULTS_20261205.md). Four published Dryad archives identified, seven file links all HTTP 403 in automated intake; no source bytes or new results. Synthetic/local guards passed; automatic download on push disabled after one unintended retry. Published studies Fawcett 2021 and Hill 2022/2023 support treating reproduction and racing observation as distinct stages, not independent validation of Japanese family association. v0.11 literature/limitations only, estimates and model freeze unchanged.

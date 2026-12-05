@@ -23,3 +23,7 @@ Current title is an internal editorial choice (v0.10): Experience-dependent asse
 
 ## 2026-12-05 readiness update
 PR163 implements [private registry intake and descriptive stage validation](REGISTERED_OFFSPRING_VALIDATION_HANDOFF_20261205.md); [synthetic QA passed](REGISTRY_STAGE_VALIDATION_QA_20261205.md). No new empirical claim. Published national father-group counts are descriptive context only and not a matched denominator. Keep A–E hierarchy, model freeze, v0.10 manuscript and figures unchanged. Actual data rights, registry linkage, independent validation and submission remain HOLD.
+
+
+## External validation search (2026-12-05)
+[PR164 intake](EXTERNAL_COHORT_INTAKE_RESULTS_20261205.md) found suitable external source candidates, but file access blocked in this environment. No independent effect estimate. Published external associations motivate explicit observation-stage modeling; they do not promote any claim tier or establish a between-region interaction. v0.11 updates literature/context only. No additional shrinkage searches, actual registry linkage, rights clearance or main merge.
