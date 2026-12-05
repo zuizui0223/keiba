@@ -46,3 +46,7 @@ Same female k3 CP support: joint fractional gains -.005629 assessment and .04209
 
 ## PR162 calibrated shrinkage (2026-12-04)
 Exact PR160/161 replay. Same female k3 CP primary kappa=.5: assessment .007080 [−.018399,.034852], entry .036447 [.004304,.068241], paired .029367 [−.003266,.058083] conditional sire. Dam interval positive, sensitivity only. Female CP calibrated point contrasts positive but all three k3 sire intervals include zero. Entry gain supported at .5/2. CPQ secondary contrasts supported across female calibration lanes; entry alone unresolved in k3 .5 CPQ. Male pooled HOLD. [Results](CURVATURE_MATCHED_LINEAGE_RESULTS_20261204.md). v0.10 revises title/abstract/discussion and freezes shrinkage variants. Stronger conclusion is observed entry family structure beyond measured performance; universal cross-endpoint contrast not established. [Claim hierarchy](DIRECTIONAL_SELECTION_CLAIM_HIERARCHY_20261204.md).
+
+
+## Registry-stage validation readiness (2026-12-05)
+PR163 [handoff](REGISTERED_OFFSPRING_VALIDATION_HANDOFF_20261205.md) specifies licensed private input for original candidate cohort and separates breeding status, service, registered offspring and observed racing links. [Synthetic QA](REGISTRY_STAGE_VALIDATION_QA_20261205.md): 380 integer HHI boundary checks and synthetic stage/coverage/linkage oracles passed. No actual registry data, independent validation, rights clearance or new empirical estimates. Existing v0.10 frozen; no new external numerical data in the public repo.

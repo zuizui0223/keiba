@@ -19,3 +19,7 @@ Current title is an internal editorial choice (v0.10): Experience-dependent asse
 2. Secure or validate registered breeding/foal records on the original candidate cohort, with explicit offspring registration and race observation stages; preserve existing acquisition HOLD, do not scrape or contact provider without authorization.
 3. Establish genuinely independent validation data and preregister a limited set of claims and uncertainty methods. If registration access fails, narrow to observed racing-offspring representation and ascertainment, not evolution of genetic fitness.
 4. Only then choose submission venue and format. No main merge or submission performed.
+
+
+## 2026-12-05 readiness update
+PR163 implements [private registry intake and descriptive stage validation](REGISTERED_OFFSPRING_VALIDATION_HANDOFF_20261205.md); [synthetic QA passed](REGISTRY_STAGE_VALIDATION_QA_20261205.md). No new empirical claim. Published national father-group counts are descriptive context only and not a matched denominator. Keep A–E hierarchy, model freeze, v0.10 manuscript and figures unchanged. Actual data rights, registry linkage, independent validation and submission remain HOLD.

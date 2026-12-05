@@ -31,3 +31,7 @@ B=registered breeding participation in window; F=distinct registered offspring b
 
 ## Release decision
 HOLD: source permissions, registry access, observation-stage identification, actual genetic response, independent replication. Existing public drafts are not approved release. Do not send the inquiry, change repository visibility, or upload raw registry records without user authorization.
+
+
+## 2026-12-05 handoff
+[Registered-offspring validation handoff](REGISTERED_OFFSPRING_VALIDATION_HANDOFF_20261205.md) freezes the exact foal/mating/observation windows, private file schema, unknown-versus-zero rules, child-link subset gate and descriptive stage accounting. [Synthetic QA](REGISTRY_STAGE_VALIDATION_QA_20261205.md) passed (380 exact partial-HHI boundary cases). Official annual father-group registration summaries have been located as contextual sources, not candidate-matched validation. JAIRS's use notice requires permission for external use; no new external numerical data or derived provider statistics committed. The original inquiry draft remains unsent. Both registry and upstream racing archive permission gates remain unresolved.
