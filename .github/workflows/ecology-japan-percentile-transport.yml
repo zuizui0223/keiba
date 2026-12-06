@@ -1,0 +1,30 @@
+name: Frozen historical competitive percentile transport
+on:
+  push:
+    branches: [analysis/competitive-benchmark-shift-20261206]
+    paths:
+      - "scripts/ecology_japan_percentile_transport.py"
+      - ".github/workflows/ecology-japan-percentile-transport.yml"
+permissions:
+  contents: read
+jobs:
+  transport:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install numpy==2.2.6 pandas==2.2.3
+      - run: python scripts/ecology_japan_historical_speed.py --self-test
+      - run: python scripts/ecology_japan_percentile_transport.py --self-test
+      - run: python scripts/ecology_japan_percentile_transport.py --output tmp/percentile-transport-aggregate.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: percentile-transport-aggregate-only
+          path: tmp/percentile-transport-aggregate.json
+          if-no-files-found: error
+          retention-days: 14
