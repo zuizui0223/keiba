@@ -1,0 +1,293 @@
+{
+  "source_commit": "815ee2eef9279c9ea68ea6357457689aa5db6377",
+  "run_id": 47531628158,
+  "job_id": 145709889445,
+  "artifact_id": 15937228042,
+  "artifact_digest": "sha256:3a3e74c4900ff63763b5ff9cb68c6cd027909af31a01e35e8cbac80cacb46401",
+  "verification": "Successful job output and artifact metadata/upload-log digest agree; ZIP bytes not independently extracted.",
+  "result": {
+    "status": "JRA_PARENT_BLOCK_PLACEMENT",
+    "source_sha256": "c72d280ce82b583686caca6773fd1a7589917f9b10b96a25f8d4e96f9b7a4a8f",
+    "PR165_replay": true,
+    "results": {
+      "male": {
+        "base_child_links": 2726,
+        "retained_child_links": 2294,
+        "retained_parents": 35,
+        "nulls": {
+          "birth_effort_exact_B": {
+            "support": {
+              "strata": 44,
+              "mixed_binary_strata": 0,
+              "mixed_binary_parents": 0,
+              "mixed_binary_positive": 0,
+              "mixed_binary_zero": 0,
+              "mixed_binary_sire_groups": 0,
+              "movable_vector_strata": 1,
+              "movable_vector_parents": 2
+            },
+            "observed": {
+              "positive_parents": 35,
+              "child_links": 2294,
+              "combined_G": 0.11685155149199693,
+              "sire_G": 0.08551241534233636,
+              "dam_G": 0.031339136149660565,
+              "entry_differential": 1.556176447155354,
+              "weighted_differential": 1.919687707197245,
+              "inverse_hhi": 11.987161906670979
+            },
+            "exact_expected_G": {
+              "combined_G": 0.11685155149199697,
+              "sire_G": 0.0855124153423364,
+              "dam_G": 0.031339136149660565
+            },
+            "status": "HOLD_PARENT_BLOCK_SUPPORT"
+          },
+          "rank20_exact_B": {
+            "support": {
+              "strata": 334,
+              "mixed_binary_strata": 0,
+              "mixed_binary_parents": 0,
+              "mixed_binary_positive": 0,
+              "mixed_binary_zero": 0,
+              "mixed_binary_sire_groups": 0,
+              "movable_vector_strata": 0,
+              "movable_vector_parents": 0
+            },
+            "observed": {
+              "positive_parents": 35,
+              "child_links": 2294,
+              "combined_G": 0.11685155149199693,
+              "sire_G": 0.08551241534233636,
+              "dam_G": 0.031339136149660565,
+              "entry_differential": 1.556176447155354,
+              "weighted_differential": 1.919687707197245,
+              "inverse_hhi": 11.987161906670979
+            },
+            "exact_expected_G": {
+              "combined_G": 0.11685155149199697,
+              "sire_G": 0.0855124153423364,
+              "dam_G": 0.031339136149660565
+            },
+            "status": "HOLD_PARENT_BLOCK_SUPPORT"
+          }
+        }
+      },
+      "female": {
+        "base_child_links": 3460,
+        "retained_child_links": 2714,
+        "retained_parents": 1626,
+        "nulls": {
+          "birth_effort_exact_B": {
+            "support": {
+              "strata": 72,
+              "mixed_binary_strata": 55,
+              "mixed_binary_parents": 1636,
+              "mixed_binary_positive": 1399,
+              "mixed_binary_zero": 237,
+              "mixed_binary_sire_groups": 207,
+              "movable_vector_strata": 63,
+              "movable_vector_parents": 1863
+            },
+            "observed": {
+              "positive_parents": 1626,
+              "child_links": 2714,
+              "combined_G": 0.005131530009637038,
+              "sire_G": 0.004706788987551338,
+              "dam_G": 0.0004247410220857001,
+              "entry_differential": 0.38703763487242976,
+              "weighted_differential": 0.3955945403169631,
+              "inverse_hhi": 1386.111403838916
+            },
+            "exact_expected_G": {
+              "combined_G": 0.004464410236340026,
+              "sire_G": 0.004044631719526567,
+              "dam_G": 0.0004197785168134591
+            },
+            "status": "CONDITIONAL_PARENT_BLOCK_PLACEMENT",
+            "metrics": {
+              "combined_G": {
+                "observed": 0.005131530009637038,
+                "null_mean": 0.004470284245507835,
+                "observed_minus_null_mean": 0.000661245764129203,
+                "null_central95": [
+                  0.004070384870073928,
+                  0.004851842072083196
+                ],
+                "lower_tail": 1,
+                "upper_tail": 0.001,
+                "degenerate": false
+              },
+              "sire_G": {
+                "observed": 0.004706788987551338,
+                "null_mean": 0.004050210265817263,
+                "observed_minus_null_mean": 0.0006565787217340758,
+                "null_central95": [
+                  0.003650940448426226,
+                  0.004428568424798349
+                ],
+                "lower_tail": 1,
+                "upper_tail": 0.001,
+                "degenerate": false
+              },
+              "dam_G": {
+                "observed": 0.0004247410220857001,
+                "null_mean": 0.00042007397969057175,
+                "observed_minus_null_mean": 0.000004667042395128343,
+                "null_central95": [
+                  0.00041362370972443434,
+                  0.00042624735254658176
+                ],
+                "lower_tail": 0.93,
+                "upper_tail": 0.071,
+                "degenerate": false
+              },
+              "entry_differential": {
+                "observed": 0.38703763487242976,
+                "null_mean": 0.3413754347706033,
+                "observed_minus_null_mean": 0.04566220010182648,
+                "null_central95": [
+                  0.3208163207493634,
+                  0.36183581369502854
+                ],
+                "lower_tail": 1,
+                "upper_tail": 0.001,
+                "degenerate": false
+              },
+              "weighted_differential": {
+                "observed": 0.3955945403169631,
+                "null_mean": 0.3192933212236584,
+                "observed_minus_null_mean": 0.07630121909330473,
+                "null_central95": [
+                  0.29381953927869087,
+                  0.34322128133655827
+                ],
+                "lower_tail": 1,
+                "upper_tail": 0.001,
+                "degenerate": false
+              },
+              "inverse_hhi": {
+                "observed": 1386.111403838916,
+                "null_mean": 1386.1114038389164,
+                "observed_minus_null_mean": -4.547473508864641e-13,
+                "null_central95": [
+                  1386.111403838916,
+                  1386.111403838916
+                ],
+                "lower_tail": 1,
+                "upper_tail": 1,
+                "degenerate": true
+              }
+            }
+          },
+          "rank20_exact_B": {
+            "support": {
+              "strata": 1241,
+              "mixed_binary_strata": 120,
+              "mixed_binary_parents": 378,
+              "mixed_binary_positive": 237,
+              "mixed_binary_zero": 141,
+              "mixed_binary_sire_groups": 111,
+              "movable_vector_strata": 246,
+              "movable_vector_parents": 749
+            },
+            "observed": {
+              "positive_parents": 1626,
+              "child_links": 2714,
+              "combined_G": 0.005131530009637038,
+              "sire_G": 0.004706788987551338,
+              "dam_G": 0.0004247410220857001,
+              "entry_differential": 0.38703763487242976,
+              "weighted_differential": 0.3955945403169631,
+              "inverse_hhi": 1386.111403838916
+            },
+            "exact_expected_G": {
+              "combined_G": 0.004741842301417985,
+              "sire_G": 0.004318995748357217,
+              "dam_G": 0.00042284655306076764
+            },
+            "status": "CONDITIONAL_PARENT_BLOCK_PLACEMENT",
+            "metrics": {
+              "combined_G": {
+                "observed": 0.005131530009637038,
+                "null_mean": 0.004738380518272412,
+                "observed_minus_null_mean": 0.0003931494913646258,
+                "null_central95": [
+                  0.004488941619726316,
+                  0.004983062535764811
+                ],
+                "lower_tail": 1,
+                "upper_tail": 0.001,
+                "degenerate": false
+              },
+              "sire_G": {
+                "observed": 0.004706788987551338,
+                "null_mean": 0.0043153678537248994,
+                "observed_minus_null_mean": 0.00039142113382643895,
+                "null_central95": [
+                  0.0040669494180709,
+                  0.004558579899280599
+                ],
+                "lower_tail": 1,
+                "upper_tail": 0.001,
+                "degenerate": false
+              },
+              "dam_G": {
+                "observed": 0.0004247410220857001,
+                "null_mean": 0.0004230126645475129,
+                "observed_minus_null_mean": 0.000001728357538187202,
+                "null_central95": [
+                  0.0004183570071947442,
+                  0.00042737977128678116
+                ],
+                "lower_tail": 0.761,
+                "upper_tail": 0.24,
+                "degenerate": false
+              },
+              "entry_differential": {
+                "observed": 0.38703763487242976,
+                "null_mean": 0.38760502798751345,
+                "observed_minus_null_mean": -0.0005673931150836919,
+                "null_central95": [
+                  0.38661219288813986,
+                  0.38858630212856893
+                ],
+                "lower_tail": 0.129,
+                "upper_tail": 0.872,
+                "degenerate": false
+              },
+              "weighted_differential": {
+                "observed": 0.3955945403169631,
+                "null_mean": 0.39581974541279724,
+                "observed_minus_null_mean": -0.0002252050958341245,
+                "null_central95": [
+                  0.39458056575102796,
+                  0.3970564785798054
+                ],
+                "lower_tail": 0.358,
+                "upper_tail": 0.643,
+                "degenerate": false
+              },
+              "inverse_hhi": {
+                "observed": 1386.111403838916,
+                "null_mean": 1386.1114038389164,
+                "observed_minus_null_mean": -4.547473508864641e-13,
+                "null_central95": [
+                  1386.111403838916,
+                  1386.111403838916
+                ],
+                "lower_tail": 1,
+                "upper_tail": 1,
+                "degenerate": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "limits": [
+      "Conditional placement of observed retained counts, not biological survival or reproduction.",
+      "Secondary follow-up, same source, no independent validation or causal genetics."
+    ]
+  }
+}

@@ -1,0 +1,3683 @@
+{
+  "source_commit": "9f5d600eac4d5db457aa02fd0cc886d9f7f073c2",
+  "run_id": 46635864968,
+  "job_id": 142602067034,
+  "artifact_id": 15480784599,
+  "artifact_digest": "sha256:be9b2b79538d76233c88baa8bf821ca89622a9c822d3939c29d3c36721d9c693",
+  "verification": "Job output and upload-log/metadata digest agree; ZIP bytes not independently extracted.",
+  "result": {
+    "status": "COVERAGE_ROBUSTNESS",
+    "PR143_PR145_parity": true,
+    "source_sha256": "c72d280ce82b583686caca6773fd1a7589917f9b10b96a25f8d4e96f9b7a4a8f",
+    "second_csv_sha256": "f3f585bf3ed7822e6a0a8d7d4bc6cb41c08c1026c17b210aaaba12e810c03f4e",
+    "reference_audit": {
+      "classified_scope": 239662,
+      "valid_keys": 239662,
+      "ambiguous_key_rows": 0,
+      "valid_races": 16053,
+      "valid_rows": 231036,
+      "complete_quote_rows": 231036,
+      "speed_primary_supported_rows": 41665,
+      "speed_no_month_supported_rows": 162239
+    },
+    "join_audit": {
+      "old_candidate_starts": 99987,
+      "old_candidate_horses": 10827,
+      "old_complete_event_keys": 99987,
+      "old_ambiguous_key_rows": 0,
+      "event_runner_matches": 99596,
+      "comparable_sex_rows": 99596,
+      "sex_disagreement_rows": 0,
+      "identity_context_matches": 96515,
+      "rank_disagreement_rows": 0,
+      "rank_agree_matches": 96515,
+      "quote_matched_rows": 96515
+    },
+    "pooling": [
+      {
+        "fold": 0,
+        "train": 187519,
+        "test": 43517,
+        "supported": 43418,
+        "class_supported": 43407,
+        "solver": {
+          "columns": 829,
+          "residual": 2.2130932413388792e-14,
+          "solver": "sparse_direct"
+        },
+        "class_solver": {
+          "columns": 993,
+          "residual": 2.6851775555353722e-14,
+          "solver": "sparse_direct"
+        }
+      },
+      {
+        "fold": 1,
+        "train": 184502,
+        "test": 46534,
+        "supported": 46422,
+        "class_supported": 46390,
+        "solver": {
+          "columns": 822,
+          "residual": 2.5505165859847475e-14,
+          "solver": "sparse_direct"
+        },
+        "class_solver": {
+          "columns": 986,
+          "residual": 1.32388119088337e-14,
+          "solver": "sparse_direct"
+        }
+      },
+      {
+        "fold": 2,
+        "train": 179205,
+        "test": 51831,
+        "supported": 51562,
+        "class_supported": 51562,
+        "solver": {
+          "columns": 818,
+          "residual": 2.0866433862940717e-14,
+          "solver": "sparse_direct"
+        },
+        "class_solver": {
+          "columns": 982,
+          "residual": 2.2239682914225704e-14,
+          "solver": "sparse_direct"
+        }
+      },
+      {
+        "fold": 3,
+        "train": 187688,
+        "test": 43348,
+        "supported": 43100,
+        "class_supported": 43100,
+        "solver": {
+          "columns": 824,
+          "residual": 3.826183873505937e-14,
+          "solver": "sparse_direct"
+        },
+        "class_solver": {
+          "columns": 986,
+          "residual": 2.5017655648570023e-14,
+          "solver": "sparse_direct"
+        }
+      },
+      {
+        "fold": 4,
+        "train": 185230,
+        "test": 45806,
+        "supported": 45690,
+        "class_supported": 45658,
+        "solver": {
+          "columns": 832,
+          "residual": 3.154007016361298e-14,
+          "solver": "sparse_direct"
+        },
+        "class_solver": {
+          "columns": 996,
+          "residual": 3.170560414431213e-14,
+          "solver": "sparse_direct"
+        }
+      }
+    ],
+    "results": {
+      "quote_only/full": {
+        "male": {
+          "coverage": {
+            "retained": {
+              "candidates": 5438,
+              "positive": 31,
+              "child_links": 2626,
+              "mean_original_performance": 0.4785414832635439,
+              "mean_original_starts": 9.734461198970209
+            },
+            "excluded": {
+              "candidates": 408,
+              "positive": 6,
+              "child_links": 100,
+              "mean_original_performance": 0.542724408316883,
+              "mean_original_starts": 11.325980392156863
+            }
+          },
+          "original_rank_on_support": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 5438,
+              "positive": 31,
+              "supported_candidates": 3768,
+              "supported_positive": 31,
+              "supported_cells": 6
+            },
+            "traits": {
+              "perf": {
+                "total": 1.901677045666731,
+                "entry": 1.5645629613857062,
+                "intensity": 0.33711408428102474,
+                "null_95": [
+                  -0.5828267528409069,
+                  0.5761882170878588
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.69318375843655,
+                  "2009": 1.9295953307671374,
+                  "2010": 2.0683357074153657
+                },
+                "zero_one_positive_range": [
+                  1.7242837326803373,
+                  2.047173231548802
+                ],
+                "zero_one_positive_finite": 30
+              }
+            }
+          },
+          "joint": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 5438,
+              "positive": 31,
+              "supported_candidates": 3768,
+              "supported_positive": 31,
+              "supported_cells": 6
+            },
+            "traits": {
+              "rank": {
+                "total": 1.901677045666731,
+                "entry": 1.5645629613857062,
+                "intensity": 0.33711408428102474,
+                "null_95": [
+                  -0.5828267528409069,
+                  0.5761882170878588
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.69318375843655,
+                  "2009": 1.9295953307671374,
+                  "2010": 2.0683357074153657
+                },
+                "zero_one_positive_range": [
+                  1.7242837326803373,
+                  2.047173231548802
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "evaluation": {
+                "total": 1.6411737099685468,
+                "entry": 1.3508326645550675,
+                "intensity": 0.2903410454134794,
+                "null_95": [
+                  -0.5646465368387654,
+                  0.5835008495212715
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.6980425739914673,
+                  "2009": 1.4940954007122396,
+                  "2010": 1.741925431593984
+                },
+                "zero_one_positive_range": [
+                  1.4630216525065138,
+                  1.7594790265385256
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "evaluation_given_rank": {
+                "total": -0.014992022921192387,
+                "entry": -0.0003998745289723882,
+                "intensity": -0.014592148392219999,
+                "null_95": [
+                  -0.5607136245020393,
+                  0.5796448125843264
+                ],
+                "p_positive": 0.51,
+                "p_two_sided": 0.964,
+                "cohort": {
+                  "2008": 0.4848648117182215,
+                  "2009": -0.37304760943912607,
+                  "2010": -0.10934639538034961
+                },
+                "zero_one_positive_range": [
+                  -0.3450660505186299,
+                  0.1437434168682732
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "rank_given_evaluation": {
+                "total": 0.969218015099489,
+                "entry": 0.7854140250775535,
+                "intensity": 0.18380399002193548,
+                "null_95": [
+                  -0.5731500128510528,
+                  0.5573082124697023
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.4657930661802764,
+                  "2009": 1.2753578128856393,
+                  "2010": 1.1213526319083522
+                },
+                "zero_one_positive_range": [
+                  0.8539512491677056,
+                  1.327020712974519
+                ],
+                "zero_one_positive_finite": 30
+              }
+            }
+          }
+        },
+        "female": {
+          "coverage": {
+            "retained": {
+              "candidates": 4686,
+              "positive": 1705,
+              "child_links": 3174,
+              "mean_original_performance": 0.420947749936377,
+              "mean_original_starts": 8.393085787451984
+            },
+            "excluded": {
+              "candidates": 295,
+              "positive": 158,
+              "child_links": 286,
+              "mean_original_performance": 0.4881277138528351,
+              "mean_original_starts": 10.508474576271187
+            }
+          },
+          "original_rank_on_support": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 4686,
+              "positive": 1705,
+              "supported_candidates": 4686,
+              "supported_positive": 1705,
+              "supported_cells": 9
+            },
+            "traits": {
+              "perf": {
+                "total": 0.3271611006991919,
+                "entry": 0.3553640489637273,
+                "intensity": -0.0282029482645354,
+                "null_95": [
+                  -0.04473373734090776,
+                  0.048542278071240785
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.3445573592687518,
+                  "2009": 0.34017317057267493,
+                  "2010": 0.29708524154051014
+                },
+                "zero_one_positive_range": [
+                  0.3233330123794305,
+                  0.3299040435535758
+                ],
+                "zero_one_positive_finite": 1705
+              }
+            }
+          },
+          "joint": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 4686,
+              "positive": 1705,
+              "supported_candidates": 4686,
+              "supported_positive": 1705,
+              "supported_cells": 9
+            },
+            "traits": {
+              "rank": {
+                "total": 0.3271611006991919,
+                "entry": 0.35536404896372725,
+                "intensity": -0.028202948264535344,
+                "null_95": [
+                  -0.04473373734090776,
+                  0.048542278071240785
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.3445573592687518,
+                  "2009": 0.34017317057267493,
+                  "2010": 0.29708524154051014
+                },
+                "zero_one_positive_range": [
+                  0.3233330123794305,
+                  0.3299040435535758
+                ],
+                "zero_one_positive_finite": 1705
+              },
+              "evaluation": {
+                "total": 0.4567253047745507,
+                "entry": 0.4682656276073207,
+                "intensity": -0.011540322832770011,
+                "null_95": [
+                  -0.04753257734252091,
+                  0.04669541481352964
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.45867925837125423,
+                  "2009": 0.4626083211675139,
+                  "2010": 0.44889190448160937
+                },
+                "zero_one_positive_range": [
+                  0.45341931353822246,
+                  0.45974121298234644
+                ],
+                "zero_one_positive_finite": 1705
+              },
+              "evaluation_given_rank": {
+                "total": 0.32846734964276825,
+                "entry": 0.30531269275400474,
+                "intensity": 0.023154656888763503,
+                "null_95": [
+                  -0.04369561477759978,
+                  0.04348957023452465
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.31177156249342497,
+                  "2009": 0.3228806724708588,
+                  "2010": 0.35037801538174107
+                },
+                "zero_one_positive_range": [
+                  0.3241429943652014,
+                  0.33207113483363454
+                ],
+                "zero_one_positive_finite": 1705
+              },
+              "rank_given_evaluation": {
+                "total": -0.06978263480903908,
+                "entry": -0.03620170892254473,
+                "intensity": -0.033580925886494355,
+                "null_95": [
+                  -0.047044198730545675,
+                  0.044508903135466814
+                ],
+                "p_positive": 0.999,
+                "p_two_sided": 0.003,
+                "cohort": {
+                  "2008": -0.05784132651078491,
+                  "2009": -0.06031957819794205,
+                  "2010": -0.09096284036492193
+                },
+                "zero_one_positive_range": [
+                  -0.07347372190603636,
+                  -0.06496084862646744
+                ],
+                "zero_one_positive_finite": 1705
+              }
+            }
+          }
+        }
+      },
+      "quote_only/partial80": {
+        "male": {
+          "coverage": {
+            "retained": {
+              "candidates": 5621,
+              "positive": 31,
+              "child_links": 2626,
+              "mean_original_performance": 0.4812817090819679,
+              "mean_original_starts": 9.869951965842377
+            },
+            "excluded": {
+              "candidates": 225,
+              "positive": 6,
+              "child_links": 100,
+              "mean_original_performance": 0.5264695903586605,
+              "mean_original_starts": 9.235555555555555
+            }
+          },
+          "original_rank_on_support": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 5621,
+              "positive": 31,
+              "supported_candidates": 3939,
+              "supported_positive": 31,
+              "supported_cells": 6
+            },
+            "traits": {
+              "perf": {
+                "total": 1.9132853543074324,
+                "entry": 1.5694403437708917,
+                "intensity": 0.3438450105365407,
+                "null_95": [
+                  -0.5976982776610261,
+                  0.5537163245575742
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.7198715545946894,
+                  "2009": 1.9420042976216179,
+                  "2010": 2.076412266000878
+                },
+                "zero_one_positive_range": [
+                  1.7392891322594832,
+                  2.0594393243645652
+                ],
+                "zero_one_positive_finite": 30
+              }
+            }
+          },
+          "joint": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 5621,
+              "positive": 31,
+              "supported_candidates": 3939,
+              "supported_positive": 31,
+              "supported_cells": 6
+            },
+            "traits": {
+              "rank": {
+                "total": 1.9104205169905333,
+                "entry": 1.5670696405966034,
+                "intensity": 0.3433508763939299,
+                "null_95": [
+                  -0.5953731155649862,
+                  0.559541324199629
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.7135407066988602,
+                  "2009": 1.9416999933776402,
+                  "2010": 2.074302404996487
+                },
+                "zero_one_positive_range": [
+                  1.7366776814741742,
+                  2.056246129207029
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "evaluation": {
+                "total": 1.6508477673228352,
+                "entry": 1.3510900872979525,
+                "intensity": 0.2997576800248827,
+                "null_95": [
+                  -0.5975513451124915,
+                  0.540702435750584
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.7117433963777466,
+                  "2009": 1.5039223087182785,
+                  "2010": 1.745620692974654
+                },
+                "zero_one_positive_range": [
+                  1.4759594253036545,
+                  1.770385169702148
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "evaluation_given_rank": {
+                "total": -0.0026814011096713414,
+                "entry": 0.0015897764086829913,
+                "intensity": -0.004271177518354333,
+                "null_95": [
+                  -0.5516991958797166,
+                  0.5737111098601316
+                ],
+                "p_positive": 0.499,
+                "p_two_sided": 0.991,
+                "cohort": {
+                  "2008": 0.481234079228801,
+                  "2009": -0.36221588601755456,
+                  "2010": -0.10592778903632227
+                },
+                "zero_one_positive_range": [
+                  -0.3333513005479831,
+                  0.15634698814424514
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "rank_given_evaluation": {
+                "total": 0.9688088690072032,
+                "entry": 0.7895092832802442,
+                "intensity": 0.17929958572695903,
+                "null_95": [
+                  -0.6392707321841246,
+                  0.5415688118691285
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.48465948586636426,
+                  "2009": 1.27755158472982,
+                  "2010": 1.1261199344615553
+                },
+                "zero_one_positive_range": [
+                  0.8542853129061779,
+                  1.3272988899683484
+                ],
+                "zero_one_positive_finite": 30
+              }
+            }
+          }
+        },
+        "female": {
+          "coverage": {
+            "retained": {
+              "candidates": 4833,
+              "positive": 1765,
+              "child_links": 3270,
+              "mean_original_performance": 0.4236492133741273,
+              "mean_original_starts": 8.541899441340782
+            },
+            "excluded": {
+              "candidates": 148,
+              "positive": 98,
+              "child_links": 190,
+              "mean_original_performance": 0.4666363753465652,
+              "mean_original_starts": 7.75
+            }
+          },
+          "original_rank_on_support": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 4833,
+              "positive": 1765,
+              "supported_candidates": 4833,
+              "supported_positive": 1765,
+              "supported_cells": 9
+            },
+            "traits": {
+              "perf": {
+                "total": 0.3244968922413669,
+                "entry": 0.3539132803877113,
+                "intensity": -0.029416388146344397,
+                "null_95": [
+                  -0.04496273849144828,
+                  0.042880494885568006
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.3486369136303231,
+                  "2009": 0.33357264724029323,
+                  "2010": 0.29103743740766885
+                },
+                "zero_one_positive_range": [
+                  0.32077519883355005,
+                  0.32714511192306167
+                ],
+                "zero_one_positive_finite": 1765
+              }
+            }
+          },
+          "joint": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 4833,
+              "positive": 1765,
+              "supported_candidates": 4833,
+              "supported_positive": 1765,
+              "supported_cells": 9
+            },
+            "traits": {
+              "rank": {
+                "total": 0.3236472822666061,
+                "entry": 0.35319563017907574,
+                "intensity": -0.02954834791246963,
+                "null_95": [
+                  -0.04451904344233459,
+                  0.043472850781679236
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.3473090363952631,
+                  "2009": 0.3323578297335761,
+                  "2010": 0.29103925860449165
+                },
+                "zero_one_positive_range": [
+                  0.31992304628804286,
+                  0.3262925803565512
+                ],
+                "zero_one_positive_finite": 1765
+              },
+              "evaluation": {
+                "total": 0.4517946780639672,
+                "entry": 0.4643108670164593,
+                "intensity": -0.012516188952492069,
+                "null_95": [
+                  -0.04455077055375183,
+                  0.04401845449495094
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.4571729736843725,
+                  "2009": 0.4541377592001399,
+                  "2010": 0.44401359320464
+                },
+                "zero_one_positive_range": [
+                  0.44860066512449304,
+                  0.45469767296362085
+                ],
+                "zero_one_positive_finite": 1765
+              },
+              "evaluation_given_rank": {
+                "total": 0.32450584910492075,
+                "entry": 0.30118036573101387,
+                "intensity": 0.023325483373906886,
+                "null_95": [
+                  -0.04672287434522627,
+                  0.04628269669156835
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.304684080064867,
+                  "2009": 0.3188371550897807,
+                  "2010": 0.3501663030055203
+                },
+                "zero_one_positive_range": [
+                  0.32033112955285886,
+                  0.3280145080227232
+                ],
+                "zero_one_positive_finite": 1765
+              },
+              "rank_given_evaluation": {
+                "total": -0.06935692917222212,
+                "entry": -0.03500029829888223,
+                "intensity": -0.03435663087333989,
+                "null_95": [
+                  -0.047429077336777814,
+                  0.04603863560241674
+                ],
+                "p_positive": 0.999,
+                "p_two_sided": 0.002,
+                "cohort": {
+                  "2008": -0.05299866139551676,
+                  "2009": -0.061348411394177516,
+                  "2010": -0.09392020196863923
+                },
+                "zero_one_positive_range": [
+                  -0.07294552893935159,
+                  -0.06470880112296513
+                ],
+                "zero_one_positive_finite": 1765
+              }
+            }
+          }
+        }
+      },
+      "pool/full": {
+        "male": {
+          "coverage": {
+            "retained": {
+              "candidates": 5303,
+              "positive": 25,
+              "child_links": 1888,
+              "mean_original_performance": 0.476522451376944,
+              "mean_original_starts": 9.602489157080898
+            },
+            "excluded": {
+              "candidates": 543,
+              "positive": 12,
+              "child_links": 838,
+              "mean_original_performance": 0.5464854234410791,
+              "mean_original_starts": 12.21915285451197
+            }
+          },
+          "original_rank_on_support": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 5303,
+              "positive": 25,
+              "supported_candidates": 3111,
+              "supported_positive": 25,
+              "supported_cells": 5
+            },
+            "traits": {
+              "perf": {
+                "total": 1.796891669522311,
+                "entry": 1.3910050774820728,
+                "intensity": 0.40588659204023814,
+                "null_95": [
+                  -0.7199340281053416,
+                  0.6938118015738501
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.6777765270988674,
+                  "2009": 1.8455503874498687,
+                  "2010": 1.8963698566321043
+                },
+                "zero_one_positive_range": [
+                  1.5864892727273119,
+                  1.9688439684715773
+                ],
+                "zero_one_positive_finite": 25
+              }
+            }
+          },
+          "joint": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 5303,
+              "positive": 25,
+              "supported_candidates": 3111,
+              "supported_positive": 25,
+              "supported_cells": 5
+            },
+            "traits": {
+              "rank": {
+                "total": 1.796891669522311,
+                "entry": 1.3910050774820728,
+                "intensity": 0.40588659204023814,
+                "null_95": [
+                  -0.7199340281053416,
+                  0.6938118015738501
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.6777765270988674,
+                  "2009": 1.8455503874498687,
+                  "2010": 1.8963698566321043
+                },
+                "zero_one_positive_range": [
+                  1.5864892727273119,
+                  1.9688439684715773
+                ],
+                "zero_one_positive_finite": 25
+              },
+              "speed": {
+                "total": 1.938864806512678,
+                "entry": 1.6272081113912436,
+                "intensity": 0.31165669512143435,
+                "null_95": [
+                  -0.7650783985422186,
+                  0.7293057747936019
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.6986572827810398,
+                  "2009": 2.1407137044214686,
+                  "2010": 1.9468638221799663
+                },
+                "zero_one_positive_range": [
+                  1.7651581874761786,
+                  1.964911897141112
+                ],
+                "zero_one_positive_finite": 25
+              },
+              "evaluation": {
+                "total": 1.4945190782740663,
+                "entry": 1.120257504803186,
+                "intensity": 0.3742615734708803,
+                "null_95": [
+                  -0.7002586860690075,
+                  0.6884430642572767
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.739307514403158,
+                  "2009": 1.247817168527369,
+                  "2010": 1.5625087220557612
+                },
+                "zero_one_positive_range": [
+                  1.2354692392539772,
+                  1.5804789045292127
+                ],
+                "zero_one_positive_finite": 25
+              },
+              "evaluation_given_rank_speed": {
+                "total": -0.15043492871454553,
+                "entry": -0.1658076816141767,
+                "intensity": 0.015372752899631165,
+                "null_95": [
+                  -0.6602803631076757,
+                  0.720025485809585
+                ],
+                "p_positive": 0.633,
+                "p_two_sided": 0.702,
+                "cohort": {
+                  "2008": 0.5832547640909926,
+                  "2009": -0.7807454421510528,
+                  "2010": -0.14927222677575172
+                },
+                "zero_one_positive_range": [
+                  -0.5269536273150152,
+                  -0.0856776286285836
+                ],
+                "zero_one_positive_finite": 25
+              },
+              "speed_given_rank_evaluation": {
+                "total": 0.9449831623974161,
+                "entry": 0.9114593236551479,
+                "intensity": 0.033523838742268164,
+                "null_95": [
+                  -0.6667290873937051,
+                  0.7816705139626795
+                ],
+                "p_positive": 0.01,
+                "p_two_sided": 0.021,
+                "cohort": {
+                  "2008": 0.72456312553663,
+                  "2009": 1.1574806998752585,
+                  "2010": 0.9016728868847931
+                },
+                "zero_one_positive_range": [
+                  0.7212029362888456,
+                  1.1710349761740833
+                ],
+                "zero_one_positive_finite": 25
+              },
+              "rank_given_speed_evaluation": {
+                "total": 0.5284562071405685,
+                "entry": 0.36063400995215944,
+                "intensity": 0.16782219718840907,
+                "null_95": [
+                  -0.7218303532444256,
+                  0.6870867286266505
+                ],
+                "p_positive": 0.075,
+                "p_two_sided": 0.148,
+                "cohort": {
+                  "2008": -0.03499878728946793,
+                  "2009": 0.974092397666598,
+                  "2010": 0.5989184224370984
+                },
+                "zero_one_positive_range": [
+                  0.38187884401518957,
+                  0.9819218084499397
+                ],
+                "zero_one_positive_finite": 25
+              },
+              "speed_given_rank": {
+                "total": 0.9263278947751195,
+                "entry": 0.8779267240097417,
+                "intensity": 0.048401170765377755,
+                "null_95": [
+                  -0.6630085254932874,
+                  0.7877517145464394
+                ],
+                "p_positive": 0.009,
+                "p_two_sided": 0.019,
+                "cohort": {
+                  "2008": 0.725725917985731,
+                  "2009": 1.1098829882808636,
+                  "2010": 0.9051778100439647
+                },
+                "zero_one_positive_range": [
+                  0.7016756046263064,
+                  1.1535674285224904
+                ],
+                "zero_one_positive_finite": 25
+              },
+              "rank_given_speed": {
+                "total": 0.6239425647542693,
+                "entry": 0.3524260411009029,
+                "intensity": 0.2715165236533664,
+                "null_95": [
+                  -0.6903422336137693,
+                  0.6959566679072436
+                ],
+                "p_positive": 0.038,
+                "p_two_sided": 0.08,
+                "cohort": {
+                  "2008": 0.6177466098845891,
+                  "2009": 0.5394305214027793,
+                  "2010": 0.7907507564496316
+                },
+                "zero_one_positive_range": [
+                  0.31535137345970754,
+                  0.8927409994975717
+                ],
+                "zero_one_positive_finite": 25
+              }
+            }
+          },
+          "stability": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 4111,
+              "positive": 25,
+              "supported_candidates": 3111,
+              "supported_positive": 25,
+              "supported_cells": 5
+            },
+            "traits": {
+              "rank": {
+                "total": 1.796891669522311,
+                "entry": 1.3910050774820728,
+                "intensity": 0.40588659204023814,
+                "null_95": [
+                  -0.7199340281053416,
+                  0.6938118015738501
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.6777765270988674,
+                  "2009": 1.8455503874498687,
+                  "2010": 1.8963698566321043
+                },
+                "zero_one_positive_range": [
+                  1.5864892727273119,
+                  1.9688439684715773
+                ],
+                "zero_one_positive_finite": 25
+              },
+              "speed": {
+                "total": 1.938864806512678,
+                "entry": 1.6272081113912436,
+                "intensity": 0.31165669512143435,
+                "null_95": [
+                  -0.7650783985422186,
+                  0.7293057747936019
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.6986572827810398,
+                  "2009": 2.1407137044214686,
+                  "2010": 1.9468638221799663
+                },
+                "zero_one_positive_range": [
+                  1.7651581874761786,
+                  1.964911897141112
+                ],
+                "zero_one_positive_finite": 25
+              },
+              "stability": {
+                "total": -0.4489582954887122,
+                "entry": -0.22283387946702377,
+                "intensity": -0.22612441602168842,
+                "null_95": [
+                  -0.7607951321320316,
+                  0.5059495342734325
+                ],
+                "p_positive": 0.917,
+                "p_two_sided": 0.125,
+                "cohort": {
+                  "2008": -0.9146501520010247,
+                  "2009": -0.07105539887645336,
+                  "2010": -0.40852515049299826
+                },
+                "zero_one_positive_range": [
+                  -0.5382876660603554,
+                  -0.08962277172422256
+                ],
+                "zero_one_positive_finite": 25
+              },
+              "stability_given_rank_speed": {
+                "total": -0.8276805946575818,
+                "entry": -0.5157636432491393,
+                "intensity": -0.31191695140844256,
+                "null_95": [
+                  -0.7628918461563641,
+                  0.5274897733729775
+                ],
+                "p_positive": 0.98,
+                "p_two_sided": 0.022,
+                "cohort": {
+                  "2008": -1.332145293183971,
+                  "2009": -0.41932128396820434,
+                  "2010": -0.7820106534793481
+                },
+                "zero_one_positive_range": [
+                  -0.9134464225401504,
+                  -0.44958364360301417
+                ],
+                "zero_one_positive_finite": 25
+              }
+            }
+          }
+        },
+        "female": {
+          "coverage": {
+            "retained": {
+              "candidates": 4650,
+              "positive": 1695,
+              "child_links": 3155,
+              "mean_original_performance": 0.4212525594775427,
+              "mean_original_starts": 8.366236559139786
+            },
+            "excluded": {
+              "candidates": 331,
+              "positive": 168,
+              "child_links": 305,
+              "mean_original_performance": 0.47653906410234226,
+              "mean_original_starts": 10.65558912386707
+            }
+          },
+          "original_rank_on_support": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 4650,
+              "positive": 1695,
+              "supported_candidates": 4650,
+              "supported_positive": 1695,
+              "supported_cells": 9
+            },
+            "traits": {
+              "perf": {
+                "total": 0.3255842631896906,
+                "entry": 0.3533467429409803,
+                "intensity": -0.027762479751289704,
+                "null_95": [
+                  -0.04437123193266312,
+                  0.04909323751287482
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.3412705678051722,
+                  "2009": 0.34027153202727106,
+                  "2010": 0.29546771680302236
+                },
+                "zero_one_positive_range": [
+                  0.3217656223609774,
+                  0.328348441730689
+                ],
+                "zero_one_positive_finite": 1695
+              }
+            }
+          },
+          "joint": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 4650,
+              "positive": 1695,
+              "supported_candidates": 4650,
+              "supported_positive": 1695,
+              "supported_cells": 9
+            },
+            "traits": {
+              "rank": {
+                "total": 0.3255842631896906,
+                "entry": 0.3533467429409803,
+                "intensity": -0.027762479751289704,
+                "null_95": [
+                  -0.04437123193266312,
+                  0.04909323751287482
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.3412705678051722,
+                  "2009": 0.34027153202727106,
+                  "2010": 0.29546771680302236
+                },
+                "zero_one_positive_range": [
+                  0.3217656223609774,
+                  0.328348441730689
+                ],
+                "zero_one_positive_finite": 1695
+              },
+              "speed": {
+                "total": 0.2847153125783724,
+                "entry": 0.31256414762285883,
+                "intensity": -0.02784883504448643,
+                "null_95": [
+                  -0.044187022901806615,
+                  0.04444836185615107
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.27815583895260043,
+                  "2009": 0.29189850038930215,
+                  "2010": 0.2837788569031638
+                },
+                "zero_one_positive_range": [
+                  0.28169559049328324,
+                  0.28942058974524026
+                ],
+                "zero_one_positive_finite": 1695
+              },
+              "evaluation": {
+                "total": 0.45641735384499377,
+                "entry": 0.4675529396514508,
+                "intensity": -0.011135585806457016,
+                "null_95": [
+                  -0.04375452672806598,
+                  0.04755068652854707
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.45660756165583166,
+                  "2009": 0.4625570875502086,
+                  "2010": 0.4499986936935078
+                },
+                "zero_one_positive_range": [
+                  0.4530972652384605,
+                  0.45945661101955954
+                ],
+                "zero_one_positive_finite": 1695
+              },
+              "evaluation_given_rank_speed": {
+                "total": 0.3303340130172259,
+                "entry": 0.30752804643760084,
+                "intensity": 0.02280596657962508,
+                "null_95": [
+                  -0.045404938238457426,
+                  0.04308015437826099
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.31260333367555343,
+                  "2009": 0.3232605640340254,
+                  "2010": 0.35470084363169874
+                },
+                "zero_one_positive_range": [
+                  0.3261950080511231,
+                  0.3339631750774828
+                ],
+                "zero_one_positive_finite": 1695
+              },
+              "speed_given_rank_evaluation": {
+                "total": 0.07579374182436989,
+                "entry": 0.08513176093170277,
+                "intensity": -0.009338019107332882,
+                "null_95": [
+                  -0.04459200789194477,
+                  0.04383925450738033
+                ],
+                "p_positive": 0.002,
+                "p_two_sided": 0.002,
+                "cohort": {
+                  "2008": 0.047304558517737634,
+                  "2009": 0.07389102489416438,
+                  "2010": 0.10533723667456234
+                },
+                "zero_one_positive_range": [
+                  0.07242526036092758,
+                  0.08241471134759688
+                ],
+                "zero_one_positive_finite": 1695
+              },
+              "rank_given_speed_evaluation": {
+                "total": -0.09980375189448457,
+                "entry": -0.07694457729670878,
+                "intensity": -0.022859174597775783,
+                "null_95": [
+                  -0.04606764810051889,
+                  0.0449418651963559
+                ],
+                "p_positive": 1,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": -0.07146649270609669,
+                  "2009": -0.09093287567010278,
+                  "2010": -0.1362755025757668
+                },
+                "zero_one_positive_range": [
+                  -0.10367955860251844,
+                  -0.096668395701482
+                ],
+                "zero_one_positive_finite": 1695
+              },
+              "speed_given_rank": {
+                "total": 0.06549683666758839,
+                "entry": 0.07530176417644913,
+                "intensity": -0.009804927508860736,
+                "null_95": [
+                  -0.045297799594767284,
+                  0.04257005372402307
+                ],
+                "p_positive": 0.002,
+                "p_two_sided": 0.004,
+                "cohort": {
+                  "2008": 0.037085169238751034,
+                  "2009": 0.06115514521554245,
+                  "2010": 0.09744174918022071
+                },
+                "zero_one_positive_range": [
+                  0.06207725025080441,
+                  0.07217418230984335
+                ],
+                "zero_one_positive_finite": 1695
+              },
+              "rank_given_speed": {
+                "total": 0.17139757855280927,
+                "entry": 0.18210701549335784,
+                "intensity": -0.010709436940548572,
+                "null_95": [
+                  -0.044770389698570584,
+                  0.045671408106864236
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.20258806307102484,
+                  "2009": 0.18027314797025595,
+                  "2010": 0.13215574129933924
+                },
+                "zero_one_positive_range": [
+                  0.16623737131826855,
+                  0.1752359062412187
+                ],
+                "zero_one_positive_finite": 1695
+              }
+            }
+          },
+          "stability": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 3326,
+              "positive": 1390,
+              "supported_candidates": 3326,
+              "supported_positive": 1390,
+              "supported_cells": 9
+            },
+            "traits": {
+              "rank": {
+                "total": 0.26131719266309933,
+                "entry": 0.3126391387777231,
+                "intensity": -0.05132194611462376,
+                "null_95": [
+                  -0.047649165270249316,
+                  0.05029941901261616
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.2895212369259297,
+                  "2009": 0.28774239658807493,
+                  "2010": 0.20900261840366277
+                },
+                "zero_one_positive_range": [
+                  0.2575671326691629,
+                  0.2651817236960647
+                ],
+                "zero_one_positive_finite": 1390
+              },
+              "speed": {
+                "total": 0.2372622229655914,
+                "entry": 0.2779170610450084,
+                "intensity": -0.040654838079417,
+                "null_95": [
+                  -0.048719819038068206,
+                  0.049403156794532124
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.2612036025140124,
+                  "2009": 0.25090185132343024,
+                  "2010": 0.20159207244461014
+                },
+                "zero_one_positive_range": [
+                  0.23278455992795452,
+                  0.24318712135525988
+                ],
+                "zero_one_positive_finite": 1390
+              },
+              "stability": {
+                "total": -0.028303482947795035,
+                "entry": -0.010657299527597119,
+                "intensity": -0.017646183420197914,
+                "null_95": [
+                  -0.05196656995474588,
+                  0.0464841437574254
+                ],
+                "p_positive": 0.871,
+                "p_two_sided": 0.255,
+                "cohort": {
+                  "2008": -0.03909629242402015,
+                  "2009": -0.01628769296328966,
+                  "2010": -0.030276344065320957
+                },
+                "zero_one_positive_range": [
+                  -0.03053165356916015,
+                  -0.010998330109414312
+                ],
+                "zero_one_positive_finite": 1390
+              },
+              "stability_given_rank_speed": {
+                "total": -0.08118582550503602,
+                "entry": -0.07090926802319619,
+                "intensity": -0.010276557481839824,
+                "null_95": [
+                  -0.04783233451344229,
+                  0.04541927149909912
+                ],
+                "p_positive": 0.997,
+                "p_two_sided": 0.004,
+                "cohort": {
+                  "2008": -0.11557514889099339,
+                  "2009": -0.06327633426762293,
+                  "2010": -0.06722047115992712
+                },
+                "zero_one_positive_range": [
+                  -0.08428966644174125,
+                  -0.06593495601328402
+                ],
+                "zero_one_positive_finite": 1390
+              }
+            }
+          }
+        }
+      },
+      "pool/partial80": {
+        "male": {
+          "coverage": {
+            "retained": {
+              "candidates": 5611,
+              "positive": 31,
+              "child_links": 2626,
+              "mean_original_performance": 0.48133945992570554,
+              "mean_original_starts": 9.879700588130458
+            },
+            "excluded": {
+              "candidates": 235,
+              "positive": 6,
+              "child_links": 100,
+              "mean_original_performance": 0.5231678082438578,
+              "mean_original_starts": 9.029787234042553
+            }
+          },
+          "original_rank_on_support": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 5611,
+              "positive": 31,
+              "supported_candidates": 3937,
+              "supported_positive": 31,
+              "supported_cells": 6
+            },
+            "traits": {
+              "perf": {
+                "total": 1.9140647024124138,
+                "entry": 1.5697630827176678,
+                "intensity": 0.34430161969474593,
+                "null_95": [
+                  -0.6496054490637063,
+                  0.5365461811438549
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.721956675815441,
+                  "2009": 1.9420042976216179,
+                  "2010": 2.076412266000878
+                },
+                "zero_one_positive_range": [
+                  1.7399800901068838,
+                  2.0597133846620665
+                ],
+                "zero_one_positive_finite": 30
+              }
+            }
+          },
+          "joint": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 5611,
+              "positive": 31,
+              "supported_candidates": 3937,
+              "supported_positive": 31,
+              "supported_cells": 6
+            },
+            "traits": {
+              "rank": {
+                "total": 1.9140896889301338,
+                "entry": 1.5693172091910255,
+                "intensity": 0.3447724797391083,
+                "null_95": [
+                  -0.6375190793132602,
+                  0.5347514232933559
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.7157728358562954,
+                  "2009": 1.9283506466659117,
+                  "2010": 2.0971382722256697
+                },
+                "zero_one_positive_range": [
+                  1.7403088457800113,
+                  2.059243928798015
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "speed": {
+                "total": 1.8814429681936473,
+                "entry": 1.6570066165444826,
+                "intensity": 0.22443635164916476,
+                "null_95": [
+                  -0.5533623181291892,
+                  0.5554124059220066
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.6293804601569954,
+                  "2009": 2.0110761708917866,
+                  "2010": 1.9959205881275026
+                },
+                "zero_one_positive_range": [
+                  1.8155747607032715,
+                  1.9168384161768284
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "evaluation": {
+                "total": 1.6136033703549058,
+                "entry": 1.3195588647438423,
+                "intensity": 0.29404450561106343,
+                "null_95": [
+                  -0.6509773053129425,
+                  0.5503862857628937
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.689467996225098,
+                  "2009": 1.4835234169766518,
+                  "2010": 1.675660206049445
+                },
+                "zero_one_positive_range": [
+                  1.438716760565224,
+                  1.7238767090827543
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "evaluation_given_rank_speed": {
+                "total": -0.09657734607698987,
+                "entry": -0.06959879469950356,
+                "intensity": -0.02697855137748631,
+                "null_95": [
+                  -0.5657905711456711,
+                  0.6142485371171517
+                ],
+                "p_positive": 0.624,
+                "p_two_sided": 0.758,
+                "cohort": {
+                  "2008": 0.41516466458232104,
+                  "2009": -0.41884300604307334,
+                  "2010": -0.2663752213793489
+                },
+                "zero_one_positive_range": [
+                  -0.41530064666569194,
+                  0.06029911316409864
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "speed_given_rank_evaluation": {
+                "total": 0.7353883261604828,
+                "entry": 0.7622817940352736,
+                "intensity": -0.026893467874790855,
+                "null_95": [
+                  -0.5210882189759072,
+                  0.626393363494789
+                ],
+                "p_positive": 0.013,
+                "p_two_sided": 0.018,
+                "cohort": {
+                  "2008": 0.6041427069480906,
+                  "2009": 0.9017891604078554,
+                  "2010": 0.6901755277096054
+                },
+                "zero_one_positive_range": [
+                  0.5917604771195614,
+                  0.9230360104795186
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "rank_given_speed_evaluation": {
+                "total": 0.6163209466533374,
+                "entry": 0.4206189516471835,
+                "intensity": 0.19570199500615387,
+                "null_95": [
+                  -0.594899666952143,
+                  0.5313009493818026
+                ],
+                "p_positive": 0.013,
+                "p_two_sided": 0.036,
+                "cohort": {
+                  "2008": 0.1870759543376951,
+                  "2009": 0.8264146623126617,
+                  "2010": 0.8225689901332108
+                },
+                "zero_one_positive_range": [
+                  0.49576514938832544,
+                  0.9963081794517006
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "speed_given_rank": {
+                "total": 0.7343008260210104,
+                "entry": 0.7457684451350738,
+                "intensity": -0.011467619114063354,
+                "null_95": [
+                  -0.5259990823000481,
+                  0.6195017420864471
+                ],
+                "p_positive": 0.014,
+                "p_two_sided": 0.02,
+                "cohort": {
+                  "2008": 0.6186889907716489,
+                  "2009": 0.8807748131028126,
+                  "2010": 0.6945854427662327
+                },
+                "zero_one_positive_range": [
+                  0.5682952630205133,
+                  0.923231889503692
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "rank_given_speed": {
+                "total": 0.8332897384118945,
+                "entry": 0.5670335562947674,
+                "intensity": 0.2662561821171271,
+                "null_95": [
+                  -0.6107879854882304,
+                  0.5361701747811328
+                ],
+                "p_positive": 0.003,
+                "p_two_sided": 0.007,
+                "cohort": {
+                  "2008": 0.7594691278199364,
+                  "2009": 0.7698462832821318,
+                  "2010": 0.9742922077345474
+                },
+                "zero_one_positive_range": [
+                  0.5774903613386586,
+                  1.0534699165931556
+                ],
+                "zero_one_positive_finite": 30
+              }
+            }
+          },
+          "stability": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 4403,
+              "positive": 31,
+              "supported_candidates": 3937,
+              "supported_positive": 31,
+              "supported_cells": 6
+            },
+            "traits": {
+              "rank": {
+                "total": 1.9140896889301338,
+                "entry": 1.5693172091910255,
+                "intensity": 0.3447724797391083,
+                "null_95": [
+                  -0.6375190793132602,
+                  0.5347514232933559
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.7157728358562954,
+                  "2009": 1.9283506466659117,
+                  "2010": 2.0971382722256697
+                },
+                "zero_one_positive_range": [
+                  1.7403088457800113,
+                  2.059243928798015
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "speed": {
+                "total": 1.8814429681936473,
+                "entry": 1.6570066165444826,
+                "intensity": 0.22443635164916476,
+                "null_95": [
+                  -0.5533623181291892,
+                  0.5554124059220066
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.6293804601569954,
+                  "2009": 2.0110761708917866,
+                  "2010": 1.9959205881275026
+                },
+                "zero_one_positive_range": [
+                  1.8155747607032715,
+                  1.9168384161768284
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "stability": {
+                "total": -0.506341570755932,
+                "entry": -0.2875189694108418,
+                "intensity": -0.21882260134509018,
+                "null_95": [
+                  -0.6760904751572975,
+                  0.4767682809522374
+                ],
+                "p_positive": 0.934,
+                "p_two_sided": 0.085,
+                "cohort": {
+                  "2008": -1.0254610383126557,
+                  "2009": -0.08118806374880487,
+                  "2010": -0.43821550104324697
+                },
+                "zero_one_positive_range": [
+                  -0.5767833241559726,
+                  -0.20402488769951216
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "stability_given_rank_speed": {
+                "total": -0.8507870461598419,
+                "entry": -0.574552018774841,
+                "intensity": -0.27623502738500094,
+                "null_95": [
+                  -0.6819642625780618,
+                  0.4648219033069165
+                ],
+                "p_positive": 0.99,
+                "p_two_sided": 0.011,
+                "cohort": {
+                  "2008": -1.402527969331303,
+                  "2009": -0.3841747578047118,
+                  "2010": -0.7940040889864919
+                },
+                "zero_one_positive_range": [
+                  -0.9183659890631631,
+                  -0.535134359366296
+                ],
+                "zero_one_positive_finite": 30
+              }
+            }
+          }
+        },
+        "female": {
+          "coverage": {
+            "retained": {
+              "candidates": 4828,
+              "positive": 1764,
+              "child_links": 3267,
+              "mean_original_performance": 0.4238778857810445,
+              "mean_original_starts": 8.547224523612261
+            },
+            "excluded": {
+              "candidates": 153,
+              "positive": 99,
+              "child_links": 193,
+              "mean_original_performance": 0.4580156812912821,
+              "mean_original_starts": 7.607843137254902
+            }
+          },
+          "original_rank_on_support": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 4828,
+              "positive": 1764,
+              "supported_candidates": 4828,
+              "supported_positive": 1764,
+              "supported_cells": 9
+            },
+            "traits": {
+              "perf": {
+                "total": 0.3246509112744411,
+                "entry": 0.35380044983492864,
+                "intensity": -0.02914953856048752,
+                "null_95": [
+                  -0.048707730213986486,
+                  0.04328558647866112
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.3505593428510209,
+                  "2009": 0.33357264724029323,
+                  "2010": 0.28953958462116913
+                },
+                "zero_one_positive_range": [
+                  0.3209454341705288,
+                  0.327301873520015
+                ],
+                "zero_one_positive_finite": 1764
+              }
+            }
+          },
+          "joint": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 4828,
+              "positive": 1764,
+              "supported_candidates": 4828,
+              "supported_positive": 1764,
+              "supported_cells": 9
+            },
+            "traits": {
+              "rank": {
+                "total": 0.32393151168677486,
+                "entry": 0.353173081872164,
+                "intensity": -0.029241570185389143,
+                "null_95": [
+                  -0.048221030813668166,
+                  0.04273342014562397
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.3495022538198753,
+                  "2009": 0.33222026663710025,
+                  "2010": 0.2898042263482198
+                },
+                "zero_one_positive_range": [
+                  0.3202243051941141,
+                  0.3265795493149241
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "speed": {
+                "total": 0.2839599732733516,
+                "entry": 0.31233624081499206,
+                "intensity": -0.028376267541640465,
+                "null_95": [
+                  -0.046485834752262555,
+                  0.04624063264846643
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.2816541227388082,
+                  "2009": 0.2922626994425762,
+                  "2010": 0.27781723612875503
+                },
+                "zero_one_positive_range": [
+                  0.28102870299411636,
+                  0.2885016786774455
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "evaluation": {
+                "total": 0.45336228353328883,
+                "entry": 0.4653585330378364,
+                "intensity": -0.011996249504547585,
+                "null_95": [
+                  -0.04739035934400979,
+                  0.043571205233501845
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.46091448480501496,
+                  "2009": 0.45411411401930746,
+                  "2010": 0.4450110255241462
+                },
+                "zero_one_positive_range": [
+                  0.4501620713428393,
+                  0.4562682848485386
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "evaluation_given_rank_speed": {
+                "total": 0.3269360497527457,
+                "entry": 0.30363652504506217,
+                "intensity": 0.02329952470768354,
+                "null_95": [
+                  -0.047619245609696735,
+                  0.04181405017108669
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.30886220703389045,
+                  "2009": 0.3190306827027047,
+                  "2010": 0.35314298520137455
+                },
+                "zero_one_positive_range": [
+                  0.3229552067847065,
+                  0.3304532258194787
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "speed_given_rank_evaluation": {
+                "total": 0.07808001139620353,
+                "entry": 0.08661474611350989,
+                "intensity": -0.008534734717306355,
+                "null_95": [
+                  -0.04327524906992311,
+                  0.04515994692947078
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.002,
+                "cohort": {
+                  "2008": 0.04869716514548849,
+                  "2009": 0.08303724201476717,
+                  "2010": 0.10254129578552346
+                },
+                "zero_one_positive_range": [
+                  0.07482170057948505,
+                  0.08444974346063783
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "rank_given_speed_evaluation": {
+                "total": -0.10008790761429252,
+                "entry": -0.07558914653467189,
+                "intensity": -0.024498761079620637,
+                "null_95": [
+                  -0.04613893076268144,
+                  0.047040824135174436
+                ],
+                "p_positive": 1,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": -0.06794909977896538,
+                  "2009": -0.09689261270172715,
+                  "2010": -0.1356229061055941
+                },
+                "zero_one_positive_range": [
+                  -0.103840955805841,
+                  -0.09708740188599543
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "speed_given_rank": {
+                "total": 0.06723153516671901,
+                "entry": 0.07634699861989216,
+                "intensity": -0.009115463453173156,
+                "null_95": [
+                  -0.04280340653967063,
+                  0.04522186121446706
+                ],
+                "p_positive": 0.002,
+                "p_two_sided": 0.004,
+                "cohort": {
+                  "2008": 0.03476308798392401,
+                  "2009": 0.07200700358257597,
+                  "2010": 0.09497712199740399
+                },
+                "zero_one_positive_range": [
+                  0.06392144478955372,
+                  0.07366333457574901
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "rank_given_speed": {
+                "total": 0.17026782314990313,
+                "entry": 0.18281587555419407,
+                "intensity": -0.012548052404290938,
+                "null_95": [
+                  -0.041672560240450934,
+                  0.04155593662422399
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.2121810105753773,
+                  "2009": 0.16756706682220124,
+                  "2010": 0.13092241170012894
+                },
+                "zero_one_positive_range": [
+                  0.1653748386315399,
+                  0.17398551524293177
+                ],
+                "zero_one_positive_finite": 1764
+              }
+            }
+          },
+          "stability": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 3490,
+              "positive": 1455,
+              "supported_candidates": 3490,
+              "supported_positive": 1455,
+              "supported_cells": 9
+            },
+            "traits": {
+              "rank": {
+                "total": 0.26210073296503794,
+                "entry": 0.31426506920064645,
+                "intensity": -0.05216433623560851,
+                "null_95": [
+                  -0.04548033718358261,
+                  0.048380282181943436
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.30375572583259997,
+                  "2009": 0.27973565754972407,
+                  "2010": 0.20403115992307216
+                },
+                "zero_one_positive_range": [
+                  0.2585268935553438,
+                  0.26576397814231717
+                ],
+                "zero_one_positive_finite": 1455
+              },
+              "speed": {
+                "total": 0.23808794890024243,
+                "entry": 0.27856272135711113,
+                "intensity": -0.0404747724568687,
+                "null_95": [
+                  -0.04688142801857569,
+                  0.0440243493401334
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.26304042878697176,
+                  "2009": 0.25396164733686916,
+                  "2010": 0.19799730931270373
+                },
+                "zero_one_positive_range": [
+                  0.2338206975354343,
+                  0.24386315712782128
+                ],
+                "zero_one_positive_finite": 1455
+              },
+              "stability": {
+                "total": -0.029419277564010225,
+                "entry": -0.01179866262853118,
+                "intensity": -0.017620614935479045,
+                "null_95": [
+                  -0.049941685990815436,
+                  0.04595532483164927
+                ],
+                "p_positive": 0.882,
+                "p_two_sided": 0.22,
+                "cohort": {
+                  "2008": -0.039922137354000325,
+                  "2009": -0.01637687900683327,
+                  "2010": -0.03225162895613535
+                },
+                "zero_one_positive_range": [
+                  -0.0315427433195003,
+                  -0.012345481523836552
+                ],
+                "zero_one_positive_finite": 1455
+              },
+              "stability_given_rank_speed": {
+                "total": -0.08142456567988396,
+                "entry": -0.07153924259622077,
+                "intensity": -0.009885323083663189,
+                "null_95": [
+                  -0.05003907037265611,
+                  0.04606144750506353
+                ],
+                "p_positive": 1,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": -0.11228074043108466,
+                  "2009": -0.06564351831681497,
+                  "2010": -0.06722886713786098
+                },
+                "zero_one_positive_range": [
+                  -0.08438255277314517,
+                  -0.06628694256025784
+                ],
+                "zero_one_positive_finite": 1455
+              }
+            }
+          }
+        }
+      },
+      "pool_class/full": {
+        "male": {
+          "coverage": {
+            "retained": {
+              "candidates": 5286,
+              "positive": 24,
+              "child_links": 1886,
+              "mean_original_performance": 0.475930457022707,
+              "mean_original_starts": 9.578698448732501
+            },
+            "excluded": {
+              "candidates": 560,
+              "positive": 13,
+              "child_links": 840,
+              "mean_original_performance": 0.5499495513543055,
+              "mean_original_starts": 12.364285714285714
+            }
+          },
+          "original_rank_on_support": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 5286,
+              "positive": 24,
+              "supported_candidates": 3094,
+              "supported_positive": 24,
+              "supported_cells": 5
+            },
+            "traits": {
+              "perf": {
+                "total": 1.7986162276684874,
+                "entry": 1.4188840983522357,
+                "intensity": 0.37973212931625167,
+                "null_95": [
+                  -0.7586010838912846,
+                  0.6481035220924339
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.6807945995538098,
+                  "2009": 1.8455503874498687,
+                  "2010": 1.8963698566321043
+                },
+                "zero_one_positive_range": [
+                  1.5870577737482412,
+                  1.9703554711953006
+                ],
+                "zero_one_positive_finite": 24
+              }
+            }
+          },
+          "joint": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 5286,
+              "positive": 24,
+              "supported_candidates": 3094,
+              "supported_positive": 24,
+              "supported_cells": 5
+            },
+            "traits": {
+              "rank": {
+                "total": 1.7986162276684874,
+                "entry": 1.4188840983522357,
+                "intensity": 0.37973212931625167,
+                "null_95": [
+                  -0.7586010838912846,
+                  0.6481035220924339
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.6807945995538098,
+                  "2009": 1.8455503874498687,
+                  "2010": 1.8963698566321043
+                },
+                "zero_one_positive_range": [
+                  1.5870577737482412,
+                  1.9703554711953006
+                ],
+                "zero_one_positive_finite": 24
+              },
+              "speed": {
+                "total": 1.0875956567514047,
+                "entry": 0.876036927954866,
+                "intensity": 0.2115587287965387,
+                "null_95": [
+                  -0.7500602363748431,
+                  0.6793747946661824
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.005,
+                "cohort": {
+                  "2008": 0.8046856199007425,
+                  "2009": 1.128862431341661,
+                  "2010": 1.4549605165611657
+                },
+                "zero_one_positive_range": [
+                  0.9984055784808353,
+                  1.2785941072005997
+                ],
+                "zero_one_positive_finite": 24
+              },
+              "evaluation": {
+                "total": 1.4936224705984449,
+                "entry": 1.1633410846394785,
+                "intensity": 0.3302813859589664,
+                "null_95": [
+                  -0.7652896291452782,
+                  0.6385659376169053
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.7405721445452018,
+                  "2009": 1.247817168527369,
+                  "2010": 1.5625087220557612
+                },
+                "zero_one_positive_range": [
+                  1.241708709222468,
+                  1.580054603591257
+                ],
+                "zero_one_positive_finite": 24
+              },
+              "class_shift": {
+                "total": 1.9180081805094136,
+                "entry": 1.5897086274964225,
+                "intensity": 0.3282995530129911,
+                "null_95": [
+                  -0.593854279650961,
+                  0.8005925859640872
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 2.0374784057583346,
+                  "2009": 2.074367099865863,
+                  "2010": 1.4401645261135094
+                },
+                "zero_one_positive_range": [
+                  1.6200451334132193,
+                  2.048358728806813
+                ],
+                "zero_one_positive_finite": 24
+              },
+              "evaluation_given_rank_speed": {
+                "total": -0.10801342738483569,
+                "entry": -0.10644843358261014,
+                "intensity": -0.0015649938022255505,
+                "null_95": [
+                  -0.6862662808023097,
+                  0.7192423871093824
+                ],
+                "p_positive": 0.596,
+                "p_two_sided": 0.775,
+                "cohort": {
+                  "2008": 0.6400708650882451,
+                  "2009": -0.7090905551004993,
+                  "2010": -0.1658823216166499
+                },
+                "zero_one_positive_range": [
+                  -0.5058046629115059,
+                  -0.03968417338033181
+                ],
+                "zero_one_positive_finite": 24
+              },
+              "speed_given_rank_evaluation": {
+                "total": -0.628554072556133,
+                "entry": -0.46691183181999923,
+                "intensity": -0.1616422407361338,
+                "null_95": [
+                  -0.7032860084014374,
+                  0.6367815300420288
+                ],
+                "p_positive": 0.962,
+                "p_two_sided": 0.065,
+                "cohort": {
+                  "2008": -1.0587057077282498,
+                  "2009": -0.5436570233576195,
+                  "2010": -0.11112921715678922
+                },
+                "zero_one_positive_range": [
+                  -0.6972572907155927,
+                  -0.45121860021562177
+                ],
+                "zero_one_positive_finite": 24
+              },
+              "rank_given_speed_evaluation": {
+                "total": 1.230956809606399,
+                "entry": 0.959196613945253,
+                "intensity": 0.27176019566114595,
+                "null_95": [
+                  -0.7174248904759194,
+                  0.7008945005954307
+                ],
+                "p_positive": 0.002,
+                "p_two_sided": 0.002,
+                "cohort": {
+                  "2008": 0.9486090536521403,
+                  "2009": 1.6077828277193804,
+                  "2010": 0.9743263614964887
+                },
+                "zero_one_positive_range": [
+                  1.1096054921399248,
+                  1.489932178050647
+                ],
+                "zero_one_positive_finite": 24
+              },
+              "speed_given_rank": {
+                "total": -0.6327819160554279,
+                "entry": -0.47846210050775423,
+                "intensity": -0.15431981554767366,
+                "null_95": [
+                  -0.7103457373792305,
+                  0.6390687156100356
+                ],
+                "p_positive": 0.964,
+                "p_two_sided": 0.065,
+                "cohort": {
+                  "2008": -1.0421609327632793,
+                  "2009": -0.565113503831672,
+                  "2010": -0.11596477404959361
+                },
+                "zero_one_positive_range": [
+                  -0.7017686194069406,
+                  -0.45440120292356057
+                ],
+                "zero_one_positive_finite": 24
+              },
+              "rank_given_speed": {
+                "total": 1.5925561320735822,
+                "entry": 1.2317239264693847,
+                "intensity": 0.3608322056041975,
+                "null_95": [
+                  -0.6933747698475735,
+                  0.6505391330741324
+                ],
+                "p_positive": 0.003,
+                "p_two_sided": 0.003,
+                "cohort": {
+                  "2008": 1.848795649849475,
+                  "2009": 1.5756646898118036,
+                  "2010": 1.2217840878041033
+                },
+                "zero_one_positive_range": [
+                  1.3382026602633632,
+                  1.6702751051892488
+                ],
+                "zero_one_positive_finite": 24
+              },
+              "evaluation_given_rank_speed_class_shift": {
+                "total": -0.12653471143770534,
+                "entry": -0.10906079290385498,
+                "intensity": -0.017473918533850358,
+                "null_95": [
+                  -0.6806543792771977,
+                  0.7042036242066154
+                ],
+                "p_positive": 0.619,
+                "p_two_sided": 0.728,
+                "cohort": {
+                  "2008": 0.6261573977313771,
+                  "2009": -0.7651822463840163,
+                  "2010": -0.12186910828773649
+                },
+                "zero_one_positive_range": [
+                  -0.5109731077562752,
+                  -0.060976634935598184
+                ],
+                "zero_one_positive_finite": 24
+              },
+              "speed_given_rank_class_shift": {
+                "total": -0.3971577894613006,
+                "entry": -0.2793860517307536,
+                "intensity": -0.117771737730547,
+                "null_95": [
+                  -0.6877336819187323,
+                  0.6625706041495123
+                ],
+                "p_positive": 0.89,
+                "p_two_sided": 0.226,
+                "cohort": {
+                  "2008": -0.7901201887060544,
+                  "2009": -0.2659866573372672,
+                  "2010": -0.02402528234470624
+                },
+                "zero_one_positive_range": [
+                  -0.4693139917605859,
+                  -0.206024143878903
+                ],
+                "zero_one_positive_finite": 24
+              },
+              "rank_given_speed_class_shift": {
+                "total": 1.2303586635275048,
+                "entry": 0.9259812071879544,
+                "intensity": 0.3043774563395504,
+                "null_95": [
+                  -0.6658819155356173,
+                  0.6744913342153787
+                ],
+                "p_positive": 0.003,
+                "p_two_sided": 0.003,
+                "cohort": {
+                  "2008": 1.4510156112893176,
+                  "2009": 1.1661829868358817,
+                  "2010": 1.003233279623382
+                },
+                "zero_one_positive_range": [
+                  0.9544313887629745,
+                  1.3175001829118969
+                ],
+                "zero_one_positive_finite": 24
+              }
+            }
+          },
+          "stability": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 4094,
+              "positive": 24,
+              "supported_candidates": 3094,
+              "supported_positive": 24,
+              "supported_cells": 5
+            },
+            "traits": {
+              "rank": {
+                "total": 1.7986162276684874,
+                "entry": 1.4188840983522357,
+                "intensity": 0.37973212931625167,
+                "null_95": [
+                  -0.7586010838912846,
+                  0.6481035220924339
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.6807945995538098,
+                  "2009": 1.8455503874498687,
+                  "2010": 1.8963698566321043
+                },
+                "zero_one_positive_range": [
+                  1.5870577737482412,
+                  1.9703554711953006
+                ],
+                "zero_one_positive_finite": 24
+              },
+              "speed": {
+                "total": 1.0875956567514047,
+                "entry": 0.876036927954866,
+                "intensity": 0.2115587287965387,
+                "null_95": [
+                  -0.7500602363748431,
+                  0.6793747946661824
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.005,
+                "cohort": {
+                  "2008": 0.8046856199007425,
+                  "2009": 1.128862431341661,
+                  "2010": 1.4549605165611657
+                },
+                "zero_one_positive_range": [
+                  0.9984055784808353,
+                  1.2785941072005997
+                ],
+                "zero_one_positive_finite": 24
+              },
+              "stability": {
+                "total": -0.39885407318635857,
+                "entry": -0.055370913123611226,
+                "intensity": -0.3434831600627474,
+                "null_95": [
+                  -0.7588529462090559,
+                  0.49714494908140516
+                ],
+                "p_positive": 0.911,
+                "p_two_sided": 0.162,
+                "cohort": {
+                  "2008": -0.9147938414980201,
+                  "2009": 0.1857233121227345,
+                  "2010": -0.6746702681696346
+                },
+                "zero_one_positive_range": [
+                  -0.5106807528482707,
+                  0.08837066160030532
+                ],
+                "zero_one_positive_finite": 24
+              },
+              "stability_given_rank_speed": {
+                "total": -0.4717553815485777,
+                "entry": -0.09189433388258733,
+                "intensity": -0.3798610476659904,
+                "null_95": [
+                  -0.7181054288464022,
+                  0.5644560994337409
+                ],
+                "p_positive": 0.932,
+                "p_two_sided": 0.131,
+                "cohort": {
+                  "2008": -1.019467063426153,
+                  "2009": 0.2784813374771638,
+                  "2010": -1.0053284091247046
+                },
+                "zero_one_positive_range": [
+                  -0.5971569698576891,
+                  -0.011706691191496477
+                ],
+                "zero_one_positive_finite": 24
+              }
+            }
+          }
+        },
+        "female": {
+          "coverage": {
+            "retained": {
+              "candidates": 4643,
+              "positive": 1690,
+              "child_links": 3149,
+              "mean_original_performance": 0.42117744186983996,
+              "mean_original_starts": 8.35688132672841
+            },
+            "excluded": {
+              "candidates": 338,
+              "positive": 173,
+              "child_links": 311,
+              "mean_original_performance": 0.4764259443395921,
+              "mean_original_starts": 10.736686390532544
+            }
+          },
+          "original_rank_on_support": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 4643,
+              "positive": 1690,
+              "supported_candidates": 4643,
+              "supported_positive": 1690,
+              "supported_cells": 9
+            },
+            "traits": {
+              "perf": {
+                "total": 0.3268436432859907,
+                "entry": 0.3552272228880958,
+                "intensity": -0.02838357960210508,
+                "null_95": [
+                  -0.04382959458182748,
+                  0.04935949972369438
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.34523404479747366,
+                  "2009": 0.34027153202727106,
+                  "2010": 0.29546771680302236
+                },
+                "zero_one_positive_range": [
+                  0.32301924529901754,
+                  0.3296119892294847
+                ],
+                "zero_one_positive_finite": 1690
+              }
+            }
+          },
+          "joint": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 4643,
+              "positive": 1690,
+              "supported_candidates": 4643,
+              "supported_positive": 1690,
+              "supported_cells": 9
+            },
+            "traits": {
+              "rank": {
+                "total": 0.3268436432859907,
+                "entry": 0.3552272228880958,
+                "intensity": -0.02838357960210508,
+                "null_95": [
+                  -0.04382959458182748,
+                  0.04935949972369438
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.34523404479747366,
+                  "2009": 0.34027153202727106,
+                  "2010": 0.29546771680302236
+                },
+                "zero_one_positive_range": [
+                  0.32301924529901754,
+                  0.3296119892294847
+                ],
+                "zero_one_positive_finite": 1690
+              },
+              "speed": {
+                "total": 0.2545665687642216,
+                "entry": 0.2837807611729181,
+                "intensity": -0.029214192408696493,
+                "null_95": [
+                  -0.04669524935406569,
+                  0.04499467004232907
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.2493982926783685,
+                  "2009": 0.2537703764195731,
+                  "2010": 0.26036085326118635
+                },
+                "zero_one_positive_range": [
+                  0.2520926473288321,
+                  0.25902539299265054
+                ],
+                "zero_one_positive_finite": 1690
+              },
+              "evaluation": {
+                "total": 0.4578117721919965,
+                "entry": 0.46926593182000886,
+                "intensity": -0.011454159628012384,
+                "null_95": [
+                  -0.04487306589401056,
+                  0.05288578956732518
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.46091602196175957,
+                  "2009": 0.4625570875502086,
+                  "2010": 0.4499986936935078
+                },
+                "zero_one_positive_range": [
+                  0.4544866780674262,
+                  0.460855611490237
+                ],
+                "zero_one_positive_finite": 1690
+              },
+              "class_shift": {
+                "total": 0.10195896240382833,
+                "entry": 0.11009964758998145,
+                "intensity": -0.008140685186153115,
+                "null_95": [
+                  -0.04795147483796894,
+                  0.042964227154891815
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.12221961423604495,
+                  "2009": 0.09727813148508664,
+                  "2010": 0.08716648153709391
+                },
+                "zero_one_positive_range": [
+                  0.0969260377655856,
+                  0.10427389478186339
+                ],
+                "zero_one_positive_finite": 1690
+              },
+              "evaluation_given_rank_speed": {
+                "total": 0.33148925644702415,
+                "entry": 0.3082954814965288,
+                "intensity": 0.02319377495049535,
+                "null_95": [
+                  -0.04560978545780092,
+                  0.047104620020292136
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.3110960662110126,
+                  "2009": 0.32687541590901575,
+                  "2010": 0.3558474468551465
+                },
+                "zero_one_positive_range": [
+                  0.3272156076255026,
+                  0.33511785606072486
+                ],
+                "zero_one_positive_finite": 1690
+              },
+              "speed_given_rank_evaluation": {
+                "total": -0.00220438246234244,
+                "entry": 0.00621442619409337,
+                "intensity": -0.00841880865643581,
+                "null_95": [
+                  -0.047457903318463814,
+                  0.04504460453325987
+                ],
+                "p_positive": 0.522,
+                "p_two_sided": 0.921,
+                "cohort": {
+                  "2008": -0.038767483077959,
+                  "2009": -0.02414012229619509,
+                  "2010": 0.0553416256521804
+                },
+                "zero_one_positive_range": [
+                  -0.005723938317097461,
+                  0.00569557095072145
+                ],
+                "zero_one_positive_finite": 1690
+              },
+              "rank_given_speed_evaluation": {
+                "total": -0.05500979115054648,
+                "entry": -0.033739311689245724,
+                "intensity": -0.021270479461300756,
+                "null_95": [
+                  -0.04527183453066309,
+                  0.045045758758507456
+                ],
+                "p_positive": 0.993,
+                "p_two_sided": 0.017,
+                "cohort": {
+                  "2008": -0.018353998157729742,
+                  "2009": -0.03504210222359727,
+                  "2010": -0.11064685196610309
+                },
+                "zero_one_positive_range": [
+                  -0.05944144191974116,
+                  -0.051465148175883046
+                ],
+                "zero_one_positive_finite": 1690
+              },
+              "speed_given_rank": {
+                "total": -0.012088396289515368,
+                "entry": -0.003200328077197989,
+                "intensity": -0.008888068212317378,
+                "null_95": [
+                  -0.046264292746975945,
+                  0.04441679678571008
+                ],
+                "p_positive": 0.677,
+                "p_two_sided": 0.632,
+                "cohort": {
+                  "2008": -0.05069713413167385,
+                  "2009": -0.029309680008398523,
+                  "2010": 0.04264395532796688
+                },
+                "zero_one_positive_range": [
+                  -0.01564300517842852,
+                  -0.004103580135468491
+                ],
+                "zero_one_positive_finite": 1690
+              },
+              "rank_given_speed": {
+                "total": 0.20814583841864107,
+                "entry": 0.2164389174954591,
+                "intensity": -0.008293079076818033,
+                "null_95": [
+                  -0.044879852687136755,
+                  0.04697209291935219
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.24585010621053033,
+                  "2009": 0.23248257164316566,
+                  "2010": 0.1470609690653628
+                },
+                "zero_one_positive_range": [
+                  0.20152185991782015,
+                  0.21212449387843343
+                ],
+                "zero_one_positive_finite": 1690
+              },
+              "evaluation_given_rank_speed_class_shift": {
+                "total": 0.32905428868110365,
+                "entry": 0.30642943992982485,
+                "intensity": 0.022624848751278792,
+                "null_95": [
+                  -0.04594521833388334,
+                  0.046691714458620706
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.30595308068553334,
+                  "2009": 0.3277799893617952,
+                  "2010": 0.35263391457358645
+                },
+                "zero_one_positive_range": [
+                  0.32491312834784103,
+                  0.33269820726866234
+                ],
+                "zero_one_positive_finite": 1690
+              },
+              "speed_given_rank_class_shift": {
+                "total": -0.0027409550185846267,
+                "entry": 0.005510576808158781,
+                "intensity": -0.008251531826743408,
+                "null_95": [
+                  -0.04619080851767305,
+                  0.04510065943826631
+                ],
+                "p_positive": 0.526,
+                "p_two_sided": 0.905,
+                "cohort": {
+                  "2008": -0.04902666130636795,
+                  "2009": -0.00926366145344016,
+                  "2010": 0.048533973178128964
+                },
+                "zero_one_positive_range": [
+                  -0.00630769339850238,
+                  0.005262509908790063
+                ],
+                "zero_one_positive_finite": 1690
+              },
+              "rank_given_speed_class_shift": {
+                "total": 0.19665447725046617,
+                "entry": 0.20507572884679443,
+                "intensity": -0.008421251596328255,
+                "null_95": [
+                  -0.044123689835642584,
+                  0.04707330106818432
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.24050663637864028,
+                  "2009": 0.20948415483362798,
+                  "2010": 0.14132306190630203
+                },
+                "zero_one_positive_range": [
+                  0.18999931993730715,
+                  0.20065459939851832
+                ],
+                "zero_one_positive_finite": 1690
+              }
+            }
+          },
+          "stability": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 3319,
+              "positive": 1385,
+              "supported_candidates": 3319,
+              "supported_positive": 1385,
+              "supported_cells": 9
+            },
+            "traits": {
+              "rank": {
+                "total": 0.26294341510764124,
+                "entry": 0.31518391586880906,
+                "intensity": -0.05224050076116782,
+                "null_95": [
+                  -0.05108607337803279,
+                  0.04679381620775285
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.2948700520342226,
+                  "2009": 0.28774239658807493,
+                  "2010": 0.20900261840366277
+                },
+                "zero_one_positive_range": [
+                  0.2591854459784359,
+                  0.26681609670319495
+                ],
+                "zero_one_positive_finite": 1385
+              },
+              "speed": {
+                "total": 0.18894295025640861,
+                "entry": 0.2321132757216278,
+                "intensity": -0.04317032546521918,
+                "null_95": [
+                  -0.05247514991142352,
+                  0.04771676254448024
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.204639625520618,
+                  "2009": 0.19697393451404357,
+                  "2010": 0.16655889105442312
+                },
+                "zero_one_positive_range": [
+                  0.18548214362052018,
+                  0.19518046784983897
+                ],
+                "zero_one_positive_finite": 1385
+              },
+              "stability": {
+                "total": -0.041158612331542554,
+                "entry": -0.018257101087202125,
+                "intensity": -0.02290151124434043,
+                "null_95": [
+                  -0.04538882776477013,
+                  0.044929388886924285
+                ],
+                "p_positive": 0.962,
+                "p_two_sided": 0.083,
+                "cohort": {
+                  "2008": -0.053420134097453574,
+                  "2009": -0.04741124685987377,
+                  "2010": -0.023693887166856446
+                },
+                "zero_one_positive_range": [
+                  -0.043505479598068664,
+                  -0.02361165654145385
+                ],
+                "zero_one_positive_finite": 1385
+              },
+              "stability_given_rank_speed": {
+                "total": -0.06773205285833128,
+                "entry": -0.052145301945792775,
+                "intensity": -0.015586750912538506,
+                "null_95": [
+                  -0.04635869885291801,
+                  0.04588105941608948
+                ],
+                "p_positive": 0.996,
+                "p_two_sided": 0.005,
+                "cohort": {
+                  "2008": -0.07076676690321514,
+                  "2009": -0.08161961517483497,
+                  "2010": -0.05114528180960565
+                },
+                "zero_one_positive_range": [
+                  -0.07087655724497312,
+                  -0.053774079538698547
+                ],
+                "zero_one_positive_finite": 1385
+              }
+            }
+          }
+        }
+      },
+      "pool_class/partial80": {
+        "male": {
+          "coverage": {
+            "retained": {
+              "candidates": 5611,
+              "positive": 31,
+              "child_links": 2626,
+              "mean_original_performance": 0.48133945992570554,
+              "mean_original_starts": 9.879700588130458
+            },
+            "excluded": {
+              "candidates": 235,
+              "positive": 6,
+              "child_links": 100,
+              "mean_original_performance": 0.5231678082438578,
+              "mean_original_starts": 9.029787234042553
+            }
+          },
+          "original_rank_on_support": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 5611,
+              "positive": 31,
+              "supported_candidates": 3937,
+              "supported_positive": 31,
+              "supported_cells": 6
+            },
+            "traits": {
+              "perf": {
+                "total": 1.9140647024124138,
+                "entry": 1.5697630827176678,
+                "intensity": 0.34430161969474593,
+                "null_95": [
+                  -0.6496054490637063,
+                  0.5365461811438549
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.721956675815441,
+                  "2009": 1.9420042976216179,
+                  "2010": 2.076412266000878
+                },
+                "zero_one_positive_range": [
+                  1.7399800901068838,
+                  2.0597133846620665
+                ],
+                "zero_one_positive_finite": 30
+              }
+            }
+          },
+          "joint": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 5611,
+              "positive": 31,
+              "supported_candidates": 3937,
+              "supported_positive": 31,
+              "supported_cells": 6
+            },
+            "traits": {
+              "rank": {
+                "total": 1.9134797685823484,
+                "entry": 1.5663724889573245,
+                "intensity": 0.34710727962502386,
+                "null_95": [
+                  -0.6377558281930293,
+                  0.5343409758421795
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.7139056069222116,
+                  "2009": 1.9283506466659117,
+                  "2010": 2.0971382722256697
+                },
+                "zero_one_positive_range": [
+                  1.739698925432226,
+                  2.0586043198811277
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "speed": {
+                "total": 1.0559748602517456,
+                "entry": 0.8599669924337692,
+                "intensity": 0.1960078678179764,
+                "null_95": [
+                  -0.5975403584088023,
+                  0.5059687651417604
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.002,
+                "cohort": {
+                  "2008": 0.7593858498572679,
+                  "2009": 1.1216593329684519,
+                  "2010": 1.2827191077899827
+                },
+                "zero_one_positive_range": [
+                  0.9822635993585482,
+                  1.2181186552934364
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "evaluation": {
+                "total": 1.6130900953008904,
+                "entry": 1.3195596144071848,
+                "intensity": 0.2935304808937056,
+                "null_95": [
+                  -0.6511221690358644,
+                  0.55013185513978
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.6878966401693756,
+                  "2009": 1.4835234169766518,
+                  "2010": 1.675660206049445
+                },
+                "zero_one_positive_range": [
+                  1.4382034855112087,
+                  1.723363434028739
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "class_shift": {
+                "total": 1.8814562461716093,
+                "entry": 1.7157368644691369,
+                "intensity": 0.16571938170247247,
+                "null_95": [
+                  -0.5139959074461774,
+                  0.6315051131731868
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.9154721130404706,
+                  "2009": 1.8824998726248312,
+                  "2010": 1.8463607440150045
+                },
+                "zero_one_positive_range": [
+                  1.6297437675081474,
+                  1.9876859296892861
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "evaluation_given_rank_speed": {
+                "total": -0.05622056686472988,
+                "entry": -0.03935047590988136,
+                "intensity": -0.016870090954848517,
+                "null_95": [
+                  -0.5607643417048344,
+                  0.6197870748002181
+                ],
+                "p_positive": 0.576,
+                "p_two_sided": 0.863,
+                "cohort": {
+                  "2008": 0.490978216782304,
+                  "2009": -0.36878556198009327,
+                  "2010": -0.2717287117231059
+                },
+                "zero_one_positive_range": [
+                  -0.39201856334116747,
+                  0.09549206510357322
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "speed_given_rank_evaluation": {
+                "total": -0.8270436946801742,
+                "entry": -0.6877588573323732,
+                "intensity": -0.13928483734780106,
+                "null_95": [
+                  -0.5958550517184628,
+                  0.5206507912373212
+                ],
+                "p_positive": 0.993,
+                "p_two_sided": 0.009,
+                "cohort": {
+                  "2008": -1.1293618036996627,
+                  "2009": -0.6384901053167468,
+                  "2010": -0.7247950604087314
+                },
+                "zero_one_positive_range": [
+                  -0.8887945806147137,
+                  -0.7139643466031652
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "rank_given_speed_evaluation": {
+                "total": 1.3470603235534624,
+                "entry": 1.0919229238513852,
+                "intensity": 0.25513739970207716,
+                "null_95": [
+                  -0.5703068923212785,
+                  0.5533671578147519
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.1089870143079918,
+                  "2009": 1.4409868628177227,
+                  "2010": 1.4854025738512289
+                },
+                "zero_one_positive_range": [
+                  1.2489492729358476,
+                  1.5640536356975259
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "speed_given_rank": {
+                "total": -0.8257074442438794,
+                "entry": -0.693279734841417,
+                "intensity": -0.1324277094024624,
+                "null_95": [
+                  -0.5952280097237131,
+                  0.5275144132714039
+                ],
+                "p_positive": 0.993,
+                "p_two_sided": 0.009,
+                "cohort": {
+                  "2008": -1.110026092045945,
+                  "2009": -0.6479804818190883,
+                  "2010": -0.7299699117450127
+                },
+                "zero_one_positive_range": [
+                  -0.883584348032613,
+                  -0.7141219773146831
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "rank_given_speed": {
+                "total": 1.8191764400182935,
+                "entry": 1.4938981144646994,
+                "intensity": 0.32527832555359404,
+                "null_95": [
+                  -0.5757677411155278,
+                  0.5935706586936412
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.9382758857977718,
+                  "2009": 1.705051040884014,
+                  "2010": 1.8211229490678256
+                },
+                "zero_one_positive_range": [
+                  1.6262574210146994,
+                  1.8895234675691126
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "evaluation_given_rank_speed_class_shift": {
+                "total": -0.06122944247202614,
+                "entry": -0.03548889044907108,
+                "intensity": -0.02574055202295506,
+                "null_95": [
+                  -0.5654168577846249,
+                  0.6122949808571355
+                ],
+                "p_positive": 0.586,
+                "p_two_sided": 0.848,
+                "cohort": {
+                  "2008": 0.462224772174675,
+                  "2009": -0.4048087986148598,
+                  "2010": -0.2201415467896894
+                },
+                "zero_one_positive_range": [
+                  -0.3893567755260871,
+                  0.09565614707150488
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "speed_given_rank_class_shift": {
+                "total": -0.6177009612215448,
+                "entry": -0.4970228797881707,
+                "intensity": -0.12067808143337411,
+                "null_95": [
+                  -0.5932992383596848,
+                  0.5123919258561599
+                ],
+                "p_positive": 0.978,
+                "p_two_sided": 0.029,
+                "cohort": {
+                  "2008": -0.9080518606406152,
+                  "2009": -0.3792593682554545,
+                  "2010": -0.580282993974321
+                },
+                "zero_one_positive_range": [
+                  -0.6903209912802228,
+                  -0.49222442577687775
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "rank_given_speed_class_shift": {
+                "total": 1.4927374451468847,
+                "entry": 1.1840552463707026,
+                "intensity": 0.3086821987761821,
+                "null_95": [
+                  -0.586643996310329,
+                  0.5964151216090344
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.6083900584536712,
+                  "2009": 1.3318777505678234,
+                  "2010": 1.5476584728806153
+                },
+                "zero_one_positive_range": [
+                  1.2735342667551472,
+                  1.5827406952065957
+                ],
+                "zero_one_positive_finite": 30
+              }
+            }
+          },
+          "stability": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 4403,
+              "positive": 31,
+              "supported_candidates": 3937,
+              "supported_positive": 31,
+              "supported_cells": 6
+            },
+            "traits": {
+              "rank": {
+                "total": 1.9134797685823484,
+                "entry": 1.5663724889573245,
+                "intensity": 0.34710727962502386,
+                "null_95": [
+                  -0.6377558281930293,
+                  0.5343409758421795
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 1.7139056069222116,
+                  "2009": 1.9283506466659117,
+                  "2010": 2.0971382722256697
+                },
+                "zero_one_positive_range": [
+                  1.739698925432226,
+                  2.0586043198811277
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "speed": {
+                "total": 1.0559748602517456,
+                "entry": 0.8599669924337692,
+                "intensity": 0.1960078678179764,
+                "null_95": [
+                  -0.5975403584088023,
+                  0.5059687651417604
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.002,
+                "cohort": {
+                  "2008": 0.7593858498572679,
+                  "2009": 1.1216593329684519,
+                  "2010": 1.2827191077899827
+                },
+                "zero_one_positive_range": [
+                  0.9822635993585482,
+                  1.2181186552934364
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "stability": {
+                "total": -0.236167092301295,
+                "entry": 0.07285789742719888,
+                "intensity": -0.3090249897284939,
+                "null_95": [
+                  -0.6738837128129207,
+                  0.4639995236248843
+                ],
+                "p_positive": 0.808,
+                "p_two_sided": 0.363,
+                "cohort": {
+                  "2008": -0.8339344951579648,
+                  "2009": 0.15489254403059685,
+                  "2010": -0.05332052189183376
+                },
+                "zero_one_positive_range": [
+                  -0.32314957803683564,
+                  0.17615761115655898
+                ],
+                "zero_one_positive_finite": 30
+              },
+              "stability_given_rank_speed": {
+                "total": -0.24293400930343528,
+                "entry": 0.09932414368846762,
+                "intensity": -0.3422581529919029,
+                "null_95": [
+                  -0.6565526947061054,
+                  0.4675206996015924
+                ],
+                "p_positive": 0.788,
+                "p_two_sided": 0.379,
+                "cohort": {
+                  "2008": -0.899902566929222,
+                  "2009": 0.2868443569686344,
+                  "2010": -0.1479504246012919
+                },
+                "zero_one_positive_range": [
+                  -0.34192238843081046,
+                  0.14573305237299666
+                ],
+                "zero_one_positive_finite": 30
+              }
+            }
+          }
+        },
+        "female": {
+          "coverage": {
+            "retained": {
+              "candidates": 4828,
+              "positive": 1764,
+              "child_links": 3267,
+              "mean_original_performance": 0.4238778857810445,
+              "mean_original_starts": 8.547224523612261
+            },
+            "excluded": {
+              "candidates": 153,
+              "positive": 99,
+              "child_links": 193,
+              "mean_original_performance": 0.4580156812912821,
+              "mean_original_starts": 7.607843137254902
+            }
+          },
+          "original_rank_on_support": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 4828,
+              "positive": 1764,
+              "supported_candidates": 4828,
+              "supported_positive": 1764,
+              "supported_cells": 9
+            },
+            "traits": {
+              "perf": {
+                "total": 0.3246509112744411,
+                "entry": 0.35380044983492864,
+                "intensity": -0.02914953856048752,
+                "null_95": [
+                  -0.048707730213986486,
+                  0.04328558647866112
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.3505593428510209,
+                  "2009": 0.33357264724029323,
+                  "2010": 0.28953958462116913
+                },
+                "zero_one_positive_range": [
+                  0.3209454341705288,
+                  0.327301873520015
+                ],
+                "zero_one_positive_finite": 1764
+              }
+            }
+          },
+          "joint": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 4828,
+              "positive": 1764,
+              "supported_candidates": 4828,
+              "supported_positive": 1764,
+              "supported_cells": 9
+            },
+            "traits": {
+              "rank": {
+                "total": 0.32404051606467293,
+                "entry": 0.35336578110181105,
+                "intensity": -0.029325265037138115,
+                "null_95": [
+                  -0.04817710806387227,
+                  0.042821583069642254
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.34983035427903486,
+                  "2009": 0.33222026663710025,
+                  "2010": 0.2898042263482198
+                },
+                "zero_one_positive_range": [
+                  0.32033330957201217,
+                  0.3266885536928222
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "speed": {
+                "total": 0.2533769259018799,
+                "entry": 0.28239154668522337,
+                "intensity": -0.029014620783343492,
+                "null_95": [
+                  -0.04657640393818944,
+                  0.047340530253170886
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.25625444817777193,
+                  "2009": 0.24853363624310315,
+                  "2010": 0.2554210627486544
+                },
+                "zero_one_positive_range": [
+                  0.25095435971002716,
+                  0.25778888136934563
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "evaluation": {
+                "total": 0.453424731407391,
+                "entry": 0.46548500040253477,
+                "intensity": -0.012060268995143786,
+                "null_95": [
+                  -0.04740753956050936,
+                  0.04363586400912641
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.4611024513487589,
+                  "2009": 0.45411411401930746,
+                  "2010": 0.4450110255241462
+                },
+                "zero_one_positive_range": [
+                  0.45022451921694145,
+                  0.45633073272264074
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "class_shift": {
+                "total": 0.10013618186807247,
+                "entry": 0.11070524742308668,
+                "intensity": -0.010569065555014218,
+                "null_95": [
+                  -0.04541501619689629,
+                  0.04515693337027351
+                ],
+                "p_positive": 0.002,
+                "p_two_sided": 0.002,
+                "cohort": {
+                  "2008": 0.11072529631127172,
+                  "2009": 0.10774688693071355,
+                  "2010": 0.08174697917313907
+                },
+                "zero_one_positive_range": [
+                  0.09530745428617307,
+                  0.10237014723115703
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "evaluation_given_rank_speed": {
+                "total": 0.32753489789135737,
+                "entry": 0.30400787142915786,
+                "intensity": 0.023527026462199507,
+                "null_95": [
+                  -0.04825551956071205,
+                  0.04166443218305209
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.3048273845631771,
+                  "2009": 0.32317638683234406,
+                  "2010": 0.3547823298709539
+                },
+                "zero_one_positive_range": [
+                  0.3234180403009495,
+                  0.33104673169240584
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "speed_given_rank_evaluation": {
+                "total": -0.0017105493322266089,
+                "entry": 0.004879578182904669,
+                "intensity": -0.006590127515131277,
+                "null_95": [
+                  -0.044540623385178425,
+                  0.043637422449363084
+                ],
+                "p_positive": 0.545,
+                "p_two_sided": 0.944,
+                "cohort": {
+                  "2008": -0.03643933865392473,
+                  "2009": -0.022269632832855234,
+                  "2010": 0.05411575431681945
+                },
+                "zero_one_positive_range": [
+                  -0.005113326283496384,
+                  0.00605272580468943
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "rank_given_speed_evaluation": {
+                "total": -0.055049638147648114,
+                "entry": -0.031987230775007675,
+                "intensity": -0.02306240737264044,
+                "null_95": [
+                  -0.04417859171715097,
+                  0.04709293668814748
+                ],
+                "p_positive": 0.992,
+                "p_two_sided": 0.016,
+                "cohort": {
+                  "2008": -0.01695762461176047,
+                  "2009": -0.03757885827480842,
+                  "2010": -0.11110758965965438
+                },
+                "zero_one_positive_range": [
+                  -0.059355084431445465,
+                  -0.05162834126507011
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "speed_given_rank": {
+                "total": -0.010976521641694992,
+                "entry": -0.0039195252814649825,
+                "intensity": -0.007056996360230009,
+                "null_95": [
+                  -0.04473642248469101,
+                  0.043131363267879114
+                ],
+                "p_positive": 0.699,
+                "p_two_sided": 0.65,
+                "cohort": {
+                  "2008": -0.04800191005160189,
+                  "2009": -0.026845159223345502,
+                  "2010": 0.04237789060303641
+                },
+                "zero_one_positive_range": [
+                  -0.014409976073357655,
+                  -0.0031338495849857727
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "rank_given_speed": {
+                "total": 0.20495459604135352,
+                "entry": 0.2152876442137229,
+                "intensity": -0.01033304817236938,
+                "null_95": [
+                  -0.044022598463696265,
+                  0.04311525318640912
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.2442887031314766,
+                  "2009": 0.2255903242858014,
+                  "2010": 0.1444247039773122
+                },
+                "zero_one_positive_range": [
+                  0.19847049156338045,
+                  0.20880018412529996
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "evaluation_given_rank_speed_class_shift": {
+                "total": 0.3262779934557352,
+                "entry": 0.3034652341005707,
+                "intensity": 0.022812759355164525,
+                "null_95": [
+                  -0.0481035305585625,
+                  0.041998327812266666
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.30437481462593863,
+                  "2009": 0.32322102320640306,
+                  "2010": 0.35139157481995387
+                },
+                "zero_one_positive_range": [
+                  0.32229940061624485,
+                  0.3298089091201391
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "speed_given_rank_class_shift": {
+                "total": -0.0015627551479337584,
+                "entry": 0.004744828811821507,
+                "intensity": -0.006307583959755265,
+                "null_95": [
+                  -0.044608754675610124,
+                  0.04349309799634962
+                ],
+                "p_positive": 0.543,
+                "p_two_sided": 0.946,
+                "cohort": {
+                  "2008": -0.04732577742715201,
+                  "2009": -0.005144285577139258,
+                  "2010": 0.04804966673320803
+                },
+                "zero_one_positive_range": [
+                  -0.00500930469003044,
+                  0.006289460227097617
+                ],
+                "zero_one_positive_finite": 1764
+              },
+              "rank_given_speed_class_shift": {
+                "total": 0.19377590053553798,
+                "entry": 0.204421093829913,
+                "intensity": -0.010645193294375022,
+                "null_95": [
+                  -0.0443803481614547,
+                  0.04311007521557655
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.24064475174042244,
+                  "2009": 0.20130214871284247,
+                  "2010": 0.13903398249101134
+                },
+                "zero_one_positive_range": [
+                  0.1872720098483664,
+                  0.19764484819957556
+                ],
+                "zero_one_positive_finite": 1764
+              }
+            }
+          },
+          "stability": {
+            "status": "OBSERVED_CONDITIONAL_REPRESENTATION",
+            "qa": {
+              "candidates": 3490,
+              "positive": 1455,
+              "supported_candidates": 3490,
+              "supported_positive": 1455,
+              "supported_cells": 9
+            },
+            "traits": {
+              "rank": {
+                "total": 0.2622515275600213,
+                "entry": 0.3145316456707714,
+                "intensity": -0.05228011811075012,
+                "null_95": [
+                  -0.0455591481885911,
+                  0.04836470864429993
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.30421696433960427,
+                  "2009": 0.27973565754972407,
+                  "2010": 0.20403115992307216
+                },
+                "zero_one_positive_range": [
+                  0.25867768815032716,
+                  0.2659147727373005
+                ],
+                "zero_one_positive_finite": 1455
+              },
+              "speed": {
+                "total": 0.18948360512223608,
+                "entry": 0.23186474723956987,
+                "intensity": -0.04238114211733379,
+                "null_95": [
+                  -0.0456670494629239,
+                  0.046981706570569874
+                ],
+                "p_positive": 0.001,
+                "p_two_sided": 0.001,
+                "cohort": {
+                  "2008": 0.21466344128240306,
+                  "2009": 0.19214980289643008,
+                  "2010": 0.16236844831742392
+                },
+                "zero_one_positive_range": [
+                  0.18613227286599973,
+                  0.1955870208806672
+                ],
+                "zero_one_positive_finite": 1455
+              },
+              "stability": {
+                "total": -0.043298932499383436,
+                "entry": -0.020537544853744094,
+                "intensity": -0.02276138764563934,
+                "null_95": [
+                  -0.05021332238990305,
+                  0.044974366047312496
+                ],
+                "p_positive": 0.96,
+                "p_two_sided": 0.07,
+                "cohort": {
+                  "2008": -0.05693156150091889,
+                  "2009": -0.04741254638979131,
+                  "2010": -0.025950666628667865
+                },
+                "zero_one_positive_range": [
+                  -0.045530809994397806,
+                  -0.026075644573085168
+                ],
+                "zero_one_positive_finite": 1455
+              },
+              "stability_given_rank_speed": {
+                "total": -0.0700279773850202,
+                "entry": -0.054053081269089906,
+                "intensity": -0.015974896115930295,
+                "null_95": [
+                  -0.050552966192045384,
+                  0.04695129357540749
+                ],
+                "p_positive": 0.998,
+                "p_two_sided": 0.004,
+                "cohort": {
+                  "2008": -0.07697751315557602,
+                  "2009": -0.08130341768770642,
+                  "2010": -0.05201369038114119
+                },
+                "zero_one_positive_range": [
+                  -0.07301841006675781,
+                  -0.05626446817390783
+                ],
+                "zero_one_positive_finite": 1455
+              }
+            }
+          }
+        }
+      }
+    },
+    "limits": [
+      "Secondary same-source analysis; no independent replication.",
+      "Conditional representation and assessment associations not breeder causal preferences or genetic response.",
+      "Selection on history coverage, unverified quote clock, and no complete fertility census."
+    ]
+  }
+}

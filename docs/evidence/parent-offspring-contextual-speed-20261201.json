@@ -1,0 +1,1033 @@
+{
+  "source_commit": "f3cfc6e46cfbdfbfb0c8e16e8ba02b95dde530cc",
+  "run_id": 46642158611,
+  "job_id": 142623822305,
+  "artifact_id": 15485948658,
+  "artifact_digest": "sha256:5d2d9ee9d59380f4eea34b898bc11af0771065c8aafef70ba902e611caccab88",
+  "verification": "Successful job output and upload-log/metadata digest agree; ZIP not independently extracted.",
+  "result": {
+    "status": "CONTEXTUAL_SPEED_CONTINUITY",
+    "source_sha256": "c72d280ce82b583686caca6773fd1a7589917f9b10b96a25f8d4e96f9b7a4a8f",
+    "second_csv_sha256": "f3f585bf3ed7822e6a0a8d7d4bc6cb41c08c1026c17b210aaaba12e810c03f4e",
+    "PR143_PR145_PR147_parity": true,
+    "source_audit": {
+      "classified_scope": 522140,
+      "valid_keys": 522140,
+      "ambiguous_key_rows": 0,
+      "valid_races": 35439,
+      "valid_rows": 504756,
+      "complete_quote_rows": 504756,
+      "speed_primary_supported_rows": 85502,
+      "speed_no_month_supported_rows": 342096
+    },
+    "parent_join": {
+      "old_candidate_starts": 99987,
+      "old_candidate_horses": 10827,
+      "old_complete_event_keys": 99987,
+      "old_ambiguous_key_rows": 0,
+      "event_runner_matches": 99596,
+      "comparable_sex_rows": 99596,
+      "sex_disagreement_rows": 0,
+      "identity_context_matches": 96515,
+      "rank_disagreement_rows": 0,
+      "rank_agree_matches": 96515,
+      "quote_matched_rows": 96515
+    },
+    "child_join": {
+      "old_candidate_starts": 102274,
+      "old_candidate_horses": 15126,
+      "old_complete_event_keys": 102274,
+      "old_ambiguous_key_rows": 0,
+      "event_runner_matches": 102274,
+      "comparable_sex_rows": 102201,
+      "sex_disagreement_rows": 0,
+      "identity_context_matches": 99399,
+      "rank_disagreement_rows": 0,
+      "rank_agree_matches": 99399,
+      "quote_matched_rows": 99399
+    },
+    "child_reference_candidates": 15126,
+    "reference_folds": [
+      {
+        "fold": 0,
+        "train": 401515,
+        "test": 103241,
+        "supported": 103201,
+        "class_supported": 103145,
+        "solver": {
+          "columns": 1438,
+          "residual": 3.9010028636414984e-14,
+          "solver": "sparse_direct"
+        },
+        "class_solver": {
+          "columns": 1662,
+          "residual": 4.3851181967539364e-14,
+          "solver": "sparse_direct"
+        }
+      },
+      {
+        "fold": 1,
+        "train": 400607,
+        "test": 104149,
+        "supported": 104123,
+        "class_supported": 104091,
+        "solver": {
+          "columns": 1427,
+          "residual": 3.678092478449498e-14,
+          "solver": "sparse_direct"
+        },
+        "class_solver": {
+          "columns": 1652,
+          "residual": 2.565988423749767e-14,
+          "solver": "sparse_direct"
+        }
+      },
+      {
+        "fold": 2,
+        "train": 394006,
+        "test": 110750,
+        "supported": 110662,
+        "class_supported": 110662,
+        "solver": {
+          "columns": 1424,
+          "residual": 7.468671832036255e-14,
+          "solver": "sparse_direct"
+        },
+        "class_solver": {
+          "columns": 1649,
+          "residual": 2.1919324842054416e-14,
+          "solver": "sparse_direct"
+        }
+      },
+      {
+        "fold": 3,
+        "train": 413284,
+        "test": 91472,
+        "supported": 91301,
+        "class_supported": 91290,
+        "solver": {
+          "columns": 1433,
+          "residual": 4.0331359844868526e-14,
+          "solver": "sparse_direct"
+        },
+        "class_solver": {
+          "columns": 1657,
+          "residual": 3.21135834420747e-14,
+          "solver": "sparse_direct"
+        }
+      },
+      {
+        "fold": 4,
+        "train": 409612,
+        "test": 95144,
+        "supported": 95067,
+        "class_supported": 95035,
+        "solver": {
+          "columns": 1442,
+          "residual": 7.195041377006041e-14,
+          "solver": "sparse_direct"
+        },
+        "class_solver": {
+          "columns": 1668,
+          "residual": 2.4602207349410663e-14,
+          "solver": "sparse_direct"
+        }
+      }
+    ],
+    "results": {
+      "pool_class/full": {
+        "parent_coverage": 10018,
+        "child_coverage": 14672,
+        "child_reference_support": 14672,
+        "sex": {
+          "male": {
+            "status": "OBSERVED_CONDITIONAL_CONTINUITY",
+            "qa": {
+              "parent_coverage": 5367,
+              "covered_parents_with_children": 26,
+              "covered_child_links_before_parent_gate": 1580,
+              "birth_disagreement": 0,
+              "covered_child_links_after_parent_gate": 1575,
+              "supported_parents": 21,
+              "supported_cells": 3,
+              "supported_child_links": 1275,
+              "original_candidates": 5846,
+              "original_W": 2726,
+              "eligible_birth_links": 2272,
+              "original_positive_parents": 37,
+              "covered_observed_positive": 30
+            },
+            "traits": {
+              "rank_rank": {
+                "r": 0.17498806359813943,
+                "null_95": [
+                  -0.4650889725605586,
+                  0.42891949455482004
+                ],
+                "p_two_sided": 0.473,
+                "p_positive": 0.222,
+                "cohort": {
+                  "2008": 0.8059904433786641,
+                  "2009": -0.2133210931898758
+                },
+                "leave_one_fixed_standardization": [
+                  0.026733400264469374,
+                  0.26718952286712117
+                ]
+              },
+              "speed_speed": {
+                "r": 0.3101998848551364,
+                "null_95": [
+                  -0.43622375547862435,
+                  0.4663846574651518
+                ],
+                "p_two_sided": 0.187,
+                "p_positive": 0.101,
+                "cohort": {
+                  "2008": 0.6715640999535644,
+                  "2009": 0.0878219063330268
+                },
+                "leave_one_fixed_standardization": [
+                  0.14398969382515825,
+                  0.46137320147250305
+                ]
+              },
+              "speed_residual_speed_residual": {
+                "r": -0.1472609451321928,
+                "null_95": [
+                  -0.43397727434356187,
+                  0.4512161360947657
+                ],
+                "p_two_sided": 0.517,
+                "p_positive": 0.75,
+                "cohort": {
+                  "2008": 0.005309513119575449,
+                  "2009": -0.24115045790251172
+                },
+                "leave_one_fixed_standardization": [
+                  -0.24418864484111094,
+                  -0.04162451425565199
+                ]
+              },
+              "rank_speed": {
+                "r": 0.3212928278629996,
+                "null_95": [
+                  -0.45062194412472784,
+                  0.44811456003345973
+                ],
+                "p_two_sided": 0.187,
+                "p_positive": 0.092,
+                "cohort": {
+                  "2008": 0.8100055066329065,
+                  "2009": 0.020546564004595445
+                },
+                "leave_one_fixed_standardization": [
+                  0.17338682438384473,
+                  0.39494717447741506
+                ]
+              },
+              "speed_rank": {
+                "r": 0.3650262595015081,
+                "null_95": [
+                  -0.4664680263968662,
+                  0.4505198650464468
+                ],
+                "p_two_sided": 0.126,
+                "p_positive": 0.067,
+                "cohort": {
+                  "2008": 0.6739594642118847,
+                  "2009": 0.17491351814127637
+                },
+                "leave_one_fixed_standardization": [
+                  0.209278085692599,
+                  0.47544974826164027
+                ]
+              }
+            }
+          },
+          "female": {
+            "status": "OBSERVED_CONDITIONAL_CONTINUITY",
+            "qa": {
+              "parent_coverage": 4651,
+              "covered_parents_with_children": 1189,
+              "covered_child_links_before_parent_gate": 1908,
+              "birth_disagreement": 0,
+              "covered_child_links_after_parent_gate": 1709,
+              "supported_parents": 1189,
+              "supported_cells": 9,
+              "supported_child_links": 1709,
+              "original_candidates": 4981,
+              "original_W": 3460,
+              "eligible_birth_links": 3002,
+              "original_positive_parents": 1863,
+              "covered_observed_positive": 1693
+            },
+            "traits": {
+              "rank_rank": {
+                "r": 0.19836028155530347,
+                "null_95": [
+                  -0.0572716831552051,
+                  0.05764011029835089
+                ],
+                "p_two_sided": 0.001,
+                "p_positive": 0.001,
+                "cohort": {
+                  "2008": 0.21797340695452286,
+                  "2009": 0.16975317923857308,
+                  "2010": 0.21276933397595832
+                },
+                "leave_one_fixed_standardization": [
+                  0.19404235301713949,
+                  0.20261027624669004
+                ]
+              },
+              "speed_speed": {
+                "r": 0.11943516035901604,
+                "null_95": [
+                  -0.05441090477594716,
+                  0.05751066559372681
+                ],
+                "p_two_sided": 0.001,
+                "p_positive": 0.001,
+                "cohort": {
+                  "2008": 0.14275146586060636,
+                  "2009": 0.10178253411884872,
+                  "2010": 0.11436053913005029
+                },
+                "leave_one_fixed_standardization": [
+                  0.11301364298935067,
+                  0.12563360632871273
+                ]
+              },
+              "speed_residual_speed_residual": {
+                "r": 0.011420538877356832,
+                "null_95": [
+                  -0.05957335393916708,
+                  0.05070657821392378
+                ],
+                "p_two_sided": 0.71,
+                "p_positive": 0.349,
+                "cohort": {
+                  "2008": -0.04093402166545381,
+                  "2009": 0.06826965330340466,
+                  "2010": -0.0005512153037773002
+                },
+                "leave_one_fixed_standardization": [
+                  0.005530961789040328,
+                  0.016809653259328067
+                ]
+              },
+              "rank_speed": {
+                "r": 0.1505487856385291,
+                "null_95": [
+                  -0.0579870888690328,
+                  0.059453460593137705
+                ],
+                "p_two_sided": 0.001,
+                "p_positive": 0.001,
+                "cohort": {
+                  "2008": 0.20493994927080444,
+                  "2009": 0.10270546055836009,
+                  "2010": 0.14775800195080355
+                },
+                "leave_one_fixed_standardization": [
+                  0.14604180988092508,
+                  0.15538624643845664
+                ]
+              },
+              "speed_rank": {
+                "r": 0.15128291963490165,
+                "null_95": [
+                  -0.05361877358229364,
+                  0.05535953068234285
+                ],
+                "p_two_sided": 0.001,
+                "p_positive": 0.001,
+                "cohort": {
+                  "2008": 0.1685108837256048,
+                  "2009": 0.12731181901211006,
+                  "2010": 0.16236885853711888
+                },
+                "leave_one_fixed_standardization": [
+                  0.14494839330261053,
+                  0.15646990597617208
+                ]
+              }
+            }
+          }
+        }
+      },
+      "pool_class/partial80": {
+        "parent_coverage": 10441,
+        "child_coverage": 14682,
+        "child_reference_support": 14682,
+        "sex": {
+          "male": {
+            "status": "OBSERVED_CONDITIONAL_CONTINUITY",
+            "qa": {
+              "parent_coverage": 5612,
+              "covered_parents_with_children": 26,
+              "covered_child_links_before_parent_gate": 1583,
+              "birth_disagreement": 0,
+              "covered_child_links_after_parent_gate": 1578,
+              "supported_parents": 21,
+              "supported_cells": 3,
+              "supported_child_links": 1275,
+              "original_candidates": 5846,
+              "original_W": 2726,
+              "eligible_birth_links": 2272,
+              "original_positive_parents": 37,
+              "covered_observed_positive": 31
+            },
+            "traits": {
+              "rank_rank": {
+                "r": 0.17607918459907088,
+                "null_95": [
+                  -0.4647293496438838,
+                  0.4289992611371976
+                ],
+                "p_two_sided": 0.47,
+                "p_positive": 0.22,
+                "cohort": {
+                  "2008": 0.8059904433786641,
+                  "2009": -0.21155851311144802
+                },
+                "leave_one_fixed_standardization": [
+                  0.02787907731544741,
+                  0.2682209117101893
+                ]
+              },
+              "speed_speed": {
+                "r": 0.31027888756518274,
+                "null_95": [
+                  -0.4362591622744041,
+                  0.46640162770667426
+                ],
+                "p_two_sided": 0.187,
+                "p_positive": 0.101,
+                "cohort": {
+                  "2008": 0.6715640999535644,
+                  "2009": 0.08794952609540929
+                },
+                "leave_one_fixed_standardization": [
+                  0.1440726466707069,
+                  0.46144966193019776
+                ]
+              },
+              "speed_residual_speed_residual": {
+                "r": -0.14755056656154494,
+                "null_95": [
+                  -0.4325480908376293,
+                  0.45095422253559553
+                ],
+                "p_two_sided": 0.515,
+                "p_positive": 0.751,
+                "cohort": {
+                  "2008": 0.005309513119575449,
+                  "2009": -0.2416183079037729
+                },
+                "leave_one_fixed_standardization": [
+                  -0.24451461686757764,
+                  -0.04192861675647175
+                ]
+              },
+              "rank_speed": {
+                "r": 0.32137658380477635,
+                "null_95": [
+                  -0.45053458248989325,
+                  0.44818580778598915
+                ],
+                "p_two_sided": 0.187,
+                "p_positive": 0.092,
+                "cohort": {
+                  "2008": 0.8100055066329065,
+                  "2009": 0.020681862064388608
+                },
+                "leave_one_fixed_standardization": [
+                  0.17347476812271032,
+                  0.39503236216773235
+                ]
+              },
+              "speed_rank": {
+                "r": 0.3655122683865523,
+                "null_95": [
+                  -0.46601806315699734,
+                  0.45123328663585593
+                ],
+                "p_two_sided": 0.126,
+                "p_positive": 0.067,
+                "cohort": {
+                  "2008": 0.6739594642118847,
+                  "2009": 0.17569860941711707
+                },
+                "leave_one_fixed_standardization": [
+                  0.20978839502189545,
+                  0.4760514788136838
+                ]
+              }
+            }
+          },
+          "female": {
+            "status": "OBSERVED_CONDITIONAL_CONTINUITY",
+            "qa": {
+              "parent_coverage": 4829,
+              "covered_parents_with_children": 1245,
+              "covered_child_links_before_parent_gate": 1909,
+              "birth_disagreement": 0,
+              "covered_child_links_after_parent_gate": 1783,
+              "supported_parents": 1245,
+              "supported_cells": 9,
+              "supported_child_links": 1783,
+              "original_candidates": 4981,
+              "original_W": 3460,
+              "eligible_birth_links": 3002,
+              "original_positive_parents": 1863,
+              "covered_observed_positive": 1764
+            },
+            "traits": {
+              "rank_rank": {
+                "r": 0.19724629859881626,
+                "null_95": [
+                  -0.053987873017680356,
+                  0.05767635471818771
+                ],
+                "p_two_sided": 0.001,
+                "p_positive": 0.001,
+                "cohort": {
+                  "2008": 0.20660039697835614,
+                  "2009": 0.16671519400661391,
+                  "2010": 0.2268967702116886
+                },
+                "leave_one_fixed_standardization": [
+                  0.19311680730790395,
+                  0.2013130492932713
+                ]
+              },
+              "speed_speed": {
+                "r": 0.11287126215979013,
+                "null_95": [
+                  -0.055976054877758155,
+                  0.05296168397245782
+                ],
+                "p_two_sided": 0.001,
+                "p_positive": 0.001,
+                "cohort": {
+                  "2008": 0.11580413708778693,
+                  "2009": 0.09705344694591893,
+                  "2010": 0.13070896541311808
+                },
+                "leave_one_fixed_standardization": [
+                  0.1067015439440092,
+                  0.11879644683630479
+                ]
+              },
+              "speed_residual_speed_residual": {
+                "r": 0.010724438882672051,
+                "null_95": [
+                  -0.05551720058423683,
+                  0.053810162783634825
+                ],
+                "p_two_sided": 0.713,
+                "p_positive": 0.348,
+                "cohort": {
+                  "2008": -0.05339380150958568,
+                  "2009": 0.07301904775659304,
+                  "2010": 0.008503946665672528
+                },
+                "leave_one_fixed_standardization": [
+                  0.005065327118820857,
+                  0.01593884192276008
+                ]
+              },
+              "rank_speed": {
+                "r": 0.14812322351092633,
+                "null_95": [
+                  -0.052551648762061386,
+                  0.055994950461584286
+                ],
+                "p_two_sided": 0.001,
+                "p_positive": 0.001,
+                "cohort": {
+                  "2008": 0.1816823746321111,
+                  "2009": 0.10266238440735995,
+                  "2010": 0.16686811671632962
+                },
+                "leave_one_fixed_standardization": [
+                  0.1440316789594388,
+                  0.15276856483653428
+                ]
+              },
+              "speed_rank": {
+                "r": 0.14522635760817654,
+                "null_95": [
+                  -0.055216705125142845,
+                  0.05488101367719577
+                ],
+                "p_two_sided": 0.001,
+                "p_positive": 0.001,
+                "cohort": {
+                  "2008": 0.1541696478305613,
+                  "2009": 0.11754818375835221,
+                  "2010": 0.17150666096793826
+                },
+                "leave_one_fixed_standardization": [
+                  0.13914699837569666,
+                  0.15020840604821722
+                ]
+              }
+            }
+          }
+        }
+      },
+      "pool/full": {
+        "parent_coverage": 10043,
+        "child_coverage": 14683,
+        "child_reference_support": 14683,
+        "sex": {
+          "male": {
+            "status": "OBSERVED_CONDITIONAL_CONTINUITY",
+            "qa": {
+              "parent_coverage": 5385,
+              "covered_parents_with_children": 26,
+              "covered_child_links_before_parent_gate": 1583,
+              "birth_disagreement": 0,
+              "covered_child_links_after_parent_gate": 1578,
+              "supported_parents": 21,
+              "supported_cells": 3,
+              "supported_child_links": 1275,
+              "original_candidates": 5846,
+              "original_W": 2726,
+              "eligible_birth_links": 2272,
+              "original_positive_parents": 37,
+              "covered_observed_positive": 31
+            },
+            "traits": {
+              "rank_rank": {
+                "r": 0.1757027112254144,
+                "null_95": [
+                  -0.4648951711158261,
+                  0.42896172012997197
+                ],
+                "p_two_sided": 0.472,
+                "p_positive": 0.222,
+                "cohort": {
+                  "2008": 0.8059904433786641,
+                  "2009": -0.21216666240735466
+                },
+                "leave_one_fixed_standardization": [
+                  0.027483780273108094,
+                  0.26790366276119054
+                ]
+              },
+              "speed_speed": {
+                "r": 0.46994709238430216,
+                "null_95": [
+                  -0.39725052707855624,
+                  0.4718647025198542
+                ],
+                "p_two_sided": 0.033,
+                "p_positive": 0.028,
+                "cohort": {
+                  "2008": 0.7760340314000574,
+                  "2009": 0.28158589914383747
+                },
+                "leave_one_fixed_standardization": [
+                  0.2449593802827744,
+                  0.5822786260791621
+                ]
+              },
+              "speed_residual_speed_residual": {
+                "r": -0.15034732718796442,
+                "null_95": [
+                  -0.4579076584053804,
+                  0.4488789785891883
+                ],
+                "p_two_sided": 0.522,
+                "p_positive": 0.748,
+                "cohort": {
+                  "2008": 0.07414979804677718,
+                  "2009": -0.2884994042554978
+                },
+                "leave_one_fixed_standardization": [
+                  -0.24674160804965406,
+                  -0.08003912283482585
+                ]
+              },
+              "rank_speed": {
+                "r": 0.3043059513548226,
+                "null_95": [
+                  -0.4446511281182633,
+                  0.4488440702160099
+                ],
+                "p_two_sided": 0.2,
+                "p_positive": 0.1,
+                "cohort": {
+                  "2008": 0.8019436536757888,
+                  "2009": -0.0019326346888489238
+                },
+                "leave_one_fixed_standardization": [
+                  0.1565422385472895,
+                  0.3779313726829393
+                ]
+              },
+              "speed_rank": {
+                "r": 0.627947055514996,
+                "null_95": [
+                  -0.4284885233642276,
+                  0.47137552425491
+                ],
+                "p_two_sided": 0.005,
+                "p_positive": 0.004,
+                "cohort": {
+                  "2008": 0.772891696739717,
+                  "2009": 0.53875035322286
+                },
+                "leave_one_fixed_standardization": [
+                  0.4199690074141376,
+                  0.7188911125781912
+                ]
+              }
+            }
+          },
+          "female": {
+            "status": "OBSERVED_CONDITIONAL_CONTINUITY",
+            "qa": {
+              "parent_coverage": 4658,
+              "covered_parents_with_children": 1195,
+              "covered_child_links_before_parent_gate": 1909,
+              "birth_disagreement": 0,
+              "covered_child_links_after_parent_gate": 1715,
+              "supported_parents": 1195,
+              "supported_cells": 9,
+              "supported_child_links": 1715,
+              "original_candidates": 4981,
+              "original_W": 3460,
+              "eligible_birth_links": 3002,
+              "original_positive_parents": 1863,
+              "covered_observed_positive": 1698
+            },
+            "traits": {
+              "rank_rank": {
+                "r": 0.1952860968514803,
+                "null_95": [
+                  -0.057941127985997404,
+                  0.05957501328816716
+                ],
+                "p_two_sided": 0.001,
+                "p_positive": 0.001,
+                "cohort": {
+                  "2008": 0.206774114337291,
+                  "2009": 0.1696826081732134,
+                  "2010": 0.21550164867554747
+                },
+                "leave_one_fixed_standardization": [
+                  0.19098325595213234,
+                  0.1995119665779929
+                ]
+              },
+              "speed_speed": {
+                "r": 0.15406971620855814,
+                "null_95": [
+                  -0.058291124295731495,
+                  0.05797906135440011
+                ],
+                "p_two_sided": 0.001,
+                "p_positive": 0.001,
+                "cohort": {
+                  "2008": 0.17678360054927733,
+                  "2009": 0.12866957647843189,
+                  "2010": 0.1599013981220246
+                },
+                "leave_one_fixed_standardization": [
+                  0.1488855376809132,
+                  0.15942801530313908
+                ]
+              },
+              "speed_residual_speed_residual": {
+                "r": 0.030732308952487006,
+                "null_95": [
+                  -0.054250040432095636,
+                  0.058932362250326276
+                ],
+                "p_two_sided": 0.283,
+                "p_positive": 0.14,
+                "cohort": {
+                  "2008": 0.04928944957837162,
+                  "2009": 0.034125121798923796,
+                  "2010": 0.0028176544039320707
+                },
+                "leave_one_fixed_standardization": [
+                  0.026752444263421354,
+                  0.03563103776005019
+                ]
+              },
+              "rank_speed": {
+                "r": 0.16990920596994774,
+                "null_95": [
+                  -0.05714031775357452,
+                  0.055197667923433655
+                ],
+                "p_two_sided": 0.001,
+                "p_positive": 0.001,
+                "cohort": {
+                  "2008": 0.20693073644510618,
+                  "2009": 0.11599694199051812,
+                  "2010": 0.19634950078903715
+                },
+                "leave_one_fixed_standardization": [
+                  0.16498845298817846,
+                  0.17497886495023005
+                ]
+              },
+              "speed_rank": {
+                "r": 0.16580988910049177,
+                "null_95": [
+                  -0.05978339309451343,
+                  0.05669442032351646
+                ],
+                "p_two_sided": 0.001,
+                "p_positive": 0.001,
+                "cohort": {
+                  "2008": 0.15916371443125973,
+                  "2009": 0.1622091234061092,
+                  "2010": 0.17903632926207444
+                },
+                "leave_one_fixed_standardization": [
+                  0.15935870598090338,
+                  0.1715762113933039
+                ]
+              }
+            }
+          }
+        }
+      },
+      "pool/partial80": {
+        "parent_coverage": 10441,
+        "child_coverage": 14683,
+        "child_reference_support": 14683,
+        "sex": {
+          "male": {
+            "status": "OBSERVED_CONDITIONAL_CONTINUITY",
+            "qa": {
+              "parent_coverage": 5612,
+              "covered_parents_with_children": 26,
+              "covered_child_links_before_parent_gate": 1583,
+              "birth_disagreement": 0,
+              "covered_child_links_after_parent_gate": 1578,
+              "supported_parents": 21,
+              "supported_cells": 3,
+              "supported_child_links": 1275,
+              "original_candidates": 5846,
+              "original_W": 2726,
+              "eligible_birth_links": 2272,
+              "original_positive_parents": 37,
+              "covered_observed_positive": 31
+            },
+            "traits": {
+              "rank_rank": {
+                "r": 0.1757027112254144,
+                "null_95": [
+                  -0.4648951711158261,
+                  0.42896172012997197
+                ],
+                "p_two_sided": 0.472,
+                "p_positive": 0.222,
+                "cohort": {
+                  "2008": 0.8059904433786641,
+                  "2009": -0.21216666240735466
+                },
+                "leave_one_fixed_standardization": [
+                  0.027483780273108094,
+                  0.26790366276119054
+                ]
+              },
+              "speed_speed": {
+                "r": 0.46994709238430216,
+                "null_95": [
+                  -0.39725052707855624,
+                  0.4718647025198542
+                ],
+                "p_two_sided": 0.033,
+                "p_positive": 0.028,
+                "cohort": {
+                  "2008": 0.7760340314000574,
+                  "2009": 0.28158589914383747
+                },
+                "leave_one_fixed_standardization": [
+                  0.2449593802827744,
+                  0.5822786260791621
+                ]
+              },
+              "speed_residual_speed_residual": {
+                "r": -0.15034732718796442,
+                "null_95": [
+                  -0.4579076584053804,
+                  0.4488789785891883
+                ],
+                "p_two_sided": 0.522,
+                "p_positive": 0.748,
+                "cohort": {
+                  "2008": 0.07414979804677718,
+                  "2009": -0.2884994042554978
+                },
+                "leave_one_fixed_standardization": [
+                  -0.24674160804965406,
+                  -0.08003912283482585
+                ]
+              },
+              "rank_speed": {
+                "r": 0.3043059513548226,
+                "null_95": [
+                  -0.4446511281182633,
+                  0.4488440702160099
+                ],
+                "p_two_sided": 0.2,
+                "p_positive": 0.1,
+                "cohort": {
+                  "2008": 0.8019436536757888,
+                  "2009": -0.0019326346888489238
+                },
+                "leave_one_fixed_standardization": [
+                  0.1565422385472895,
+                  0.3779313726829393
+                ]
+              },
+              "speed_rank": {
+                "r": 0.627947055514996,
+                "null_95": [
+                  -0.4284885233642276,
+                  0.47137552425491
+                ],
+                "p_two_sided": 0.005,
+                "p_positive": 0.004,
+                "cohort": {
+                  "2008": 0.772891696739717,
+                  "2009": 0.53875035322286
+                },
+                "leave_one_fixed_standardization": [
+                  0.4199690074141376,
+                  0.7188911125781912
+                ]
+              }
+            }
+          },
+          "female": {
+            "status": "OBSERVED_CONDITIONAL_CONTINUITY",
+            "qa": {
+              "parent_coverage": 4829,
+              "covered_parents_with_children": 1245,
+              "covered_child_links_before_parent_gate": 1909,
+              "birth_disagreement": 0,
+              "covered_child_links_after_parent_gate": 1783,
+              "supported_parents": 1245,
+              "supported_cells": 9,
+              "supported_child_links": 1783,
+              "original_candidates": 4981,
+              "original_W": 3460,
+              "eligible_birth_links": 3002,
+              "original_positive_parents": 1863,
+              "covered_observed_positive": 1764
+            },
+            "traits": {
+              "rank_rank": {
+                "r": 0.19650462857044748,
+                "null_95": [
+                  -0.054321172194752035,
+                  0.05692468476826866
+                ],
+                "p_two_sided": 0.001,
+                "p_positive": 0.001,
+                "cohort": {
+                  "2008": 0.2063268300933936,
+                  "2009": 0.16666378285921546,
+                  "2010": 0.2246052891164079
+                },
+                "leave_one_fixed_standardization": [
+                  0.1923757109642558,
+                  0.20057061887766797
+                ]
+              },
+              "speed_speed": {
+                "r": 0.15279753378416458,
+                "null_95": [
+                  -0.058484349012543284,
+                  0.05653285172056944
+                ],
+                "p_two_sided": 0.001,
+                "p_positive": 0.001,
+                "cohort": {
+                  "2008": 0.16908023387574844,
+                  "2009": 0.12850716240556034,
+                  "2010": 0.16494645922755896
+                },
+                "leave_one_fixed_standardization": [
+                  0.14785637374144614,
+                  0.15794049883003575
+                ]
+              },
+              "speed_residual_speed_residual": {
+                "r": 0.03567441340163831,
+                "null_95": [
+                  -0.05414399149591905,
+                  0.05443658468128528
+                ],
+                "p_two_sided": 0.198,
+                "p_positive": 0.107,
+                "cohort": {
+                  "2008": 0.05372907606016392,
+                  "2009": 0.04869648627875512,
+                  "2010": -0.005500043826628186
+                },
+                "leave_one_fixed_standardization": [
+                  0.0319072662153995,
+                  0.04036559299864795
+                ]
+              },
+              "rank_speed": {
+                "r": 0.1692106497506229,
+                "null_95": [
+                  -0.05427545296643102,
+                  0.05530980740890727
+                ],
+                "p_two_sided": 0.001,
+                "p_positive": 0.001,
+                "cohort": {
+                  "2008": 0.19090671563897887,
+                  "2009": 0.11837599075456857,
+                  "2010": 0.21065725987500117
+                },
+                "leave_one_fixed_standardization": [
+                  0.1644871146891664,
+                  0.17415491197021452
+                ]
+              },
+              "speed_rank": {
+                "r": 0.16301966364798487,
+                "null_95": [
+                  -0.05511348983829088,
+                  0.05630583316248632
+                ],
+                "p_two_sided": 0.001,
+                "p_positive": 0.001,
+                "cohort": {
+                  "2008": 0.15925166129904292,
+                  "2009": 0.14924850926731714,
+                  "2010": 0.18672998076723463
+                },
+                "leave_one_fixed_standardization": [
+                  0.1567471961117921,
+                  0.16855478895270135
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "limits": [
+      "Context-adjusted realized speed standardized within cohorts, not secular speed gain.",
+      "Selected represented families, shared management and other parent not controlled; no genetic causal or heritability claim.",
+      "Same-source secondary tests; conditional parent-label null not genetic drift."
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+# Manuscript v0.2 integration audit — 2026-12-02
+- Restore the two PR146 result paths omitted when the PR147 branch was created before the evidence commit, and incorporate the two new PR155 result paths. Reuse exact blob SHAs; merge parent commits 45a28cfa99aa4562a3dadfd6c92bf656079c1ac8 and defe3714f41141601e5a3c5e2acd69936ace4a59 into the draft integration branch only.
+- PR155 initial parity HOLD resolved on an unchanged diagnostic-only rerun. Why the initial run differed remains unknown; no thresholds changed.
+- Check primary historical, selection, parent-family and lineage denominators directly against aggregate receipts. Draft charts are derived from those receipts, not manually entered values.
+- Verify bibliographic metadata via publishers/PubMed: Maeda et al. 2012 (10.1016/j.jevs.2012.02.012); Oki et al. 1994 (10.1111/j.1439-0388.1994.tb00446.x), Oki & Sasaki 1996, Sharman & Wilson 2015/2023, Nussey et al. 2007, Robertson 1961, Watanabe et al. 2024, Ishige et al. 2026. Targeted check, not systematic review.
+- Keep individual temporal renewal, actual breeding census, genotype/heritability, causal selection, data rights, and independent validation unresolved. No main merge or submission.

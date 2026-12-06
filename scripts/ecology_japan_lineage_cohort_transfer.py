@@ -17,18 +17,22 @@ DRAWS=999
 COHORTS=(2008,2009,2010)
 LAM=(2.,10.)
 
-def raw_features(a,quoted):
+def raw_features(a,quoted,expanded=False):
     p=a.perf.to_numpy(float);n=np.log(a.n.to_numpy(float))
     v=[p,p*p,p*p*p,n,n*n,p*n,a.bin.eq("6-10").to_numpy(float),a.bin.eq("11+").to_numpy(float)]
     if quoted:
         q=a.evaluation.to_numpy(float)
         v += [q,q*q,p*q,n*q]
+    if expanded:
+        s=a.speed.to_numpy(float)*100; c=a.class_shift.to_numpy(float)*100
+        v += [s,s*s,c,c*c,s*c,p*s,p*c,n*s,n*c]
+        if quoted:v += [q*s,q*c]
     X=np.column_stack(v)
     if not np.isfinite(X).all():raise ValueError("HOLD_FEATURES")
     return X
 
-def baseline(tr,te,quoted):
-    x=raw_features(tr,quoted);t=raw_features(te,quoted)
+def baseline(tr,te,quoted,expanded=False):
+    x=raw_features(tr,quoted,expanded);t=raw_features(te,quoted,expanded)
     m=x.mean(0);s=x.std(0);s=np.where(s>1e-10,s,1.)
     X=np.column_stack([np.ones(len(tr)),(x-m)/s])
     T=np.column_stack([np.ones(len(te)),(t-m)/s])
