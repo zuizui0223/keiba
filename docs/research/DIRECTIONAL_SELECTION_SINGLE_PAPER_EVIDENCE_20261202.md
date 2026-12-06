@@ -66,3 +66,7 @@ Exact PR165 replay passed. Female JRA retained count distribution, 1,626 parents
 
 ## Figure/claim consolidation (2026-12-06)
 No new estimates. v0.14 groups results into performance, sorting/family structure, assessment, observation and synthetic implications. S3 explicitly retains PR162 unresolved primary contrast; S4 retains PR165 null primary, PR166 secondary count-preserving result and male HOLD. [Figure map](DIRECTIONAL_SELECTION_FIGURE_CLAIM_MAP_20261206.md). New raster QA passed; both S3/S4 previews visually inspected; rights and independent data HOLD.
+
+
+## Literature positioning (2026-12-06)
+v0.15 shifts emphasis to conditional family placement, not first demonstration of racing selection, sire concentration, gene-dropping or own-record substitution. [Targeted literature and venue audit](DIRECTIONAL_SELECTION_LITERATURE_POSITION_20261206.md) explicitly incorporates Japanese registered-foal and optimal-contribution precedents and fitness-proxy limitations. No new fits; ten figures unchanged. Evolutionary Ecology provisional ecology-oriented option, rights/registry/independent validation HOLD.

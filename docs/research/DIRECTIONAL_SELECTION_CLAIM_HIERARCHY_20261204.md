@@ -39,3 +39,7 @@ PR163 implements [private registry intake and descriptive stage validation](REGI
 
 ## Editorial consolidation (2026-12-06)
 v0.14 groups the fixed empirical and synthetic results and adds receipt-derived S3/S4 for estimator and observation-filter sensitivity. [Figure/claim map](DIRECTIONAL_SELECTION_FIGURE_CLAIM_MAP_20261206.md) retains A–E hierarchy and frozen analysis. No new fit, promotion of secondary findings, rights clearance, independent data, main merge or submission.
+
+
+## Literature and title decision (2026-12-06)
+[Review](DIRECTIONAL_SELECTION_LITERATURE_POSITION_20261206.md): established breeding contribution/coancestry theory and Japanese demographic/gene-dropping studies narrow the novelty claim to conditional empirical family placement within observed racing records. v0.15 proposed title: Family alignment beyond performance sorting in a managed competitive population. A–E evidence levels unchanged; provisional Evolutionary Ecology fit only, not submission approval. No new empirical result or independent validation.

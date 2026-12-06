@@ -17,3 +17,7 @@ v0.14 editorial reorganization, no new empirical fits. Preserve six main figures
 - Independent data: external source candidates located, all ordinary downloads returned 403 (PR164); no independent result.
 - Manuscript and figures: v0.14 grouped results, English supplementary captions, new S3/S4 exact regeneration, domain and raster QA passed; both previews visually inspected; manuscript remains internal draft. No journal choice, authorship assignment, raw redistribution, main merge or submission.
 - Stop model/observation filter variants. Further empirical tests require genuinely new authorized data or a distinct frozen scientific question, not selection of a favorable analysis.
+
+
+## v0.15 literature alignment
+The existing figures remain valid and unchanged. Main Fig. 5 and S4 now anchor conditional family alignment; S1–S3 qualify the experience-dependent claim. Main Fig. 6 is explicitly illustrative given established gene-dropping and coancestry theory. [Literature/venue audit](DIRECTIONAL_SELECTION_LITERATURE_POSITION_20261206.md). No promotion of secondary outcomes or release gates.
