@@ -1,0 +1,2335 @@
+{
+  "analysis": "Frozen historical race-winning-speed percentile transport (H1)",
+  "date_jst": "2026-12-06",
+  "source_commit": "67b33629a7406882e675273d7501835721ad70c1",
+  "run_id": 47630278888,
+  "job_id": 146020997908,
+  "run_url": "https://github.com/zuizui0223/keiba/actions/runs/47630278888",
+  "run_conclusion": "success",
+  "run_attempt": 1,
+  "artifact_id": 15979735629,
+  "artifact_name": "percentile-transport-aggregate-only",
+  "artifact_zip_sha256": "f56eb57807dd3cc16bdf326fd94c57cf76f92ba0eac243a034f87e5454c06d84",
+  "artifact_zip_bytes": 12518,
+  "artifact_member": "percentile-transport-aggregate.json",
+  "artifact_member_sha256": "0ad0ebce0a43ab040e2641a57d9202262b60639901268840eaa2d74dbb1dccee",
+  "artifact_member_bytes": 90930,
+  "source_blobs": {
+    "frozen_protocol": "3beeef57ac708a4f44bb090d993f73e1d6a94886",
+    "transport_script": "225ee11a21b77f1473551a435fbd0fe12d0f9d1e",
+    "historical_speed_script": "20b256a676f81fcab2bdb25f8685eef0198049e2",
+    "source_download_helper": "e5922969467cb2be27183566362d4ecb90f0d8b4",
+    "historical_receipt": "52b762126b7955a5a54516ea28f094d0d766985e",
+    "workflow": "15119c74a7f9dd460142e788352606be35cf8aca"
+  },
+  "verification": {
+    "zip_downloaded_and_sha256_verified_against_metadata_and_upload_log": true,
+    "sole_member_extracted_and_sha256_recorded": true,
+    "artifact_json_structurally_equal_to_job_stdout": true,
+    "original_self_tests": "PASS",
+    "transport_self_tests": "PASS",
+    "original_source_hashes_and_all_42_lanes_replayed": "PASS (floats absolute tolerance 1e-12)",
+    "independent_aggregate_audit": {
+      "artifact_and_log_equal": true,
+      "entries": 42,
+      "supported": 19,
+      "hold": 23,
+      "max_forward_identity_error_pp": 1.9539925233402755e-14,
+      "max_reverse_identity_error_pp": 2.930988785010413e-14,
+      "primary_matched": [
+        2719,
+        2546
+      ],
+      "primary_all": [
+        16066,
+        16167
+      ],
+      "coverage_percent": [
+        16.923938752645338,
+        15.74812890455867
+      ],
+      "q90_speed_increase_percent": {
+        "turf/short": 1.1100537365516032,
+        "turf/middle": 0.7048154860525616,
+        "dirt/short": 0.6685123739457696,
+        "dirt/middle": 0.35281446104918446
+      }
+    },
+    "disclosure": "No raw race, horse, name, or identifier records are included."
+  },
+  "design_status": "Secondary post-result analysis: estimand frozen after viewing PR142 aggregate speed changes and before this run's distributions; not independent replication or prospective preregistration.",
+  "interpretation_limits": [
+    "Average of context-specific race-winning-speed or race-median-speed percentiles; not pooled percentiles, individual horse ranks, win probabilities, or reproductive fitness.",
+    "No sampling intervals or null calibration; the early quantile is estimated and evaluated in the same sample.",
+    "Under iid continuous identical distributions and n early races, k=ceil(q*n/100), expected forward pp=100*(k/(n+1)-(k-0.5)/n); at q90,n20 this is -1.785714 pp. This is an illustrative expected finite-sample effect, not an uncertainty bound or correction; timing ties and dependence invalidate direct application.",
+    "Forward and reverse transport measure different thresholds and need not be opposites; a single q90 displacement does not imply stochastic dominance or a location shift.",
+    "Context support is selective and changes across periods; all 23 unsupported entries are retained.",
+    "Relative-speed association with observed offspring (H2) and reciprocal competitor-induced response (H3) were not fitted."
+  ],
+  "result": {
+    "status": "DESCRIPTIVE_RACE_PERCENTILE_TRANSPORT",
+    "prior_replay": "PASS",
+    "source_zip_sha256": "39c429f8dcb864664029d53b046ddc75200bfb8f43bcb1381eb9f2a5288e23ed",
+    "source_csv_sha256": "f3f585bf3ed7822e6a0a8d7d4bc6cb41c08c1026c17b210aaaba12e810c03f4e",
+    "prior_receipt_blob": "52b762126b7955a5a54516ea28f094d0d766985e",
+    "results": {
+      "primary/all": {
+        "turf/short": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            2935,
+            2507
+          ],
+          "matched_contexts": 16,
+          "matched_races": [
+            594,
+            555
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.36181513569554,
+                "early_threshold_late_percentile": 57.91550811329732,
+                "forward_change_pp": -31.446307022398212,
+                "late_threshold_late_percentile": 89.78610216617724,
+                "late_threshold_early_percentile": 97.43743564554526,
+                "reverse_change_pp": 7.651333479368009,
+                "threshold_log_change_times100": 1.1039378581315873
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 48.762628844329285,
+                "early_threshold_late_percentile": 19.584163641275712,
+                "forward_change_pp": -29.178465203053577,
+                "late_threshold_late_percentile": 48.98820149358943,
+                "late_threshold_early_percentile": 80.05803168091296,
+                "reverse_change_pp": 31.069830187323536,
+                "threshold_log_change_times100": 1.2492819292613895
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.41312437862723,
+                "early_threshold_late_percentile": 56.25499897277567,
+                "forward_change_pp": -33.15812540585157,
+                "late_threshold_late_percentile": 89.42045370559693,
+                "late_threshold_early_percentile": 97.57586496769395,
+                "reverse_change_pp": 8.15541126209703,
+                "threshold_log_change_times100": 1.2807531129267384
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.62254830210773,
+                "early_threshold_late_percentile": 19.218851869713937,
+                "forward_change_pp": -30.403696432393787,
+                "late_threshold_late_percentile": 48.59679672179672,
+                "late_threshold_early_percentile": 78.42804769620248,
+                "reverse_change_pp": 29.831250974405755,
+                "threshold_log_change_times100": 1.4459716628118264
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.39393939393939,
+                "early_threshold_late_percentile": 60.61297626589964,
+                "forward_change_pp": -28.780963128039755,
+                "late_threshold_late_percentile": 89.66872800054918,
+                "late_threshold_early_percentile": 97.13804713804714,
+                "reverse_change_pp": 7.469319137497959,
+                "threshold_log_change_times100": 0.9889365906659252
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 48.56902356902357,
+                "early_threshold_late_percentile": 20.185633761768674,
+                "forward_change_pp": -28.383389807254893,
+                "late_threshold_late_percentile": 48.80626799528459,
+                "late_threshold_early_percentile": 78.28282828282828,
+                "reverse_change_pp": 29.476560287543688,
+                "threshold_log_change_times100": 1.1642610841230068
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.47811447811448,
+                "early_threshold_late_percentile": 58.77371362231551,
+                "forward_change_pp": -30.704400855798966,
+                "late_threshold_late_percentile": 89.40902889509272,
+                "late_threshold_early_percentile": 97.13804713804714,
+                "reverse_change_pp": 7.729018242954416,
+                "threshold_log_change_times100": 1.1504914372008124
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.74747474747475,
+                "early_threshold_late_percentile": 20.380880434288073,
+                "forward_change_pp": -29.36659431318667,
+                "late_threshold_late_percentile": 48.504113419938335,
+                "late_threshold_early_percentile": 77.35690235690235,
+                "reverse_change_pp": 28.852788936964018,
+                "threshold_log_change_times100": 1.3147746755257
+              }
+            }
+          }
+        },
+        "turf/middle": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            4170,
+            4656
+          ],
+          "matched_contexts": 9,
+          "matched_races": [
+            239,
+            241
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.49190935611033,
+                "early_threshold_late_percentile": 74.29971405210004,
+                "forward_change_pp": -15.192195304010264,
+                "late_threshold_late_percentile": 89.27078453972527,
+                "late_threshold_early_percentile": 94.64939487927992,
+                "reverse_change_pp": 5.378610339554663,
+                "threshold_log_change_times100": 0.702343271276757
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 49.00513104335252,
+                "early_threshold_late_percentile": 33.28617819869146,
+                "forward_change_pp": -15.71895284466107,
+                "late_threshold_late_percentile": 47.988643242561,
+                "late_threshold_early_percentile": 62.99778021042388,
+                "reverse_change_pp": 15.009136967862888,
+                "threshold_log_change_times100": 0.5604072798480075
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.65742567306033,
+                "early_threshold_late_percentile": 71.77893343711654,
+                "forward_change_pp": -17.878492235943792,
+                "late_threshold_late_percentile": 89.5670397750049,
+                "late_threshold_early_percentile": 94.66216627136167,
+                "reverse_change_pp": 5.095126496356773,
+                "threshold_log_change_times100": 0.7471606313844248
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.058269156835465,
+                "early_threshold_late_percentile": 32.92222833745163,
+                "forward_change_pp": -16.136040819383844,
+                "late_threshold_late_percentile": 49.39033189033189,
+                "late_threshold_early_percentile": 65.83016121809226,
+                "reverse_change_pp": 16.439829327760364,
+                "threshold_log_change_times100": 0.5530965457574292
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.5397489539749,
+                "early_threshold_late_percentile": 75.07472661439792,
+                "forward_change_pp": -14.465022339576972,
+                "late_threshold_late_percentile": 89.1582269091731,
+                "late_threshold_early_percentile": 94.14225941422595,
+                "reverse_change_pp": 4.984032505052839,
+                "threshold_log_change_times100": 0.6436407322591748
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 48.95397489539749,
+                "early_threshold_late_percentile": 34.64816133859559,
+                "forward_change_pp": -14.305813556801901,
+                "late_threshold_late_percentile": 48.22609468084605,
+                "late_threshold_early_percentile": 61.71548117154812,
+                "reverse_change_pp": 13.489386490702064,
+                "threshold_log_change_times100": 0.5262866860651169
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.7489539748954,
+                "early_threshold_late_percentile": 71.96880014945744,
+                "forward_change_pp": -17.78015382543795,
+                "late_threshold_late_percentile": 89.57874755599235,
+                "late_threshold_early_percentile": 94.35146443514644,
+                "reverse_change_pp": 4.772716879154091,
+                "threshold_log_change_times100": 0.7121872602462629
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.16317991631799,
+                "early_threshold_late_percentile": 34.30484249614418,
+                "forward_change_pp": -14.85833742017381,
+                "late_threshold_late_percentile": 49.37292832690323,
+                "late_threshold_early_percentile": 64.22594142259415,
+                "reverse_change_pp": 14.853013095690917,
+                "threshold_log_change_times100": 0.4773339046121289
+              }
+            }
+          }
+        },
+        "turf/long": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            731,
+            933
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/short": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            4103,
+            3682
+          ],
+          "matched_contexts": 15,
+          "matched_races": [
+            645,
+            585
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 90.51520761208961,
+                "early_threshold_late_percentile": 72.60736816482769,
+                "forward_change_pp": -17.907839447261928,
+                "late_threshold_late_percentile": 89.60909118915795,
+                "late_threshold_early_percentile": 96.1620724799849,
+                "reverse_change_pp": 6.552981290826955,
+                "threshold_log_change_times100": 0.6662877391108335
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 48.74048969915792,
+                "early_threshold_late_percentile": 26.00712148389152,
+                "forward_change_pp": -22.7333682152664,
+                "late_threshold_late_percentile": 50.20407980998805,
+                "late_threshold_early_percentile": 72.4883332466619,
+                "reverse_change_pp": 22.28425343667383,
+                "threshold_log_change_times100": 0.9448264581273946
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 90.33308286456389,
+                "early_threshold_late_percentile": 65.85168978608625,
+                "forward_change_pp": -24.481393078477627,
+                "late_threshold_late_percentile": 90.24554727744695,
+                "late_threshold_early_percentile": 97.06045620522247,
+                "reverse_change_pp": 6.814908927775533,
+                "threshold_log_change_times100": 1.1206038498161952
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.225648034014775,
+                "early_threshold_late_percentile": 27.16846376948755,
+                "forward_change_pp": -22.057184264527233,
+                "late_threshold_late_percentile": 48.8130582784283,
+                "late_threshold_early_percentile": 69.07922157994476,
+                "reverse_change_pp": 20.266163301516453,
+                "threshold_log_change_times100": 1.0347022076959849
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 90.3875968992248,
+                "early_threshold_late_percentile": 70.60342933446157,
+                "forward_change_pp": -19.78416756476324,
+                "late_threshold_late_percentile": 89.72079863894123,
+                "late_threshold_early_percentile": 96.43410852713178,
+                "reverse_change_pp": 6.7133098881905315,
+                "threshold_log_change_times100": 0.7630504448558907
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 48.992248062015506,
+                "early_threshold_late_percentile": 23.3675673306007,
+                "forward_change_pp": -25.624680731414806,
+                "late_threshold_late_percentile": 50.745914240698724,
+                "late_threshold_early_percentile": 75.11627906976744,
+                "reverse_change_pp": 24.37036482906873,
+                "threshold_log_change_times100": 1.0373288988278249
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 90.31007751937985,
+                "early_threshold_late_percentile": 63.881310649526235,
+                "forward_change_pp": -26.428766869853618,
+                "late_threshold_late_percentile": 90.4495990633641,
+                "late_threshold_early_percentile": 97.59689922480621,
+                "reverse_change_pp": 7.14730016144209,
+                "threshold_log_change_times100": 1.2986151945478348
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.30232558139535,
+                "early_threshold_late_percentile": 24.257911394233496,
+                "forward_change_pp": -25.044414187161856,
+                "late_threshold_late_percentile": 48.95080593104732,
+                "late_threshold_early_percentile": 71.24031007751938,
+                "reverse_change_pp": 22.28950414647207,
+                "threshold_log_change_times100": 1.1345900739837127
+              }
+            }
+          }
+        },
+        "dirt/middle": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            3980,
+            4104
+          ],
+          "matched_contexts": 28,
+          "matched_races": [
+            1241,
+            1165
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.47375766843147,
+                "early_threshold_late_percentile": 81.50684886481652,
+                "forward_change_pp": -7.966908803614972,
+                "late_threshold_late_percentile": 89.77707808394652,
+                "late_threshold_early_percentile": 90.63212462062782,
+                "reverse_change_pp": 0.8550465366812793,
+                "threshold_log_change_times100": 0.3521935308885623
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 48.90745865096299,
+                "early_threshold_late_percentile": 39.34955465542067,
+                "forward_change_pp": -9.557903995542317,
+                "late_threshold_late_percentile": 49.197037239062084,
+                "late_threshold_early_percentile": 57.612904053376276,
+                "reverse_change_pp": 8.415866814314194,
+                "threshold_log_change_times100": 0.4175082873990662
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.84884295445602,
+                "early_threshold_late_percentile": 80.07359698770254,
+                "forward_change_pp": -9.775245966753465,
+                "late_threshold_late_percentile": 89.85002215677764,
+                "late_threshold_early_percentile": 92.51800244830737,
+                "reverse_change_pp": 2.6679802915297097,
+                "threshold_log_change_times100": 0.5188466953432479
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.112484561665504,
+                "early_threshold_late_percentile": 39.51253336265068,
+                "forward_change_pp": -9.599951199014829,
+                "late_threshold_late_percentile": 49.322421918624634,
+                "late_threshold_early_percentile": 56.698562929528144,
+                "reverse_change_pp": 7.376141010903514,
+                "threshold_log_change_times100": 0.3276995009456361
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.60515713134569,
+                "early_threshold_late_percentile": 80.31495402363055,
+                "forward_change_pp": -9.290203107715133,
+                "late_threshold_late_percentile": 89.84436451448505,
+                "late_threshold_early_percentile": 91.9016921837228,
+                "reverse_change_pp": 2.05732766923777,
+                "threshold_log_change_times100": 0.4660385106068382
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 49.153908138597906,
+                "early_threshold_late_percentile": 36.046511106393964,
+                "forward_change_pp": -13.107397032203936,
+                "late_threshold_late_percentile": 49.118116784334006,
+                "late_threshold_early_percentile": 60.43513295729251,
+                "reverse_change_pp": 11.317016172958507,
+                "threshold_log_change_times100": 0.5302581681242544
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.88718775181306,
+                "early_threshold_late_percentile": 79.34068680373805,
+                "forward_change_pp": -10.546500948074993,
+                "late_threshold_late_percentile": 89.87982218067708,
+                "late_threshold_early_percentile": 92.86865431103948,
+                "reverse_change_pp": 2.9888321303624026,
+                "threshold_log_change_times100": 0.5828553080223066
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.39564867042707,
+                "early_threshold_late_percentile": 36.11331418666401,
+                "forward_change_pp": -13.28233448376307,
+                "late_threshold_late_percentile": 49.16373315744287,
+                "late_threshold_early_percentile": 60.19339242546334,
+                "reverse_change_pp": 11.029659268020467,
+                "threshold_log_change_times100": 0.44546077253027694
+              }
+            }
+          }
+        },
+        "dirt/long": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            147,
+            285
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        }
+      },
+      "primary/class_matched": {
+        "turf/short": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            2935,
+            2507
+          ],
+          "matched_contexts": 3,
+          "matched_races": [
+            84,
+            70
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.26211625370111,
+                "early_threshold_late_percentile": 66.52236652236653,
+                "forward_change_pp": -22.739749731334587,
+                "late_threshold_late_percentile": 89.15744749078083,
+                "late_threshold_early_percentile": 97.10144927536231,
+                "reverse_change_pp": 7.944001784581488,
+                "threshold_log_change_times100": 0.9250244043796485
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 46.58719027582983,
+                "early_threshold_late_percentile": 18.338143338143336,
+                "forward_change_pp": -28.24904693768649,
+                "late_threshold_late_percentile": 49.24242424242424,
+                "late_threshold_early_percentile": 69.4039270687237,
+                "reverse_change_pp": 20.16150282629946,
+                "threshold_log_change_times100": 0.624870436483486
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 88.1868474364968,
+                "early_threshold_late_percentile": 51.883918550585214,
+                "forward_change_pp": -36.30292888591159,
+                "late_threshold_late_percentile": 89.15744749078083,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 10.84255250921917,
+                "threshold_log_change_times100": 1.1974884442565188
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 48.369175627240146,
+                "early_threshold_late_percentile": 18.74298540965208,
+                "forward_change_pp": -29.62619021758807,
+                "late_threshold_late_percentile": 48.448773448773444,
+                "late_threshold_early_percentile": 82.31572385850086,
+                "reverse_change_pp": 33.8669504097274,
+                "threshold_log_change_times100": 0.9015447328361385
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.28571428571429,
+                "early_threshold_late_percentile": 65.03298289012575,
+                "forward_change_pp": -24.25273139558854,
+                "late_threshold_late_percentile": 89.01930300739825,
+                "late_threshold_early_percentile": 97.61904761904762,
+                "reverse_change_pp": 8.599744611649365,
+                "threshold_log_change_times100": 0.9793245297220577
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 46.42857142857143,
+                "early_threshold_late_percentile": 16.542551363979936,
+                "forward_change_pp": -29.886020064591495,
+                "late_threshold_late_percentile": 49.161255411255404,
+                "late_threshold_early_percentile": 70.23809523809524,
+                "reverse_change_pp": 21.076839826839826,
+                "threshold_log_change_times100": 0.662769328022311
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 88.0952380952381,
+                "early_threshold_late_percentile": 50.42917840536887,
+                "forward_change_pp": -37.666059689869215,
+                "late_threshold_late_percentile": 89.01930300739825,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 10.98069699260175,
+                "threshold_log_change_times100": 1.2369044989080034
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 48.214285714285715,
+                "early_threshold_late_percentile": 16.694725028058365,
+                "forward_change_pp": -31.51956068622735,
+                "late_threshold_late_percentile": 48.31091527520099,
+                "late_threshold_early_percentile": 82.73809523809524,
+                "reverse_change_pp": 34.42717996289424,
+                "threshold_log_change_times100": 0.9484296188890091
+              }
+            }
+          }
+        },
+        "turf/middle": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            4170,
+            4656
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "turf/long": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            731,
+            933
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/short": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            4103,
+            3682
+          ],
+          "matched_contexts": 3,
+          "matched_races": [
+            78,
+            82
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 88.90398550724638,
+                "early_threshold_late_percentile": 50.709542589409104,
+                "forward_change_pp": -38.19444291783727,
+                "late_threshold_late_percentile": 89.0004044898372,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 10.999595510162806,
+                "threshold_log_change_times100": 0.9209646541344559
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 49.479166666666664,
+                "early_threshold_late_percentile": 10.73162099302255,
+                "forward_change_pp": -38.74754567364412,
+                "late_threshold_late_percentile": 50.709542589409104,
+                "late_threshold_early_percentile": 88.90398550724638,
+                "reverse_change_pp": 38.19444291783727,
+                "threshold_log_change_times100": 1.1394203266289704
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 90.67028985507245,
+                "early_threshold_late_percentile": 22.671655374658712,
+                "forward_change_pp": -67.99863448041376,
+                "late_threshold_late_percentile": 89.57511713351535,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 10.424882866484646,
+                "threshold_log_change_times100": 1.3520581423583404
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 50.203804347826086,
+                "early_threshold_late_percentile": 2.2246941045606228,
+                "forward_change_pp": -47.97911024326546,
+                "late_threshold_late_percentile": 48.7047898338221,
+                "late_threshold_early_percentile": 99.27536231884058,
+                "reverse_change_pp": 50.57057248501849,
+                "threshold_log_change_times100": 1.5622460914897829
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.1025641025641,
+                "early_threshold_late_percentile": 50.10319676615561,
+                "forward_change_pp": -38.9993673364085,
+                "late_threshold_late_percentile": 88.95839977597487,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 11.041600224025139,
+                "threshold_log_change_times100": 0.9429059489466858
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 49.35897435897436,
+                "early_threshold_late_percentile": 9.75559479452694,
+                "forward_change_pp": -39.60337956444742,
+                "late_threshold_late_percentile": 50.10319676615561,
+                "late_threshold_early_percentile": 89.1025641025641,
+                "reverse_change_pp": 38.9993673364085,
+                "threshold_log_change_times100": 1.1976263621313175
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 91.02564102564102,
+                "early_threshold_late_percentile": 22.153597237023266,
+                "forward_change_pp": -68.87204378861776,
+                "late_threshold_late_percentile": 89.46679942230554,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 10.533200577694458,
+                "threshold_log_change_times100": 1.368387396135481
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 50,
+                "early_threshold_late_percentile": 1.9679986309574742,
+                "forward_change_pp": -48.03200136904253,
+                "late_threshold_late_percentile": 48.59199939845101,
+                "late_threshold_early_percentile": 99.35897435897436,
+                "reverse_change_pp": 50.76697496052335,
+                "threshold_log_change_times100": 1.5991046930574369
+              }
+            }
+          }
+        },
+        "dirt/middle": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            3980,
+            4104
+          ],
+          "matched_contexts": 6,
+          "matched_races": [
+            215,
+            160
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.31723323536993,
+                "early_threshold_late_percentile": 62.767104542966614,
+                "forward_change_pp": -26.55012869240332,
+                "late_threshold_late_percentile": 90.08702791461411,
+                "late_threshold_early_percentile": 85.8218810061815,
+                "reverse_change_pp": -4.265146908432622,
+                "threshold_log_change_times100": 0.468136525496828
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 50.36151864398528,
+                "early_threshold_late_percentile": 33.85249042145593,
+                "forward_change_pp": -16.509028222529334,
+                "late_threshold_late_percentile": 49.72550629447181,
+                "late_threshold_early_percentile": 69.13355738125561,
+                "reverse_change_pp": 19.408051086783797,
+                "threshold_log_change_times100": 0.5269189015228474
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.79334855523526,
+                "early_threshold_late_percentile": 59.13738368910783,
+                "forward_change_pp": -30.655964866127423,
+                "late_threshold_late_percentile": 88.96004378763,
+                "late_threshold_early_percentile": 89.71116760168303,
+                "reverse_change_pp": 0.7511238140530381,
+                "threshold_log_change_times100": 0.3565568098946148
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.229359665434465,
+                "early_threshold_late_percentile": 25.198412698412696,
+                "forward_change_pp": -24.030946967021773,
+                "late_threshold_late_percentile": 49.166666666666664,
+                "late_threshold_early_percentile": 72.36062519204718,
+                "reverse_change_pp": 23.19395852538052,
+                "threshold_log_change_times100": 0.6973377974629047
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.30232558139535,
+                "early_threshold_late_percentile": 65.17378088364455,
+                "forward_change_pp": -24.12854469775079,
+                "late_threshold_late_percentile": 90.18933822125483,
+                "late_threshold_early_percentile": 86.27906976744185,
+                "reverse_change_pp": -3.9102684538129595,
+                "threshold_log_change_times100": 0.43428372956124106
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 50.46511627906977,
+                "early_threshold_late_percentile": 32.49051055867415,
+                "forward_change_pp": -17.974605720395612,
+                "late_threshold_late_percentile": 49.13746515446595,
+                "late_threshold_early_percentile": 68.6046511627907,
+                "reverse_change_pp": 19.46718600832474,
+                "threshold_log_change_times100": 0.5113561479790543
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.76744186046511,
+                "early_threshold_late_percentile": 57.642356894642376,
+                "forward_change_pp": -32.12508496582274,
+                "late_threshold_late_percentile": 88.51846335968227,
+                "late_threshold_early_percentile": 90.23255813953489,
+                "reverse_change_pp": 1.7140947798526027,
+                "threshold_log_change_times100": 0.37783860095865035
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 48.83720930232558,
+                "early_threshold_late_percentile": 21.250276854928018,
+                "forward_change_pp": -27.586932447397565,
+                "late_threshold_late_percentile": 49.46511627906977,
+                "late_threshold_early_percentile": 75.34883720930233,
+                "reverse_change_pp": 25.88372093023256,
+                "threshold_log_change_times100": 0.7521005436242443
+              }
+            }
+          }
+        },
+        "dirt/long": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            147,
+            285
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        }
+      },
+      "primary/age3": {
+        "turf/short": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            775,
+            533
+          ],
+          "matched_contexts": 2,
+          "matched_races": [
+            59,
+            50
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.85632183908046,
+                "early_threshold_late_percentile": 77.70935960591133,
+                "forward_change_pp": -12.146962233169123,
+                "late_threshold_late_percentile": 89.73727422003284,
+                "late_threshold_early_percentile": 93.9655172413793,
+                "reverse_change_pp": 4.228243021346465,
+                "threshold_log_change_times100": 0.5903425927652917
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 50.86206896551724,
+                "early_threshold_late_percentile": 21.34646962233169,
+                "forward_change_pp": -29.515599343185553,
+                "late_threshold_late_percentile": 50,
+                "late_threshold_early_percentile": 72.67241379310344,
+                "reverse_change_pp": 22.67241379310345,
+                "threshold_log_change_times100": 0.7219427948462087
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.85632183908046,
+                "early_threshold_late_percentile": 57.92282430213465,
+                "forward_change_pp": -31.933497536945808,
+                "late_threshold_late_percentile": 89.73727422003284,
+                "late_threshold_early_percentile": 98.27586206896552,
+                "reverse_change_pp": 8.538587848932671,
+                "threshold_log_change_times100": 1.0452373691365757
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.16666666666667,
+                "early_threshold_late_percentile": 20.689655172413794,
+                "forward_change_pp": -28.477011494252874,
+                "late_threshold_late_percentile": 48.80952380952381,
+                "late_threshold_early_percentile": 85.40229885057471,
+                "reverse_change_pp": 36.592775041050906,
+                "threshold_log_change_times100": 1.1383443267848348
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.83050847457628,
+                "early_threshold_late_percentile": 77.36077481840195,
+                "forward_change_pp": -12.469733656174327,
+                "late_threshold_late_percentile": 89.70944309927361,
+                "late_threshold_early_percentile": 94.0677966101695,
+                "reverse_change_pp": 4.3583535108958795,
+                "threshold_log_change_times100": 0.6052258567572717
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 50.847457627118644,
+                "early_threshold_late_percentile": 21.06537530266344,
+                "forward_change_pp": -29.78208232445521,
+                "late_threshold_late_percentile": 50,
+                "late_threshold_early_percentile": 72.88135593220339,
+                "reverse_change_pp": 22.88135593220339,
+                "threshold_log_change_times100": 0.731766422242155
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.83050847457628,
+                "early_threshold_late_percentile": 57.38498789346247,
+                "forward_change_pp": -32.4455205811138,
+                "late_threshold_late_percentile": 89.70944309927361,
+                "late_threshold_early_percentile": 98.30508474576271,
+                "reverse_change_pp": 8.5956416464891,
+                "threshold_log_change_times100": 1.0581500743517476
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.152542372881356,
+                "early_threshold_late_percentile": 20.338983050847457,
+                "forward_change_pp": -28.8135593220339,
+                "late_threshold_late_percentile": 48.789346246973366,
+                "late_threshold_early_percentile": 85.59322033898304,
+                "reverse_change_pp": 36.803874092009686,
+                "threshold_log_change_times100": 1.1516811867680101
+              }
+            }
+          }
+        },
+        "turf/middle": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            1436,
+            1367
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "turf/long": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            196,
+            292
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/short": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            1732,
+            1306
+          ],
+          "matched_contexts": 3,
+          "matched_races": [
+            112,
+            99
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.375,
+                "early_threshold_late_percentile": 56.91953316953317,
+                "forward_change_pp": -32.45546683046683,
+                "late_threshold_late_percentile": 88.47563472563472,
+                "late_threshold_early_percentile": 98.75,
+                "reverse_change_pp": 10.274365274365271,
+                "threshold_log_change_times100": 0.9695193180944065
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 48.229166666666664,
+                "early_threshold_late_percentile": 11.793611793611793,
+                "forward_change_pp": -36.43555487305487,
+                "late_threshold_late_percentile": 50.2528665028665,
+                "late_threshold_early_percentile": 86.04166666666667,
+                "reverse_change_pp": 35.78880016380017,
+                "threshold_log_change_times100": 1.184991525551397
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 90.41666666666667,
+                "early_threshold_late_percentile": 30.902948402948407,
+                "forward_change_pp": -59.51371826371826,
+                "late_threshold_late_percentile": 89.30896805896805,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 10.691031941031937,
+                "threshold_log_change_times100": 1.5360189872573038
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.479166666666664,
+                "early_threshold_late_percentile": 6.385135135135134,
+                "forward_change_pp": -43.09403153153153,
+                "late_threshold_late_percentile": 48.375307125307124,
+                "late_threshold_early_percentile": 95,
+                "reverse_change_pp": 46.624692874692876,
+                "threshold_log_change_times100": 1.6055726744514203
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.28571428571429,
+                "early_threshold_late_percentile": 57.73846086346085,
+                "forward_change_pp": -31.547253422253423,
+                "late_threshold_late_percentile": 88.46415408915409,
+                "late_threshold_early_percentile": 98.66071428571429,
+                "reverse_change_pp": 10.196560196560194,
+                "threshold_log_change_times100": 0.9594048020649274
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 48.214285714285715,
+                "early_threshold_late_percentile": 12.473674973674974,
+                "forward_change_pp": -35.740610740610734,
+                "late_threshold_late_percentile": 50.59560372060372,
+                "late_threshold_early_percentile": 85.71428571428571,
+                "reverse_change_pp": 35.118681993681996,
+                "threshold_log_change_times100": 1.152214303496784
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 90.17857142857143,
+                "early_threshold_late_percentile": 31.81160056160056,
+                "forward_change_pp": -58.36697086697086,
+                "late_threshold_late_percentile": 89.35701123201123,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 10.642988767988765,
+                "threshold_log_change_times100": 1.5390504619356664
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.55357142857143,
+                "early_threshold_late_percentile": 6.841216216216217,
+                "forward_change_pp": -42.712355212355206,
+                "late_threshold_late_percentile": 48.42159529659529,
+                "late_threshold_early_percentile": 94.64285714285714,
+                "reverse_change_pp": 46.22126184626185,
+                "threshold_log_change_times100": 1.5858502008353703
+              }
+            }
+          }
+        },
+        "dirt/middle": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            1698,
+            1594
+          ],
+          "matched_contexts": 9,
+          "matched_races": [
+            255,
+            247
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.12022745494167,
+                "early_threshold_late_percentile": 56.69957604841326,
+                "forward_change_pp": -32.420651406528414,
+                "late_threshold_late_percentile": 88.53177399689028,
+                "late_threshold_early_percentile": 95.25302734951859,
+                "reverse_change_pp": 6.721253352628302,
+                "threshold_log_change_times100": 1.137315630895995
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 49.339664178442156,
+                "early_threshold_late_percentile": 15.161328120630445,
+                "forward_change_pp": -34.178336057811705,
+                "late_threshold_late_percentile": 48.89918006197076,
+                "late_threshold_early_percentile": 83.56250958594524,
+                "reverse_change_pp": 34.663329523974475,
+                "threshold_log_change_times100": 0.9227547749044933
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.86377403182159,
+                "early_threshold_late_percentile": 61.58753649451324,
+                "forward_change_pp": -28.276237537308347,
+                "late_threshold_late_percentile": 88.76325547837175,
+                "late_threshold_early_percentile": 95.9100782258677,
+                "reverse_change_pp": 7.146822747495942,
+                "threshold_log_change_times100": 0.914138645923495
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.77529304510551,
+                "early_threshold_late_percentile": 13.843054017472623,
+                "forward_change_pp": -35.93223902763288,
+                "late_threshold_late_percentile": 48.67063492063491,
+                "late_threshold_early_percentile": 78.56579453115395,
+                "reverse_change_pp": 29.89515961051903,
+                "threshold_log_change_times100": 1.0273931209710971
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.2156862745098,
+                "early_threshold_late_percentile": 55.75490413219552,
+                "forward_change_pp": -33.46078214231429,
+                "late_threshold_late_percentile": 88.56915944672443,
+                "late_threshold_early_percentile": 95.49019607843137,
+                "reverse_change_pp": 6.921036631706948,
+                "threshold_log_change_times100": 1.128653521519299
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 49.21568627450981,
+                "early_threshold_late_percentile": 15.013708118906477,
+                "forward_change_pp": -34.20197815560333,
+                "late_threshold_late_percentile": 49.09306668403796,
+                "late_threshold_early_percentile": 83.92156862745098,
+                "reverse_change_pp": 34.82850194341303,
+                "threshold_log_change_times100": 0.9313833423175197
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 90,
+                "early_threshold_late_percentile": 59.648726467331116,
+                "forward_change_pp": -30.35127353266888,
+                "late_threshold_late_percentile": 88.74889800881593,
+                "late_threshold_early_percentile": 96.27450980392157,
+                "reverse_change_pp": 7.525611795105639,
+                "threshold_log_change_times100": 0.9218275468509336
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.80392156862745,
+                "early_threshold_late_percentile": 13.471196230430156,
+                "forward_change_pp": -36.33272533819729,
+                "late_threshold_late_percentile": 48.831932773109244,
+                "late_threshold_early_percentile": 79.41176470588235,
+                "reverse_change_pp": 30.579831932773107,
+                "threshold_log_change_times100": 1.0689998718719504
+              }
+            }
+          }
+        },
+        "dirt/long": {
+          "period": [
+            2001,
+            2005,
+            2016,
+            2020
+          ],
+          "all_races": [
+            8,
+            75
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        }
+      },
+      "early/all": {
+        "turf/short": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            2627,
+            2896
+          ],
+          "matched_contexts": 4,
+          "matched_races": [
+            139,
+            138
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.28341339614559,
+                "early_threshold_late_percentile": 44.452375896475274,
+                "forward_change_pp": -44.83103749967031,
+                "late_threshold_late_percentile": 90.6682832925069,
+                "late_threshold_early_percentile": 99.19354838709677,
+                "reverse_change_pp": 8.52526509458988,
+                "threshold_log_change_times100": 1.795306665080465
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 46.27322065897477,
+                "early_threshold_late_percentile": 3.9305558715496605,
+                "forward_change_pp": -42.342664787425115,
+                "late_threshold_late_percentile": 50.16295815985257,
+                "late_threshold_early_percentile": 88.92256060909637,
+                "reverse_change_pp": 38.75960244924381,
+                "threshold_log_change_times100": 1.9374942750413848
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.01167426571081,
+                "early_threshold_late_percentile": 55.209320814910875,
+                "forward_change_pp": -33.80235345079993,
+                "late_threshold_late_percentile": 90.50880106780728,
+                "late_threshold_early_percentile": 98.38709677419355,
+                "reverse_change_pp": 7.878295706386272,
+                "threshold_log_change_times100": 1.7368611195633932
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.72826086956522,
+                "early_threshold_late_percentile": 13.484827227063251,
+                "forward_change_pp": -36.24343364250197,
+                "late_threshold_late_percentile": 50,
+                "late_threshold_early_percentile": 85.72230828499428,
+                "reverse_change_pp": 35.72230828499429,
+                "threshold_log_change_times100": 1.6994583062312385
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.56834532374101,
+                "early_threshold_late_percentile": 43.06717481792329,
+                "forward_change_pp": -46.50117050581772,
+                "late_threshold_late_percentile": 90.71740900911104,
+                "late_threshold_early_percentile": 99.28057553956835,
+                "reverse_change_pp": 8.563166530457295,
+                "threshold_log_change_times100": 1.9222713963610831
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 46.402877697841724,
+                "early_threshold_late_percentile": 3.5251138383539296,
+                "forward_change_pp": -42.8777638594878,
+                "late_threshold_late_percentile": 50.48701466101708,
+                "late_threshold_early_percentile": 89.92805755395683,
+                "reverse_change_pp": 39.44104289293976,
+                "threshold_log_change_times100": 1.981297391049363
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.20863309352518,
+                "early_threshold_late_percentile": 52.791296414782714,
+                "forward_change_pp": -36.417336678742465,
+                "late_threshold_late_percentile": 90.70323974251762,
+                "late_threshold_early_percentile": 98.56115107913669,
+                "reverse_change_pp": 7.857911336619056,
+                "threshold_log_change_times100": 1.917276986201595
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.64028776978417,
+                "early_threshold_late_percentile": 12.114752945442431,
+                "forward_change_pp": -37.52553482434174,
+                "late_threshold_late_percentile": 50,
+                "late_threshold_early_percentile": 87.05035971223022,
+                "reverse_change_pp": 37.05035971223022,
+                "threshold_log_change_times100": 1.7939724827815005
+              }
+            }
+          }
+        },
+        "turf/middle": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            4787,
+            4097
+          ],
+          "matched_contexts": 8,
+          "matched_races": [
+            296,
+            203
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.20276073515171,
+                "early_threshold_late_percentile": 74.40759253083938,
+                "forward_change_pp": -14.795168204312334,
+                "late_threshold_late_percentile": 89.87242721793038,
+                "late_threshold_early_percentile": 94.46869264947358,
+                "reverse_change_pp": 4.596265431543205,
+                "threshold_log_change_times100": 0.4807413560602436
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 49.19763904677698,
+                "early_threshold_late_percentile": 35.448586212304654,
+                "forward_change_pp": -13.749052834472323,
+                "late_threshold_late_percentile": 47.998150547896344,
+                "late_threshold_early_percentile": 62.9860263623575,
+                "reverse_change_pp": 14.987875814461159,
+                "threshold_log_change_times100": 0.5366709934938041
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.2285162296572,
+                "early_threshold_late_percentile": 69.76686207927442,
+                "forward_change_pp": -19.461654150382785,
+                "late_threshold_late_percentile": 89.89245926921242,
+                "late_threshold_early_percentile": 95.22873804694292,
+                "reverse_change_pp": 5.336278777730488,
+                "threshold_log_change_times100": 0.5132479502881704
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.23966784989858,
+                "early_threshold_late_percentile": 37.03467077634328,
+                "forward_change_pp": -12.204997073555294,
+                "late_threshold_late_percentile": 49.21510780885781,
+                "late_threshold_early_percentile": 64.6278577744095,
+                "reverse_change_pp": 15.412749965551692,
+                "threshold_log_change_times100": 0.5950221881296347
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.35810810810811,
+                "early_threshold_late_percentile": 80.23862756944804,
+                "forward_change_pp": -9.11948053866006,
+                "late_threshold_late_percentile": 90.29689113183153,
+                "late_threshold_early_percentile": 92.39864864864865,
+                "reverse_change_pp": 2.10175751681712,
+                "threshold_log_change_times100": 0.2588035207196966
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 49.1554054054054,
+                "early_threshold_late_percentile": 40.21170421284376,
+                "forward_change_pp": -8.943701192561642,
+                "late_threshold_late_percentile": 47.97684842609457,
+                "late_threshold_early_percentile": 57.939189189189186,
+                "reverse_change_pp": 9.96234076309462,
+                "threshold_log_change_times100": 0.3813316535648534
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.52702702702703,
+                "early_threshold_late_percentile": 74.3890883792707,
+                "forward_change_pp": -15.137938647756322,
+                "late_threshold_late_percentile": 90.1268893993298,
+                "late_threshold_early_percentile": 93.07432432432432,
+                "reverse_change_pp": 2.94743492499453,
+                "threshold_log_change_times100": 0.303397585977886
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.32432432432432,
+                "early_threshold_late_percentile": 41.07514840333915,
+                "forward_change_pp": -8.249175920985179,
+                "late_threshold_late_percentile": 49.051947489447485,
+                "late_threshold_early_percentile": 58.9527027027027,
+                "reverse_change_pp": 9.900755213255213,
+                "threshold_log_change_times100": 0.4054486192675865
+              }
+            }
+          }
+        },
+        "turf/long": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            740,
+            760
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/short": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            3104,
+            4286
+          ],
+          "matched_contexts": 13,
+          "matched_races": [
+            325,
+            434
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 88.81206283060503,
+                "early_threshold_late_percentile": 76.25842185205038,
+                "forward_change_pp": -12.553640978554654,
+                "late_threshold_late_percentile": 90.23803615221426,
+                "late_threshold_early_percentile": 93.1774529818008,
+                "reverse_change_pp": 2.9394168295865635,
+                "threshold_log_change_times100": 0.6383690488855625
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 49.65792200127238,
+                "early_threshold_late_percentile": 31.3773332045446,
+                "forward_change_pp": -18.280588796727784,
+                "late_threshold_late_percentile": 48.844565764327044,
+                "late_threshold_early_percentile": 65.11379924423403,
+                "reverse_change_pp": 16.269233479906987,
+                "threshold_log_change_times100": 0.6128864301221
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.04173511910085,
+                "early_threshold_late_percentile": 75.14639041267696,
+                "forward_change_pp": -13.895344706423897,
+                "late_threshold_late_percentile": 89.29628745126823,
+                "late_threshold_early_percentile": 94.62710520511033,
+                "reverse_change_pp": 5.330817753842098,
+                "threshold_log_change_times100": 0.8016717876223651
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.18706293706294,
+                "early_threshold_late_percentile": 37.402817615612804,
+                "forward_change_pp": -11.784245321450133,
+                "late_threshold_late_percentile": 49.2562962959976,
+                "late_threshold_early_percentile": 62.9834555895937,
+                "reverse_change_pp": 13.727159293596099,
+                "threshold_log_change_times100": 0.5752957870208925
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 88.76923076923077,
+                "early_threshold_late_percentile": 76.13581431032163,
+                "forward_change_pp": -12.633416458909142,
+                "late_threshold_late_percentile": 90.2281675308187,
+                "late_threshold_early_percentile": 93.53846153846153,
+                "reverse_change_pp": 3.3102940076428444,
+                "threshold_log_change_times100": 0.6497950770066097
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 49.69230769230769,
+                "early_threshold_late_percentile": 30.931448914991762,
+                "forward_change_pp": -18.760858777315935,
+                "late_threshold_late_percentile": 48.76617859005127,
+                "late_threshold_early_percentile": 65.6923076923077,
+                "reverse_change_pp": 16.92612910225642,
+                "threshold_log_change_times100": 0.6493379143589143
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.07692307692308,
+                "early_threshold_late_percentile": 75.0816875476627,
+                "forward_change_pp": -13.995235529260373,
+                "late_threshold_late_percentile": 89.21450334290702,
+                "late_threshold_early_percentile": 94.76923076923077,
+                "reverse_change_pp": 5.554727426323751,
+                "threshold_log_change_times100": 0.8159078296920433
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.23076923076923,
+                "early_threshold_late_percentile": 36.3506007992742,
+                "forward_change_pp": -12.88016843149503,
+                "late_threshold_late_percentile": 49.21211898981476,
+                "late_threshold_early_percentile": 63.07692307692308,
+                "reverse_change_pp": 13.864804087108322,
+                "threshold_log_change_times100": 0.611219418017014
+              }
+            }
+          }
+        },
+        "dirt/middle": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            4050,
+            3869
+          ],
+          "matched_contexts": 17,
+          "matched_races": [
+            556,
+            550
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.9795041279558,
+                "early_threshold_late_percentile": 87.57081797054785,
+                "forward_change_pp": -2.4086861574079514,
+                "late_threshold_late_percentile": 89.24625966171105,
+                "late_threshold_early_percentile": 85.42853176712617,
+                "reverse_change_pp": -3.817727894584871,
+                "threshold_log_change_times100": -0.11589982917208755
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 49.44799386371096,
+                "early_threshold_late_percentile": 54.28898538184332,
+                "forward_change_pp": 4.840991518132348,
+                "late_threshold_late_percentile": 49.26643876715034,
+                "late_threshold_early_percentile": 44.47793902465942,
+                "reverse_change_pp": -4.788499742490919,
+                "threshold_log_change_times100": -0.24152386512326357
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 90.00686744313424,
+                "early_threshold_late_percentile": 86.62246059896093,
+                "forward_change_pp": -3.384406844173323,
+                "late_threshold_late_percentile": 89.3587242717193,
+                "late_threshold_early_percentile": 85.24986299526844,
+                "reverse_change_pp": -4.108861276450855,
+                "threshold_log_change_times100": -0.1397057427936081
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 48.84089434370577,
+                "early_threshold_late_percentile": 50.5008994801653,
+                "forward_change_pp": 1.6600051364595434,
+                "late_threshold_late_percentile": 48.848381166381344,
+                "late_threshold_early_percentile": 44.07218834149855,
+                "reverse_change_pp": -4.776192824882792,
+                "threshold_log_change_times100": -0.21860374101572416
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 90.0179856115108,
+                "early_threshold_late_percentile": 87.77697972354007,
+                "forward_change_pp": -2.2410058879707178,
+                "late_threshold_late_percentile": 89.440356960149,
+                "late_threshold_early_percentile": 85.25179856115108,
+                "reverse_change_pp": -4.188558398997938,
+                "threshold_log_change_times100": -0.12020799013885332
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 49.55035971223022,
+                "early_threshold_late_percentile": 53.71886580520731,
+                "forward_change_pp": 4.168506092977093,
+                "late_threshold_late_percentile": 49.66287366699295,
+                "late_threshold_early_percentile": 46.31294964028777,
+                "reverse_change_pp": -3.3499240267051826,
+                "threshold_log_change_times100": -0.23048026457065485
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 90.10791366906474,
+                "early_threshold_late_percentile": 86.52947621369754,
+                "forward_change_pp": -3.578437455367205,
+                "late_threshold_late_percentile": 89.38629156452873,
+                "late_threshold_early_percentile": 85.07194244604317,
+                "reverse_change_pp": -4.314349118485561,
+                "threshold_log_change_times100": -0.14967432079083137
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 48.92086330935252,
+                "early_threshold_late_percentile": 50.361379590939436,
+                "forward_change_pp": 1.4405162815869226,
+                "late_threshold_late_percentile": 48.93816762995323,
+                "late_threshold_early_percentile": 45.23381294964029,
+                "reverse_change_pp": -3.704354680312939,
+                "threshold_log_change_times100": -0.24335313907938924
+              }
+            }
+          }
+        },
+        "dirt/long": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            66,
+            132
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        }
+      },
+      "early/class_matched": {
+        "turf/short": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            2627,
+            2896
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "turf/middle": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            4787,
+            4097
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "turf/long": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            740,
+            760
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/short": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            3104,
+            4286
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/middle": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            4050,
+            3869
+          ],
+          "matched_contexts": 1,
+          "matched_races": [
+            24,
+            57
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 87.5,
+                "early_threshold_late_percentile": 81.57894736842105,
+                "forward_change_pp": -5.921052631578945,
+                "late_threshold_late_percentile": 89.47368421052632,
+                "late_threshold_early_percentile": 95.83333333333333,
+                "reverse_change_pp": 6.3596491228070136,
+                "threshold_log_change_times100": 0.2786810907179582
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 50,
+                "early_threshold_late_percentile": 30.70175438596491,
+                "forward_change_pp": -19.29824561403509,
+                "late_threshold_late_percentile": 45.6140350877193,
+                "late_threshold_early_percentile": 54.166666666666664,
+                "reverse_change_pp": 8.552631578947363,
+                "threshold_log_change_times100": 0.27560881019801364
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 91.66666666666667,
+                "early_threshold_late_percentile": 92.98245614035088,
+                "forward_change_pp": 1.3157894736842053,
+                "late_threshold_late_percentile": 91.2280701754386,
+                "late_threshold_early_percentile": 87.5,
+                "reverse_change_pp": -3.728070175438603,
+                "threshold_log_change_times100": -0.13709066713682994
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 50,
+                "early_threshold_late_percentile": 38.59649122807018,
+                "forward_change_pp": -11.403508771929822,
+                "late_threshold_late_percentile": 50,
+                "late_threshold_early_percentile": 58.333333333333336,
+                "reverse_change_pp": 8.333333333333336,
+                "threshold_log_change_times100": 0.13642349702207568
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 87.5,
+                "early_threshold_late_percentile": 81.57894736842105,
+                "forward_change_pp": -5.921052631578945,
+                "late_threshold_late_percentile": 89.47368421052632,
+                "late_threshold_early_percentile": 95.83333333333333,
+                "reverse_change_pp": 6.3596491228070136,
+                "threshold_log_change_times100": 0.2786810907179582
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 50,
+                "early_threshold_late_percentile": 30.701754385964914,
+                "forward_change_pp": -19.29824561403509,
+                "late_threshold_late_percentile": 45.61403508771931,
+                "late_threshold_early_percentile": 54.166666666666664,
+                "reverse_change_pp": 8.552631578947363,
+                "threshold_log_change_times100": 0.27560881019801364
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 91.66666666666667,
+                "early_threshold_late_percentile": 92.98245614035086,
+                "forward_change_pp": 1.3157894736842053,
+                "late_threshold_late_percentile": 91.22807017543862,
+                "late_threshold_early_percentile": 87.5,
+                "reverse_change_pp": -3.728070175438603,
+                "threshold_log_change_times100": -0.13709066713682994
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 50,
+                "early_threshold_late_percentile": 38.59649122807018,
+                "forward_change_pp": -11.403508771929822,
+                "late_threshold_late_percentile": 50,
+                "late_threshold_early_percentile": 58.333333333333336,
+                "reverse_change_pp": 8.333333333333336,
+                "threshold_log_change_times100": 0.13642349702207568
+              }
+            }
+          }
+        },
+        "dirt/long": {
+          "period": [
+            1986,
+            1990,
+            1996,
+            2000
+          ],
+          "all_races": [
+            66,
+            132
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        }
+      },
+      "long/all": {
+        "turf/short": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            2627,
+            2507
+          ],
+          "matched_contexts": 2,
+          "matched_races": [
+            87,
+            74
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 90.1643690349947,
+                "early_threshold_late_percentile": 13.75,
+                "forward_change_pp": -76.4143690349947,
+                "late_threshold_late_percentile": 89.0530303030303,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 10.946969696969703,
+                "threshold_log_change_times100": 3.6262207430947546
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 46.54029692470838,
+                "early_threshold_late_percentile": 0.8333333333333334,
+                "forward_change_pp": -45.70696359137504,
+                "late_threshold_late_percentile": 48.86363636363636,
+                "late_threshold_early_percentile": 99.45652173913044,
+                "reverse_change_pp": 50.59288537549408,
+                "threshold_log_change_times100": 3.2717903994801123
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.62089077412514,
+                "early_threshold_late_percentile": 19.62121212121212,
+                "forward_change_pp": -69.99967865291302,
+                "late_threshold_late_percentile": 89.0530303030303,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 10.946969696969703,
+                "threshold_log_change_times100": 4.227889679389452
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.45652173913044,
+                "early_threshold_late_percentile": 2.272727272727273,
+                "forward_change_pp": -47.18379446640316,
+                "late_threshold_late_percentile": 48.59848484848485,
+                "late_threshold_early_percentile": 97.82608695652175,
+                "reverse_change_pp": 49.22760210803689,
+                "threshold_log_change_times100": 2.9768790097977504
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 90.22988505747126,
+                "early_threshold_late_percentile": 13.82183908045977,
+                "forward_change_pp": -76.4080459770115,
+                "late_threshold_late_percentile": 89.01166840822013,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 10.988331591779874,
+                "threshold_log_change_times100": 3.609544833113414
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 46.55172413793103,
+                "early_threshold_late_percentile": 0.8812260536398469,
+                "forward_change_pp": -45.67049808429119,
+                "late_threshold_late_percentile": 48.92894461859979,
+                "late_threshold_early_percentile": 99.42528735632185,
+                "reverse_change_pp": 50.496342737722046,
+                "threshold_log_change_times100": 3.2797002118259457
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.65517241379311,
+                "early_threshold_late_percentile": 19.834552420759316,
+                "forward_change_pp": -69.82061999303379,
+                "late_threshold_late_percentile": 89.01166840822013,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 10.988331591779874,
+                "threshold_log_change_times100": 4.20772424071518
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 49.42528735632184,
+                "early_threshold_late_percentile": 2.142110762800418,
+                "forward_change_pp": -47.283176593521425,
+                "late_threshold_late_percentile": 48.58324625566004,
+                "late_threshold_early_percentile": 97.70114942528735,
+                "reverse_change_pp": 49.11790316962731,
+                "threshold_log_change_times100": 2.9788002139524954
+              }
+            }
+          }
+        },
+        "turf/middle": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            4787,
+            4656
+          ],
+          "matched_contexts": 3,
+          "matched_races": [
+            85,
+            70
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 90.92796092796094,
+                "early_threshold_late_percentile": 30.284584980237156,
+                "forward_change_pp": -60.64337594772377,
+                "late_threshold_late_percentile": 90.01317523056655,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 9.986824769433463,
+                "threshold_log_change_times100": 2.2567390164767906
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 49.572649572649574,
+                "early_threshold_late_percentile": 11.328063241106719,
+                "forward_change_pp": -38.24458633154285,
+                "late_threshold_late_percentile": 47.70223978919631,
+                "late_threshold_early_percentile": 94.66666666666667,
+                "reverse_change_pp": 46.96442687747035,
+                "threshold_log_change_times100": 2.3467861311364433
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.70695970695971,
+                "early_threshold_late_percentile": 30.226613965744402,
+                "forward_change_pp": -59.48034574121531,
+                "late_threshold_late_percentile": 89.25559947299077,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 10.744400527009219,
+                "threshold_log_change_times100": 2.41739731549524
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 50,
+                "early_threshold_late_percentile": 11.328063241106719,
+                "forward_change_pp": -38.67193675889328,
+                "late_threshold_late_percentile": 49.24242424242424,
+                "late_threshold_early_percentile": 94.66666666666667,
+                "reverse_change_pp": 45.42424242424243,
+                "threshold_log_change_times100": 2.463533665558234
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 91.17647058823529,
+                "early_threshold_late_percentile": 28.58637526156708,
+                "forward_change_pp": -62.59009532666821,
+                "late_threshold_late_percentile": 89.8256219483841,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 10.1743780516159,
+                "threshold_log_change_times100": 2.357674621044336
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 49.411764705882355,
+                "early_threshold_late_percentile": 10.069751220646362,
+                "forward_change_pp": -39.34201348523599,
+                "late_threshold_late_percentile": 47.4703557312253,
+                "late_threshold_early_percentile": 95.29411764705883,
+                "reverse_change_pp": 47.82376191583353,
+                "threshold_log_change_times100": 2.530544402293659
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 90,
+                "early_threshold_late_percentile": 28.177168100441758,
+                "forward_change_pp": -61.822831899558246,
+                "late_threshold_late_percentile": 89.26412462218089,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 10.735875377819108,
+                "threshold_log_change_times100": 2.4734843267404436
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 50,
+                "early_threshold_late_percentile": 10.069751220646362,
+                "forward_change_pp": -39.93024877935363,
+                "late_threshold_late_percentile": 49.43850267379679,
+                "late_threshold_early_percentile": 95.29411764705883,
+                "reverse_change_pp": 45.855614973262036,
+                "threshold_log_change_times100": 2.653195180316748
+              }
+            }
+          }
+        },
+        "turf/long": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            740,
+            933
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/short": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            3104,
+            3682
+          ],
+          "matched_contexts": 1,
+          "matched_races": [
+            22,
+            63
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 88.63636363636364,
+                "early_threshold_late_percentile": 46.03174603174603,
+                "forward_change_pp": -42.60461760461761,
+                "late_threshold_late_percentile": 89.68253968253968,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 10.317460317460316,
+                "threshold_log_change_times100": 1.5309971971420921
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 47.72727272727273,
+                "early_threshold_late_percentile": 7.936507936507937,
+                "forward_change_pp": -39.79076479076479,
+                "late_threshold_late_percentile": 52.38095238095238,
+                "late_threshold_early_percentile": 90.9090909090909,
+                "reverse_change_pp": 38.52813852813853,
+                "threshold_log_change_times100": 1.7845360320010162
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 88.63636363636364,
+                "early_threshold_late_percentile": 26.19047619047619,
+                "forward_change_pp": -62.44588744588745,
+                "late_threshold_late_percentile": 90.47619047619048,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 9.523809523809518,
+                "threshold_log_change_times100": 3.148788544633385
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 47.72727272727273,
+                "early_threshold_late_percentile": 3.9682539682539684,
+                "forward_change_pp": -43.75901875901876,
+                "late_threshold_late_percentile": 50,
+                "late_threshold_early_percentile": 95.45454545454545,
+                "reverse_change_pp": 45.45454545454545,
+                "threshold_log_change_times100": 2.2881223943310935
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 88.63636363636364,
+                "early_threshold_late_percentile": 46.03174603174603,
+                "forward_change_pp": -42.60461760461761,
+                "late_threshold_late_percentile": 89.68253968253968,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 10.317460317460316,
+                "threshold_log_change_times100": 1.5309971971420921
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 47.72727272727273,
+                "early_threshold_late_percentile": 7.936507936507937,
+                "forward_change_pp": -39.79076479076479,
+                "late_threshold_late_percentile": 52.38095238095238,
+                "late_threshold_early_percentile": 90.9090909090909,
+                "reverse_change_pp": 38.52813852813853,
+                "threshold_log_change_times100": 1.7845360320010164
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 88.63636363636364,
+                "early_threshold_late_percentile": 26.19047619047619,
+                "forward_change_pp": -62.44588744588745,
+                "late_threshold_late_percentile": 90.47619047619048,
+                "late_threshold_early_percentile": 100,
+                "reverse_change_pp": 9.523809523809518,
+                "threshold_log_change_times100": 3.148788544633385
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 47.72727272727273,
+                "early_threshold_late_percentile": 3.9682539682539684,
+                "forward_change_pp": -43.75901875901876,
+                "late_threshold_late_percentile": 50,
+                "late_threshold_early_percentile": 95.45454545454545,
+                "reverse_change_pp": 45.45454545454545,
+                "threshold_log_change_times100": 2.2881223943310935
+              }
+            }
+          }
+        },
+        "dirt/middle": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            4050,
+            4104
+          ],
+          "matched_contexts": 11,
+          "matched_races": [
+            302,
+            360
+          ],
+          "status": "DESCRIPTIVE_PERCENTILE_TRANSPORT",
+          "results": {
+            "equal_context": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.45356438417645,
+                "early_threshold_late_percentile": 81.30436634375575,
+                "forward_change_pp": -8.14919804042071,
+                "late_threshold_late_percentile": 89.14047075393674,
+                "late_threshold_early_percentile": 87.34597452264855,
+                "reverse_change_pp": -1.7944962312881947,
+                "threshold_log_change_times100": 0.11417341192673741
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 49.17523566253513,
+                "early_threshold_late_percentile": 52.30311432846529,
+                "forward_change_pp": 3.127878665930161,
+                "late_threshold_late_percentile": 49.811885500654746,
+                "late_threshold_early_percentile": 42.98892332038693,
+                "reverse_change_pp": -6.822962180267817,
+                "threshold_log_change_times100": -0.23638467910897873
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.46813314874522,
+                "early_threshold_late_percentile": 82.19460171225198,
+                "forward_change_pp": -7.27353143649324,
+                "late_threshold_late_percentile": 89.07702434164203,
+                "late_threshold_early_percentile": 91.4920779251749,
+                "reverse_change_pp": 2.4150535835328473,
+                "threshold_log_change_times100": 0.16373510072732567
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 48.452544002343465,
+                "early_threshold_late_percentile": 50.67349156227444,
+                "forward_change_pp": 2.2209475599309743,
+                "late_threshold_late_percentile": 49.554460690824335,
+                "late_threshold_early_percentile": 39.81487951218828,
+                "reverse_change_pp": -9.739581178636053,
+                "threshold_log_change_times100": -0.3663089950332972
+              }
+            },
+            "baseline_race": {
+              "winner_q90": {
+                "early_threshold_early_percentile": 89.56953642384106,
+                "early_threshold_late_percentile": 80.42610933486357,
+                "forward_change_pp": -9.143427088977493,
+                "late_threshold_late_percentile": 88.8536100212977,
+                "late_threshold_early_percentile": 87.41721854304636,
+                "reverse_change_pp": -1.4363914782513414,
+                "threshold_log_change_times100": 0.12619607810982558
+              },
+              "winner_q50": {
+                "early_threshold_early_percentile": 49.00662251655629,
+                "early_threshold_late_percentile": 50.758677559068765,
+                "forward_change_pp": 1.7520550425124621,
+                "late_threshold_late_percentile": 49.96574098567308,
+                "late_threshold_early_percentile": 44.5364238410596,
+                "reverse_change_pp": -5.429317144613471,
+                "threshold_log_change_times100": -0.1593767817446837
+              },
+              "median_q90": {
+                "early_threshold_early_percentile": 89.56953642384106,
+                "early_threshold_late_percentile": 81.40405454286925,
+                "forward_change_pp": -8.165481880971818,
+                "late_threshold_late_percentile": 88.99474702502494,
+                "late_threshold_early_percentile": 91.3907284768212,
+                "reverse_change_pp": 2.3959814517962603,
+                "threshold_log_change_times100": 0.18279118247024387
+              },
+              "median_q50": {
+                "early_threshold_early_percentile": 48.50993377483444,
+                "early_threshold_late_percentile": 48.98315439934034,
+                "forward_change_pp": 0.4732206245059082,
+                "late_threshold_late_percentile": 49.56405625279798,
+                "late_threshold_early_percentile": 41.22516556291391,
+                "reverse_change_pp": -8.338890689884067,
+                "threshold_log_change_times100": -0.29397150245445414
+              }
+            }
+          }
+        },
+        "dirt/long": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            66,
+            285
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        }
+      },
+      "long/class_matched": {
+        "turf/short": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            2627,
+            2507
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "turf/middle": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            4787,
+            4656
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "turf/long": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            740,
+            933
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/short": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            3104,
+            3682
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/middle": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            4050,
+            4104
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        },
+        "dirt/long": {
+          "period": [
+            1986,
+            1990,
+            2016,
+            2020
+          ],
+          "all_races": [
+            66,
+            285
+          ],
+          "matched_contexts": 0,
+          "matched_races": [
+            0,
+            0
+          ],
+          "status": "HOLD_COMMON_SUPPORT"
+        }
+      }
+    },
+    "limitations": [
+      "Race-winner or race-median distributions, not individual horse ranks or fitness.",
+      "Post-result secondary design; no causal arms-race or genetic inference.",
+      "No sampling interval; common support is selective and period dependent."
+    ]
+  }
+}
