@@ -6,6 +6,7 @@ on:
       - "scripts/render_directional_selection_figures.mjs"
       - "scripts/render_directional_selection_supplement.mjs"
       - "scripts/render_directional_selection_cross_endpoint.mjs"
+      - "scripts/render_directional_selection_late_supplement.mjs"
       - "docs/manuscript/figures/**"
       - ".github/workflows/directional-selection-figure-qa.yml"
   workflow_dispatch:
@@ -22,5 +23,6 @@ jobs:
       - run: node scripts/render_directional_selection_figures.mjs --check
       - run: node scripts/render_directional_selection_supplement.mjs --check
       - run: node scripts/render_directional_selection_cross_endpoint.mjs --check
-      - run: python -c 'import xml.etree.ElementTree as E; r=E.parse("docs/manuscript/figures/supp1-experience.svg").getroot(); assert r.attrib["width"]=="1120"; assert E.parse("docs/manuscript/figures/supp2-cross-endpoint.svg").getroot().attrib["width"]=="1120"; print("S1/S2 SVGs well formed")'
+      - run: node scripts/render_directional_selection_late_supplement.mjs --check
+      - run: python -c 'import xml.etree.ElementTree as E; r=E.parse("docs/manuscript/figures/supp1-experience.svg").getroot(); assert r.attrib["width"]=="1120"; assert E.parse("docs/manuscript/figures/supp2-cross-endpoint.svg").getroot().attrib["width"]=="1120"; assert all(E.parse("docs/manuscript/figures/"+n).getroot().attrib["width"]=="1120" for n in ["supp3-estimator-robustness.svg","supp4-observation-placement.svg"]); print("S1–S4 SVGs well formed")'
       - run: python -c 'import pathlib,xml.etree.ElementTree as E; f=list(pathlib.Path("docs/manuscript/figures").glob("fig*.svg")); assert len(f)==6; [E.parse(p) for p in f]; print("Six well-formed SVGs")'

@@ -62,3 +62,7 @@ All original PR143/151 gates passed. Female age2→both primary G .004386→.004
 
 ## PR166 count-preserving observation-filter sensitivity (2026-12-06)
 Exact PR165 replay passed. Female JRA retained count distribution, 1,626 parents, 2,714 links and inverse HHI 1,386.11 held fixed. Fine rank20 + identical original child-birth count vector: 378 mixed-binary parents across 120 strata and 111 sire groups; G .005132 vs exact .004742 (8.22% excess; upper .001), sire upper .001, dam .240. Continuous performance differences inside fine null; male no mixed-binary support. Stronger conditional evidence of family placement, not causal selection or actual breeding. PR165 continuation primary remains unresolved; candidate rank20 ratio does not increase across JRA restriction. [Results](JRA_PARENT_BLOCK_PLACEMENT_RESULTS_20261206.md). v0.13; stop filter variants, original all-circuit endpoint and figures unchanged.
+
+
+## Figure/claim consolidation (2026-12-06)
+No new estimates. v0.14 groups results into performance, sorting/family structure, assessment, observation and synthetic implications. S3 explicitly retains PR162 unresolved primary contrast; S4 retains PR165 null primary, PR166 secondary count-preserving result and male HOLD. [Figure map](DIRECTIONAL_SELECTION_FIGURE_CLAIM_MAP_20261206.md). New raster QA pending; rights and independent data HOLD.

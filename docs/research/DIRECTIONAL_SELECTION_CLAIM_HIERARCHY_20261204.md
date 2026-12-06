@@ -35,3 +35,7 @@ PR163 implements [private registry intake and descriptive stage validation](REGI
 
 ## Count-preserving placement decision (2026-12-06)
 [PR166](JRA_PARENT_BLOCK_PLACEMENT_RESULTS_20261206.md) supports the frozen secondary female JRA parent-block contrast with fixed retained count multiset: observed/analytic expected G=1.08218, upper .001; 378 mixed-binary parents, 120 strata. Sire component supports, dam unresolved; male HOLD. The result shows nonrandom family placement under the specified conditional null beyond marginal parent-count concentration. It does not identify a causal JRA effect or increase the endpoint-specific candidate-null ratio. Primary continuation unresolved and original all-circuit endpoint retained. Stop observation-filter sensitivity variants as planned. Preserve A–E hierarchy and v0.13 scope; require registry linkage, source rights and independent validation for stronger claims.
+
+
+## Editorial consolidation (2026-12-06)
+v0.14 groups the fixed empirical and synthetic results and adds receipt-derived S3/S4 for estimator and observation-filter sensitivity. [Figure/claim map](DIRECTIONAL_SELECTION_FIGURE_CLAIM_MAP_20261206.md) retains A–E hierarchy and frozen analysis. No new fit, promotion of secondary findings, rights clearance, independent data, main merge or submission.

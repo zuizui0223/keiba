@@ -7,6 +7,7 @@ on:
       - "docs/evidence/lineage-missing-entry-bound-20261202.json"
       - ".github/workflows/directional-selection-audit.yml"
       - "scripts/render_directional_selection_figures.mjs"
+      - "scripts/render_directional_selection_late_supplement.mjs"
       - "docs/manuscript/figures/**"
   workflow_dispatch:
 permissions:
@@ -27,6 +28,7 @@ jobs:
       - run: node scripts/render_directional_selection_figures.mjs --check
       - run: node scripts/render_directional_selection_supplement.mjs --check
       - run: node scripts/render_directional_selection_cross_endpoint.mjs --check
+      - run: node scripts/render_directional_selection_late_supplement.mjs --check
       - run: python scripts/check_directional_selection_figure_geometry.py
       - name: Render each figure
         run: |
@@ -38,7 +40,7 @@ jobs:
           files=sorted(pathlib.Path("docs/manuscript/figures").glob("fig*.svg"))
           assert len(files)==6
           files += sorted(pathlib.Path("docs/manuscript/figures").glob("supp*.svg"))
-          assert len(files)==8
+          assert len(files)==10
           for p in files:
               f=pathlib.Path("tmp/figure-qa")/(p.stem+".png")
               cairosvg.svg2png(url=str(p),write_to=str(f))
