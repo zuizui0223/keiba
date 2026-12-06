@@ -15,5 +15,5 @@ v0.14 editorial reorganization, no new empirical fits. Preserve six main figures
 - Academic analysis and publication authorization for underlying archives and provider-side registry data: not established. Do not contact provider, publish data or submit without user authorization.
 - Registered foal and breeding participation linkage: synthetic-only intake passed PR163; no real records.
 - Independent data: external source candidates located, all ordinary downloads returned 403 (PR164); no independent result.
-- Manuscript and figures: v0.14 grouped results, English supplementary captions, new S3/S4 regeneration/raster QA initiated; manuscript remains internal draft. No journal choice, authorship assignment, raw redistribution, main merge or submission.
+- Manuscript and figures: v0.14 grouped results, English supplementary captions, new S3/S4 exact regeneration, domain and raster QA passed; both previews visually inspected; manuscript remains internal draft. No journal choice, authorship assignment, raw redistribution, main merge or submission.
 - Stop model/observation filter variants. Further empirical tests require genuinely new authorized data or a distinct frozen scientific question, not selection of a favorable analysis.

@@ -65,4 +65,4 @@ Exact PR165 replay passed. Female JRA retained count distribution, 1,626 parents
 
 
 ## Figure/claim consolidation (2026-12-06)
-No new estimates. v0.14 groups results into performance, sorting/family structure, assessment, observation and synthetic implications. S3 explicitly retains PR162 unresolved primary contrast; S4 retains PR165 null primary, PR166 secondary count-preserving result and male HOLD. [Figure map](DIRECTIONAL_SELECTION_FIGURE_CLAIM_MAP_20261206.md). New raster QA pending; rights and independent data HOLD.
+No new estimates. v0.14 groups results into performance, sorting/family structure, assessment, observation and synthetic implications. S3 explicitly retains PR162 unresolved primary contrast; S4 retains PR165 null primary, PR166 secondary count-preserving result and male HOLD. [Figure map](DIRECTIONAL_SELECTION_FIGURE_CLAIM_MAP_20261206.md). New raster QA passed; both S3/S4 previews visually inspected; rights and independent data HOLD.
