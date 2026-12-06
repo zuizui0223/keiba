@@ -1,0 +1,737 @@
+{
+  "status": "DERIVED_EXISTING_AGGREGATE_ONLY",
+  "source_ref": "11fe964cd18b0b128939ec281624fe8c77f5b752",
+  "source_blob_sha": "52b762126b7955a5a54516ea28f094d0d766985e",
+  "source_run": 46582966554,
+  "max_log_identity_error": 4.597017211338539e-16,
+  "rows": [
+    {
+      "panel": "primary/all",
+      "cat": "turf/short",
+      "status": "DESCRIPTIVE",
+      "n": 16,
+      "races": [
+        594,
+        555
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": -1.4133974782900176,
+        "fixed_vs_winner_pct": -1.196206319111124,
+        "winner_gain_pct": 1.2106886532864984,
+        "median_gain_pct": 1.4336608039401397,
+        "gap_log_times100": -0.2200626281800402,
+        "offset_log_ratio": 0.8454053002676104
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": -1.3046123929622149,
+        "fixed_vs_winner_pct": -1.0942236803049599,
+        "winner_gain_pct": 1.1063293985662472,
+        "median_gain_pct": 1.3218575098530594,
+        "gap_log_times100": -0.2129428673156151,
+        "offset_log_ratio": 0.8378439536454902
+      }
+    },
+    {
+      "panel": "primary/all",
+      "cat": "turf/middle",
+      "status": "DESCRIPTIVE",
+      "n": 9,
+      "races": [
+        239,
+        241
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": -0.5913083232449782,
+        "fixed_vs_winner_pct": -0.5576065304819225,
+        "winner_gain_pct": 0.5607332155101886,
+        "median_gain_pct": 0.5948255763869441,
+        "gap_log_times100": -0.03389651412861194,
+        "offset_log_ratio": 0.9428450483655237
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": -0.5490529255487262,
+        "fixed_vs_winner_pct": -0.5221585500533973,
+        "winner_gain_pct": 0.5248993569247552,
+        "median_gain_pct": 0.5520841597794865,
+        "gap_log_times100": -0.027039199161360855,
+        "offset_log_ratio": 0.9508883387453437
+      }
+    },
+    {
+      "panel": "primary/all",
+      "cat": "turf/long",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "primary/all",
+      "cat": "dirt/short",
+      "status": "DESCRIPTIVE",
+      "n": 15,
+      "races": [
+        645,
+        585
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": -1.1524422996376784,
+        "fixed_vs_winner_pct": -0.9277789073210873,
+        "winner_gain_pct": 0.9364672529680946,
+        "median_gain_pct": 1.1658783751957629,
+        "gap_log_times100": -0.227024797804476,
+        "offset_log_ratio": 0.8041428141354173
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": -1.26345685057704,
+        "fixed_vs_winner_pct": -1.002330553734531,
+        "winner_gain_pct": 1.0124789394952192,
+        "median_gain_pct": 1.2796243521154953,
+        "gap_log_times100": -0.26411863198898816,
+        "offset_log_ratio": 0.7922789499853053
+      }
+    },
+    {
+      "panel": "primary/all",
+      "cat": "dirt/middle",
+      "status": "DESCRIPTIVE",
+      "n": 28,
+      "races": [
+        1241,
+        1165
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": -0.5415874180234186,
+        "fixed_vs_winner_pct": -0.4445745078489469,
+        "winner_gain_pct": 0.4465597988770558,
+        "median_gain_pct": 0.5445365595162964,
+        "gap_log_times100": -0.09749364043979192,
+        "offset_log_ratio": 0.8204733130661589
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": -0.6308349613674297,
+        "fixed_vs_winner_pct": -0.5286235297420291,
+        "winner_gain_pct": 0.531432808613127,
+        "median_gain_pct": 0.6348397524746986,
+        "gap_log_times100": -0.10280744545589893,
+        "offset_log_ratio": 0.8375441485327535
+      }
+    },
+    {
+      "panel": "primary/all",
+      "cat": "dirt/long",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "primary/class_matched",
+      "cat": "turf/short",
+      "status": "DESCRIPTIVE",
+      "n": 3,
+      "races": [
+        84,
+        70
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": -0.9939038712346318,
+        "fixed_vs_winner_pct": -0.7460558693051865,
+        "winner_gain_pct": 0.7516637004599042,
+        "median_gain_pct": 1.0038814882085443,
+        "gap_log_times100": -0.2500232832764972,
+        "offset_log_ratio": 0.7496953916411485
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": -1.0292830828587114,
+        "fixed_vs_winner_pct": -0.7834934631918709,
+        "winner_gain_pct": 0.7896805587497724,
+        "median_gain_pct": 1.0399874982419617,
+        "gap_log_times100": -0.24803793241281116,
+        "offset_log_ratio": 0.7602610699336477
+      }
+    },
+    {
+      "panel": "primary/class_matched",
+      "cat": "turf/middle",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "primary/class_matched",
+      "cat": "turf/long",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "primary/class_matched",
+      "cat": "dirt/short",
+      "status": "DESCRIPTIVE",
+      "n": 3,
+      "races": [
+        78,
+        82
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": -1.5300512325292024,
+        "fixed_vs_winner_pct": -1.1503721180534723,
+        "winner_gain_pct": 1.1637596849907528,
+        "median_gain_pct": 1.5538255596560737,
+        "gap_log_times100": -0.38483721636653734,
+        "offset_log_ratio": 0.7504099606287454
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": -1.5523399330945253,
+        "fixed_vs_winner_pct": -1.205333067813,
+        "winner_gain_pct": 1.2200385964561677,
+        "median_gain_pct": 1.576817500831963,
+        "gap_log_times100": -0.3518587805869655,
+        "offset_log_ratio": 0.7751003953545403
+      }
+    },
+    {
+      "panel": "primary/class_matched",
+      "cat": "dirt/middle",
+      "status": "DESCRIPTIVE",
+      "n": 6,
+      "races": [
+        215,
+        160
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": -0.6549560445516511,
+        "fixed_vs_winner_pct": -0.5818589073545395,
+        "winner_gain_pct": 0.5852643199316298,
+        "median_gain_pct": 0.6592739994612802,
+        "gap_log_times100": -0.07355199150667656,
+        "offset_log_ratio": 0.8880675096956576
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": -0.6752641822515223,
+        "fixed_vs_winner_pct": -0.5543754981474409,
+        "winner_gain_pct": 0.5574659528002799,
+        "median_gain_pct": 0.6798549995547618,
+        "gap_log_times100": -0.1216365446183251,
+        "offset_log_ratio": 0.8204770813736919
+      }
+    },
+    {
+      "panel": "primary/class_matched",
+      "cat": "dirt/long",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "primary/age3",
+      "cat": "turf/short",
+      "status": "DESCRIPTIVE",
+      "n": 2,
+      "races": [
+        59,
+        50
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": -1.105824794594603,
+        "fixed_vs_winner_pct": -0.8049644094367728,
+        "winner_gain_pct": 0.8114966688044135,
+        "median_gain_pct": 1.1181900170538661,
+        "gap_log_times100": -0.30376274940971065,
+        "offset_log_ratio": 0.7268282495696644
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": -1.1157869547268902,
+        "fixed_vs_winner_pct": -0.8132664696725731,
+        "winner_gain_pct": 0.8199347238548873,
+        "median_gain_pct": 1.1283772407796162,
+        "gap_log_times100": -0.30546703140432074,
+        "offset_log_ratio": 0.7277619508846804
+      }
+    },
+    {
+      "panel": "primary/age3",
+      "cat": "turf/middle",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "primary/age3",
+      "cat": "turf/long",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "primary/age3",
+      "cat": "dirt/short",
+      "status": "DESCRIPTIVE",
+      "n": 3,
+      "races": [
+        112,
+        99
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": -1.5466322602510805,
+        "fixed_vs_winner_pct": -1.1505628008825262,
+        "winner_gain_pct": 1.1639548322009043,
+        "median_gain_pct": 1.5709287511011707,
+        "gap_log_times100": -0.40148440009308967,
+        "offset_log_ratio": 0.7424264312586217
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": -1.5340187065233999,
+        "fixed_vs_winner_pct": -1.1165377249499473,
+        "winner_gain_pct": 1.1291450554636053,
+        "median_gain_pct": 1.55791745166412,
+        "gap_log_times100": -0.42308870679424504,
+        "offset_log_ratio": 0.7263167561282221
+      }
+    },
+    {
+      "panel": "primary/age3",
+      "cat": "dirt/middle",
+      "status": "DESCRIPTIVE",
+      "n": 9,
+      "races": [
+        255,
+        247
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": -1.0451327054967696,
+        "fixed_vs_winner_pct": -1.0034164359493045,
+        "winner_gain_pct": 1.01358693383605,
+        "median_gain_pct": 1.0561710950370047,
+        "gap_log_times100": -0.04214798121869561,
+        "offset_log_ratio": 0.9598832338142775
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": -1.062723817112582,
+        "fixed_vs_winner_pct": -1.0017832930684996,
+        "winner_gain_pct": 1.0119205440175958,
+        "median_gain_pct": 1.0741389475369394,
+        "gap_log_times100": -0.06157614794585093,
+        "offset_log_ratio": 0.9423666129058954
+      }
+    },
+    {
+      "panel": "primary/age3",
+      "cat": "dirt/long",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "early/all",
+      "cat": "turf/short",
+      "status": "DESCRIPTIVE",
+      "n": 4,
+      "races": [
+        139,
+        138
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": -1.8357041464808845,
+        "fixed_vs_winner_pct": -1.8336922733154686,
+        "winner_gain_pct": 1.8679446296593434,
+        "median_gain_pct": 1.870032408952563,
+        "gap_log_times100": -0.0020494748437535713,
+        "offset_log_ratio": 0.998893827410589
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": -1.8604512346903745,
+        "fixed_vs_winner_pct": -1.836682296092924,
+        "winner_gain_pct": 1.8710474941698314,
+        "median_gain_pct": 1.8957201842648037,
+        "gap_log_times100": -0.024216598709048645,
+        "offset_log_ratio": 0.9871049430491359
+      }
+    },
+    {
+      "panel": "early/all",
+      "cat": "turf/middle",
+      "status": "DESCRIPTIVE",
+      "n": 8,
+      "races": [
+        296,
+        203
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": -0.48057546469716295,
+        "fixed_vs_winner_pct": -0.40940803879949844,
+        "winner_gain_pct": 0.41109107872257616,
+        "median_gain_pct": 0.48289614509043594,
+        "gap_log_times100": -0.07148553365678274,
+        "offset_log_ratio": 0.8516078534703815
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": -0.2697418659628486,
+        "fixed_vs_winner_pct": -0.20280819497884472,
+        "winner_gain_pct": 0.203220342487273,
+        "median_gain_pct": 0.27047144067381873,
+        "gap_log_times100": -0.06709219560036993,
+        "offset_log_ratio": 0.7516082023253028
+      }
+    },
+    {
+      "panel": "early/all",
+      "cat": "turf/long",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "early/all",
+      "cat": "dirt/short",
+      "status": "DESCRIPTIVE",
+      "n": 13,
+      "races": [
+        325,
+        434
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": -0.5841477408010366,
+        "fixed_vs_winner_pct": -0.6368764097221518,
+        "winner_gain_pct": 0.6409585233534937,
+        "median_gain_pct": 0.5875800765435628,
+        "gap_log_times100": 0.053052562457888745,
+        "offset_log_ratio": 1.090554931209404
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": -0.6197039070270122,
+        "fixed_vs_winner_pct": -0.6616288659341225,
+        "winner_gain_pct": 0.6660355493862449,
+        "median_gain_pct": 0.6235681834226597,
+        "gap_log_times100": 0.04219529057252204,
+        "offset_log_ratio": 1.0678782426685463
+      }
+    },
+    {
+      "panel": "early/all",
+      "cat": "dirt/middle",
+      "status": "DESCRIPTIVE",
+      "n": 17,
+      "races": [
+        556,
+        550
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": 0.14632000204454224,
+        "fixed_vs_winner_pct": 0.11624715112612655,
+        "winner_gain_pct": -0.11611217403170407,
+        "median_gain_pct": -0.1461062194212978,
+        "gap_log_times100": 0.030033422193635136,
+        "offset_log_ratio": null
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": 0.1380526169105281,
+        "fixed_vs_winner_pct": 0.11803785288018445,
+        "winner_gain_pct": -0.1178986878005308,
+        "median_gain_pct": -0.1378622944053686,
+        "gap_log_times100": 0.01998916891868889,
+        "offset_log_ratio": null
+      }
+    },
+    {
+      "panel": "early/all",
+      "cat": "dirt/long",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "early/class_matched",
+      "cat": "turf/short",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "early/class_matched",
+      "cat": "turf/middle",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "early/class_matched",
+      "cat": "turf/long",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "early/class_matched",
+      "cat": "dirt/short",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "early/class_matched",
+      "cat": "dirt/middle",
+      "status": "DESCRIPTIVE",
+      "n": 1,
+      "races": [
+        24,
+        57
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": -0.24977505903529396,
+        "fixed_vs_winner_pct": -0.3606181683933983,
+        "winner_gain_pct": 0.36192332967586377,
+        "median_gain_pct": 0.25040049702456174,
+        "gap_log_times100": 0.1111824458361459,
+        "offset_log_ratio": 1.444574151556417
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": -0.24977505903529396,
+        "fixed_vs_winner_pct": -0.3606181683933983,
+        "winner_gain_pct": 0.36192332967586377,
+        "median_gain_pct": 0.25040049702456174,
+        "gap_log_times100": 0.1111824458361459,
+        "offset_log_ratio": 1.444574151556417
+      }
+    },
+    {
+      "panel": "early/class_matched",
+      "cat": "dirt/long",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "long/all",
+      "cat": "turf/short",
+      "status": "DESCRIPTIVE",
+      "n": 2,
+      "races": [
+        87,
+        74
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": -3.2225030111003568,
+        "fixed_vs_winner_pct": -3.0582395006477343,
+        "winner_gain_pct": 3.154718343152194,
+        "median_gain_pct": 3.3298061133674257,
+        "gap_log_times100": -0.16958928291552056,
+        "offset_log_ratio": 0.9482260046947106
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": -3.23259419009095,
+        "fixed_vs_winner_pct": -3.06957117530503,
+        "winner_gain_pct": 3.1667776698445755,
+        "median_gain_pct": 3.3405816380373916,
+        "gap_log_times100": -0.16832718195938942,
+        "offset_log_ratio": 0.9487743883192836
+      }
+    },
+    {
+      "panel": "long/all",
+      "cat": "turf/middle",
+      "status": "DESCRIPTIVE",
+      "n": 3,
+      "races": [
+        85,
+        70
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": -2.3348624646881215,
+        "fixed_vs_winner_pct": -2.1909216987718265,
+        "winner_gain_pct": 2.239998307748408,
+        "median_gain_pct": 2.390681591825872,
+        "gap_log_times100": -0.14727343073553562,
+        "offset_log_ratio": 0.9376634182887226
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": -2.4488247660393836,
+        "fixed_vs_winner_pct": -2.2897567674985484,
+        "winner_gain_pct": 2.3434152774034898,
+        "median_gain_pct": 2.5102975542491173,
+        "gap_log_times100": -0.1629282783850596,
+        "offset_log_ratio": 0.9342847543261217
+      }
+    },
+    {
+      "panel": "long/all",
+      "cat": "turf/long",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "long/all",
+      "cat": "dirt/short",
+      "status": "DESCRIPTIVE",
+      "n": 1,
+      "races": [
+        22,
+        63
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": -2.1342603075929176,
+        "fixed_vs_winner_pct": -1.462656159882539,
+        "winner_gain_pct": 1.4843673503679817,
+        "median_gain_pct": 2.180804349204244,
+        "gap_log_times100": -0.6839065389030036,
+        "offset_log_ratio": 0.6829898759639913
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": -2.1342603075929176,
+        "fixed_vs_winner_pct": -1.462656159882539,
+        "winner_gain_pct": 1.4843673503679817,
+        "median_gain_pct": 2.180804349204244,
+        "gap_log_times100": -0.6839065389030036,
+        "offset_log_ratio": 0.6829898759639913
+      }
+    },
+    {
+      "panel": "long/all",
+      "cat": "dirt/middle",
+      "status": "DESCRIPTIVE",
+      "n": 11,
+      "races": [
+        302,
+        360
+      ],
+      "equal_context": {
+        "fixed_vs_median_pct": 0.09284750663157543,
+        "fixed_vs_winner_pct": 0.1100235928712323,
+        "winner_gain_pct": -0.10990267400063523,
+        "median_gain_pct": -0.09276138000312549,
+        "gap_log_times100": -0.017158681279115233,
+        "offset_log_ratio": null
+      },
+      "baseline_race": {
+        "fixed_vs_median_pct": 0.05539060053007423,
+        "fixed_vs_winner_pct": 0.07648046229098428,
+        "winner_gain_pct": -0.07642201438109353,
+        "median_gain_pct": -0.055359936328888595,
+        "gap_log_times100": -0.02107596528926123,
+        "offset_log_ratio": null
+      }
+    },
+    {
+      "panel": "long/all",
+      "cat": "dirt/long",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "long/class_matched",
+      "cat": "turf/short",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "long/class_matched",
+      "cat": "turf/middle",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "long/class_matched",
+      "cat": "turf/long",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "long/class_matched",
+      "cat": "dirt/short",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "long/class_matched",
+      "cat": "dirt/middle",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    },
+    {
+      "panel": "long/class_matched",
+      "cat": "dirt/long",
+      "status": "HOLD_COMMON_SUPPORT",
+      "n": 0,
+      "races": [
+        0,
+        0
+      ]
+    }
+  ],
+  "limitations": [
+    "No race-level distribution or percentile estimated.",
+    "No genetic fitness, causal selection or arms-race feedback measured."
+  ]
+}
