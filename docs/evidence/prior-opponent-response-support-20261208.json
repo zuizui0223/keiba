@@ -1,0 +1,168 @@
+{
+  "analysis": "H3 precursor outcome-blind support audit",
+  "source_commit": "e5e7e49749979201b81db50ada10fa2b617b0bb2",
+  "run_id": 48074631528,
+  "job_id": 147506221429,
+  "artifact_id": 16173652718,
+  "artifact_digest": "sha256:61e17631f2ab9ad3e3d75dfd01fe5eacc937fbeb93a01e2de416f65ad5934699",
+  "artifact_size_bytes": 1344,
+  "verification": "Parsed complete job stdout; artifact upload-log and metadata digest agree. ZIP bytes not independently extracted.",
+  "totals": {
+    "eligible_matched_starts": 488255,
+    "known_family_starts": 488255,
+    "prior_ready_starts": 210815,
+    "exposure_ready_starts": 38436,
+    "next_context_ready_starts": 5238,
+    "both_ready_starts": 366,
+    "selected_horses": 348
+  },
+  "decision": "HOLD_FROZEN_RESPONSE_TEST_FINAL_ERA_AND_ALL_SURFACE_LANES",
+  "result": {
+    "status": "OUTCOME_BLIND_SUPPORT_AUDIT",
+    "prior_replay": "PASS_PR148_PR153",
+    "source_sha256": "c72d280ce82b583686caca6773fd1a7589917f9b10b96a25f8d4e96f9b7a4a8f",
+    "second_csv_sha256": "f3f585bf3ed7822e6a0a8d7d4bc6cb41c08c1026c17b210aaaba12e810c03f4e",
+    "original_matched_starts": 488255,
+    "prior_scope_starts": 488255,
+    "prior_scope_excluded": 0,
+    "results": {
+      "2010-2014": {
+        "all": {
+          "eligible_matched_starts": 222999,
+          "known_family_starts": 222999,
+          "prior_ready_starts": 90254,
+          "exposure_ready_starts": 13825,
+          "next_context_ready_starts": 2874,
+          "both_ready_starts": 155,
+          "selected_horses": 146,
+          "selected_exposure_days": 81,
+          "selected_races": 97,
+          "selected_sire_groups": 77,
+          "status": "SUPPORTED_EXPOSURE_ONLY",
+          "peer_score_sd": 0.0021497515551844207,
+          "peer_coverage_mean": 0.8604206133869712,
+          "peer_coverage_min": 0.8,
+          "peer_count_mean": 11.349315068493151
+        },
+        "turf": {
+          "eligible_matched_starts": 111093,
+          "known_family_starts": 111093,
+          "prior_ready_starts": 43852,
+          "exposure_ready_starts": 7446,
+          "next_context_ready_starts": 1147,
+          "both_ready_starts": 59,
+          "selected_horses": 57,
+          "selected_exposure_days": 39,
+          "selected_races": 41,
+          "selected_sire_groups": 37,
+          "status": "HOLD_SUPPORT"
+        },
+        "dirt": {
+          "eligible_matched_starts": 111906,
+          "known_family_starts": 111906,
+          "prior_ready_starts": 46402,
+          "exposure_ready_starts": 6379,
+          "next_context_ready_starts": 1727,
+          "both_ready_starts": 96,
+          "selected_horses": 89,
+          "selected_exposure_days": 50,
+          "selected_races": 56,
+          "selected_sire_groups": 56,
+          "status": "HOLD_SUPPORT"
+        }
+      },
+      "2015-2017": {
+        "all": {
+          "eligible_matched_starts": 134776,
+          "known_family_starts": 134776,
+          "prior_ready_starts": 62141,
+          "exposure_ready_starts": 13142,
+          "next_context_ready_starts": 1354,
+          "both_ready_starts": 115,
+          "selected_horses": 112,
+          "selected_exposure_days": 61,
+          "selected_races": 69,
+          "selected_sire_groups": 66,
+          "status": "SUPPORTED_EXPOSURE_ONLY",
+          "peer_score_sd": 0.002235902170789486,
+          "peer_coverage_mean": 0.8451826622257296,
+          "peer_coverage_min": 0.8,
+          "peer_count_mean": 11.464285714285714
+        },
+        "turf": {
+          "eligible_matched_starts": 66263,
+          "known_family_starts": 66263,
+          "prior_ready_starts": 30057,
+          "exposure_ready_starts": 6711,
+          "next_context_ready_starts": 572,
+          "both_ready_starts": 49,
+          "selected_horses": 47,
+          "selected_exposure_days": 31,
+          "selected_races": 32,
+          "selected_sire_groups": 33,
+          "status": "HOLD_SUPPORT"
+        },
+        "dirt": {
+          "eligible_matched_starts": 68513,
+          "known_family_starts": 68513,
+          "prior_ready_starts": 32084,
+          "exposure_ready_starts": 6431,
+          "next_context_ready_starts": 782,
+          "both_ready_starts": 66,
+          "selected_horses": 65,
+          "selected_exposure_days": 36,
+          "selected_races": 37,
+          "selected_sire_groups": 45,
+          "status": "HOLD_SUPPORT"
+        }
+      },
+      "2018-2020": {
+        "all": {
+          "eligible_matched_starts": 130480,
+          "known_family_starts": 130480,
+          "prior_ready_starts": 58420,
+          "exposure_ready_starts": 11469,
+          "next_context_ready_starts": 1010,
+          "both_ready_starts": 96,
+          "selected_horses": 90,
+          "selected_exposure_days": 47,
+          "selected_races": 55,
+          "selected_sire_groups": 57,
+          "status": "HOLD_SUPPORT"
+        },
+        "turf": {
+          "eligible_matched_starts": 63762,
+          "known_family_starts": 63762,
+          "prior_ready_starts": 28110,
+          "exposure_ready_starts": 5810,
+          "next_context_ready_starts": 400,
+          "both_ready_starts": 39,
+          "selected_horses": 38,
+          "selected_exposure_days": 22,
+          "selected_races": 24,
+          "selected_sire_groups": 26,
+          "status": "HOLD_SUPPORT"
+        },
+        "dirt": {
+          "eligible_matched_starts": 66718,
+          "known_family_starts": 66718,
+          "prior_ready_starts": 30310,
+          "exposure_ready_starts": 5659,
+          "next_context_ready_starts": 610,
+          "both_ready_starts": 57,
+          "selected_horses": 52,
+          "selected_exposure_days": 30,
+          "selected_races": 31,
+          "selected_sire_groups": 39,
+          "status": "HOLD_SUPPORT"
+        }
+      }
+    },
+    "limits": [
+      "No new response associations or coefficients calculated.",
+      "Prior relative-speed histories are realized performance, not opponent genetic merit.",
+      "Shared recorded parent exclusion is not proof of unrelatedness.",
+      "Selected classified-field and next-start common support; nonrandom race assignment."
+    ]
+  }
+}
