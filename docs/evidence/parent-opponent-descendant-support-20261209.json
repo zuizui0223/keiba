@@ -1,0 +1,223 @@
+{
+  "analysis": "H3 intergenerational precursor outcome-blind support audit",
+  "source_commit": "6f24f261de2485e1a870c1257444eaedc8a0ceaa",
+  "run_id": 48282044121,
+  "job_id": 148226877957,
+  "artifact_id": 16272451754,
+  "artifact_digest": "sha256:db6c322b1883434853ca63e3b12ab0257f5e87ade81ed2ca9be53a8cc0f51fdf",
+  "artifact_size_bytes": 1589,
+  "verification": "Parsed complete job stdout; artifact upload-log and metadata digest agree. ZIP bytes not independently extracted. Nested count checks passed.",
+  "totals": {
+    "female": {
+      "candidate": 4981,
+      "reference_parent": 1443,
+      "reference_links": 2201,
+      "diagnostic_parent": 499,
+      "diagnostic_links": 746,
+      "primary_exposed": 264,
+      "primary_parent": 155,
+      "primary_links": 231
+    },
+    "male": {
+      "candidate": 5846,
+      "reference_parent": 33,
+      "reference_links": 1894,
+      "diagnostic_parent": 16,
+      "diagnostic_links": 1107,
+      "primary_exposed": 388,
+      "primary_parent": 4,
+      "primary_links": 287
+    }
+  },
+  "decision": "HOLD_BOTH_SEXES_ALL_COHORTS; NO_EFFECT_FIT",
+  "result": {
+    "status": "OUTCOME_BLIND_PARENT_DESCENDANT_SUPPORT",
+    "prior_replay": "PASS_PR143_147_148_153_169",
+    "source_sha256": "c72d280ce82b583686caca6773fd1a7589917f9b10b96a25f8d4e96f9b7a4a8f",
+    "second_csv_sha256": "f3f585bf3ed7822e6a0a8d7d4bc6cb41c08c1026c17b210aaaba12e810c03f4e",
+    "results": {
+      "female": {
+        "2008": {
+          "candidate_parents": 1656,
+          "original_observed_positive": 598,
+          "original_child_links_all_circuits": 1103,
+          "rank_reference_parent_count": 472,
+          "rank_reference_child_links": 717,
+          "chronology_excluded_exposed_links": 0,
+          "one_exposure_diagnostic": {
+            "exposed_candidate_parents": 286,
+            "exposed_original_positive": 185,
+            "represented_parents": 154,
+            "eligible_child_links": 223,
+            "represented_sire_groups": 61,
+            "parent_exposure_score_sd": 0.0024656545630561844,
+            "mean_own_early_start_coverage": 0.12666625973962484,
+            "status": "DIAGNOSTIC_ONLY"
+          },
+          "three_exposure_primary": {
+            "exposed_candidate_parents": 71,
+            "exposed_original_positive": 49,
+            "represented_parents": 36,
+            "eligible_child_links": 49,
+            "represented_sire_groups": 27,
+            "parent_exposure_score_sd": 0.0015096862903595184,
+            "mean_own_early_start_coverage": 0.22797322134337547,
+            "status": "HOLD_SUPPORT"
+          }
+        },
+        "2009": {
+          "candidate_parents": 1679,
+          "original_observed_positive": 638,
+          "original_child_links_all_circuits": 1188,
+          "rank_reference_parent_count": 499,
+          "rank_reference_child_links": 755,
+          "chronology_excluded_exposed_links": 0,
+          "one_exposure_diagnostic": {
+            "exposed_candidate_parents": 303,
+            "exposed_original_positive": 212,
+            "represented_parents": 169,
+            "eligible_child_links": 260,
+            "represented_sire_groups": 59,
+            "parent_exposure_score_sd": 0.001874243410827561,
+            "mean_own_early_start_coverage": 0.14766885963795057,
+            "status": "DIAGNOSTIC_ONLY"
+          },
+          "three_exposure_primary": {
+            "exposed_candidate_parents": 89,
+            "exposed_original_positive": 64,
+            "represented_parents": 57,
+            "eligible_child_links": 90,
+            "represented_sire_groups": 32,
+            "parent_exposure_score_sd": 0.0009819672637817664,
+            "mean_own_early_start_coverage": 0.24322910335470324,
+            "status": "HOLD_SUPPORT"
+          }
+        },
+        "2010": {
+          "candidate_parents": 1646,
+          "original_observed_positive": 627,
+          "original_child_links_all_circuits": 1169,
+          "rank_reference_parent_count": 472,
+          "rank_reference_child_links": 729,
+          "chronology_excluded_exposed_links": 0,
+          "one_exposure_diagnostic": {
+            "exposed_candidate_parents": 355,
+            "exposed_original_positive": 221,
+            "represented_parents": 176,
+            "eligible_child_links": 263,
+            "represented_sire_groups": 66,
+            "parent_exposure_score_sd": 0.0017866547011887834,
+            "mean_own_early_start_coverage": 0.1594088648158574,
+            "status": "DIAGNOSTIC_ONLY"
+          },
+          "three_exposure_primary": {
+            "exposed_candidate_parents": 104,
+            "exposed_original_positive": 77,
+            "represented_parents": 62,
+            "eligible_child_links": 92,
+            "represented_sire_groups": 40,
+            "parent_exposure_score_sd": 0.001004412111238333,
+            "mean_own_early_start_coverage": 0.26207694530608305,
+            "status": "HOLD_SUPPORT"
+          }
+        }
+      },
+      "male": {
+        "2008": {
+          "candidate_parents": 1945,
+          "original_observed_positive": 13,
+          "original_child_links_all_circuits": 889,
+          "rank_reference_parent_count": 11,
+          "rank_reference_child_links": 628,
+          "chronology_excluded_exposed_links": 0,
+          "one_exposure_diagnostic": {
+            "exposed_candidate_parents": 436,
+            "exposed_original_positive": 8,
+            "represented_parents": 6,
+            "eligible_child_links": 566,
+            "represented_sire_groups": 4,
+            "parent_exposure_score_sd": 0.0018523806615173735,
+            "mean_own_early_start_coverage": 0.1808531746031746,
+            "status": "DIAGNOSTIC_ONLY"
+          },
+          "three_exposure_primary": {
+            "exposed_candidate_parents": 116,
+            "exposed_original_positive": 3,
+            "represented_parents": 2,
+            "eligible_child_links": 274,
+            "represented_sire_groups": 2,
+            "parent_exposure_score_sd": 0.0009536103792431812,
+            "mean_own_early_start_coverage": 0.32291666666666663,
+            "status": "HOLD_SUPPORT"
+          }
+        },
+        "2009": {
+          "candidate_parents": 2028,
+          "original_observed_positive": 15,
+          "original_child_links_all_circuits": 1072,
+          "rank_reference_parent_count": 14,
+          "rank_reference_child_links": 708,
+          "chronology_excluded_exposed_links": 0,
+          "one_exposure_diagnostic": {
+            "exposed_candidate_parents": 473,
+            "exposed_original_positive": 6,
+            "represented_parents": 6,
+            "eligible_child_links": 255,
+            "represented_sire_groups": 6,
+            "parent_exposure_score_sd": 0.001623624608582799,
+            "mean_own_early_start_coverage": 0.1488095238095238,
+            "status": "DIAGNOSTIC_ONLY"
+          },
+          "three_exposure_primary": {
+            "exposed_candidate_parents": 128,
+            "exposed_original_positive": 1,
+            "represented_parents": 1,
+            "eligible_child_links": 2,
+            "represented_sire_groups": 1,
+            "parent_exposure_score_sd": 0,
+            "mean_own_early_start_coverage": 0.2222222222222222,
+            "status": "HOLD_SUPPORT"
+          }
+        },
+        "2010": {
+          "candidate_parents": 1873,
+          "original_observed_positive": 9,
+          "original_child_links_all_circuits": 765,
+          "rank_reference_parent_count": 8,
+          "rank_reference_child_links": 558,
+          "chronology_excluded_exposed_links": 0,
+          "one_exposure_diagnostic": {
+            "exposed_candidate_parents": 478,
+            "exposed_original_positive": 5,
+            "represented_parents": 4,
+            "eligible_child_links": 286,
+            "represented_sire_groups": 4,
+            "parent_exposure_score_sd": 0.001796101683518967,
+            "mean_own_early_start_coverage": 0.10729166666666666,
+            "status": "DIAGNOSTIC_ONLY"
+          },
+          "three_exposure_primary": {
+            "exposed_candidate_parents": 144,
+            "exposed_original_positive": 1,
+            "represented_parents": 1,
+            "eligible_child_links": 11,
+            "represented_sire_groups": 1,
+            "parent_exposure_score_sd": 0,
+            "mean_own_early_start_coverage": 0.2,
+            "status": "HOLD_SUPPORT"
+          }
+        }
+      }
+    },
+    "decisions": {
+      "female": "HOLD_FIXED_INTERGENERATIONAL_SUPPORT",
+      "male": "HOLD_FIXED_INTERGENERATIONAL_SUPPORT"
+    },
+    "limits": [
+      "No new outcome effect, rank mean, or exposure-phenotype association fitted.",
+      "Calendar separation is not verified conception date.",
+      "Direct-parent links and observed racing children are selected, not reproductive census.",
+      "PR169 next-start question remains HOLD; no genetic or reciprocal arms-race inference."
+    ]
+  }
+}
