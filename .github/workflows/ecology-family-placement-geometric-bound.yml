@@ -1,0 +1,20 @@
+name: Family placement geometric bound replay
+on:
+  push:
+    branches: [analysis/family-placement-theory-20261211]
+    paths:
+      - "scripts/ecology_family_placement_geometric_bound.py"
+      - "docs/evidence/family-placement-geometric-bound-20261211.json"
+      - ".github/workflows/ecology-family-placement-geometric-bound.yml"
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/ecology_family_placement_geometric_bound.py
