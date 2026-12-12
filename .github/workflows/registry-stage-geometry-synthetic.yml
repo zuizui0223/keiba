@@ -1,0 +1,24 @@
+name: Private registry geometry synthetic checks
+on:
+  push:
+    branches: [analysis/registry-stage-aggregate-20261213]
+    paths:
+      - "scripts/registry_stage_geometry.py"
+      - ".github/workflows/registry-stage-geometry-synthetic.yml"
+  pull_request:
+    paths:
+      - "scripts/registry_stage_geometry.py"
+      - ".github/workflows/registry-stage-geometry-synthetic.yml"
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/validate_registry_stages.py --self-test
+      - run: python scripts/registry_stage_geometry.py --self-test
