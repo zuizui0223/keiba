@@ -249,7 +249,80 @@ def analyze(raw, expected, prior):
                       "Actual permissions, registered-foal scope and identity require human/provider verification."]}
 
 
+def integration_self_test():
+    # Synthetic linkage only. Construct a receipt from the fixture for testing
+    # the fail-closed adapter, not for independent empirical replay.
+    raw={name:[] for name in reg.SCHEMAS}
+    expected={}
+    prior={"all_candidates":{}}
+    for sex in ("male","female"):
+        a=[]
+        for birth in (2008,2009,2010):
+            expected[(sex,birth)]=[40,20,20]
+            for i in range(40):
+                pid=f"fictional-{sex}-{birth}-{i}"
+                F,R,W=int(i>=10),int(i>=15),int(i>=20)
+                sire,dam=f"s{i//10}",f"d{i%5}"
+                perf=i/39
+                raw["candidates.csv"].append(dict(
+                    parent_id=pid,sex=sex,birth_year=str(birth),sire_group=sire,
+                    dam_group=dam,starts="5",performance=str(perf),archive_W=str(W)))
+                for y in range(birth+6,birth+9):
+                    raw["parent_years.csv"].append(dict(
+                        parent_id=pid,foal_year=str(y),registered_status="yes" if F else "no",
+                        service_status="yes" if F else "no",foal_coverage="complete"))
+                if F:
+                    raw["links.csv"].append(dict(
+                        parent_id=pid,child_id="child-"+pid,child_birth_year=str(birth+6),
+                        registry_present="yes",archive_seen="yes" if W else "no",
+                        official_raced="yes" if R else "no"))
+                a.append(dict(birth=birth,effort="3-5",perf=perf,sire=sire,dam=dam,W=W))
+        base,parts=partitions(a)
+        e=[r["W"] for r in a]
+        p={"candidates":120,"positive":60,"original_child_links":60,"nulls":{}}
+        for name,part in parts.items():
+            got={role:geometry(a,e,base,part,role)[0] for role in ROLES}
+            p["nulls"][name]={
+                "support":support(e,part),
+                "metrics":{r:{"observed":g["G"],"exact_expected":g["expected"]}
+                           for r,g in got.items()},
+                "analytic_group_components":{
+                    r:{"mean_placement":got[r]["B"],
+                       "within_stratum_randomization":got[r]["V"]}
+                    for r in ("sire","dam")}}
+        prior["all_candidates"][sex]=p
+    good=analyze(raw,expected,prior)
+    for q in good["roles"].values():
+        require(q["status"]=="DESCRIPTIVE_FULL_COHORT" and
+                q["official_race_stage"]=="COMPLETE","TOY_FULL_ADAPTER")
+        require([q["stage_counts"][k]["positive"] for k in ("F","R","W")]==[90,75,60],
+                "TOY_STAGE_COUNTS")
+        require(len(q["partitions"])==4 and
+                len(q["partitions"]["rank20"]["combined"]["changes"])==3,
+                "TOY_REPORT_COVERAGE")
+    x=next(l for l in raw["links.csv"] if l["archive_seen"]=="no")
+    original=x["official_raced"]; x["official_raced"]="unknown"
+    q=analyze(raw,expected,prior)["roles"]["male"]
+    require(q["official_race_stage"]=="HOLD_OFFICIAL_FOLLOWUP" and
+            set(q["stage_counts"])=={"F","W"},"TOY_UNKNOWN_R_GATE")
+    x["official_raced"]=original
+    y=raw["parent_years.csv"][0]
+    y["foal_coverage"]="unknown"
+    q=analyze(raw,expected,prior)["roles"]["male"]
+    require(q["status"]=="HOLD_FULL_CANDIDATE_REGISTRY_COVERAGE","TOY_COMPLETE_GATE")
+    y["foal_coverage"]="complete"
+    prior["all_candidates"]["female"]["nulls"]["rank20"]["metrics"]["combined"]["observed"]+=.01
+    try:
+        analyze(raw,expected,prior)
+    except ValueError as exc:
+        require(str(exc)=="HOLD_PR151_G","TOY_EXPECTED_REPLAY_FAILURE")
+    else:
+        raise AssertionError("Tampered receipt was accepted")
+    print("Synthetic full adapter, official-followup, coverage and tampered-receipt gates passed")
+
+
 def self_test():
+    integration_self_test()
     # Exact enumeration with crossed family groups and two strata.
     a=[{"birth":2008,"effort":"3-5","perf":i/7,"sire":str(i//2),"dam":str(i%3)} for i in range(8)]
     base=[list(range(8))]
