@@ -1,4 +1,4 @@
-name: External natural cohort one-pass intake
+name: External natural cohort synthetic QA
 on:
   push:
     branches: [analysis/external-stage-validation-20261213]
@@ -17,10 +17,3 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/audit_external_natural_cohort.py --self-test
-      - run: python scripts/audit_external_natural_cohort.py --output tmp/external-natural-cohort-intake.json
-      - uses: actions/upload-artifact@v4
-        with:
-          name: external-natural-cohort-intake-aggregate
-          path: tmp/external-natural-cohort-intake.json
-          if-no-files-found: error
-          retention-days: 14
