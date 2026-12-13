@@ -25,7 +25,7 @@ def load(name, root):
         req=urllib.request.Request(SOURCE+name,headers={"User-Agent":"Academic reproducibility audit/1.0"})
         with urllib.request.urlopen(req,timeout=30) as f: b=f.read(6*1024*1024)
     require(hashlib.sha1(f"blob {len(b)}\0".encode()+b).hexdigest()==BLOBS[name],"BLOB_"+name)
-    rows=csv.DictReader(io.StringIO(b.decode("utf-8-sig")))
+    rows=csv.DictReader(io.StringIO(b.decode("utf-8-sig"), newline=""))
     require(rows.fieldnames and len(set(rows.fieldnames))==len(rows.fieldnames),"HEADER")
     d=list(rows)
     require(all(None not in x and all(v is not None for v in x.values()) for x in d),"CSV_SHAPE")
@@ -221,7 +221,7 @@ def main():
                        "hatch_subset_exact_clutch_hatch_tertiles":panel(h,True,SEED+2),
                        "hatch_subset_exact_clutch":panel(h,False,SEED+4)}
         out["status"]="RECORDED_NESTING_FEMALE_ANALYSIS"
-    except (ValueError,OSError,KeyError) as e:
+    except (ValueError,OSError,KeyError,csv.Error) as e:
         out["error_type"]=type(e).__name__
         if isinstance(e,ValueError) and str(e).startswith("HOLD_"):out["reason"]=str(e)
         if hasattr(e,"code"):out["http_status"]=e.code
