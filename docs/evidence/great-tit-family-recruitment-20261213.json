@@ -1,0 +1,215 @@
+{
+  "analysis": "Independent recorded nesting-female family placement; no Japanese or genetic causal validation",
+  "source_commit": "bfa67c5613162a36aa97a9edff2175695c7580dc",
+  "protocol_commit": "da2f311c31f7d75834e510462fbec878625ab1fc",
+  "analysis_commit": "35441886d13a080d95f72643b06d73f40cf8a150",
+  "failed_initial_run": 49044278317,
+  "run_id": 49044350787,
+  "job_id": 150857993742,
+  "artifact_id": 16645704189,
+  "artifact_zip_digest": "sha256:7efffb4876d4af4aa3c32cc903406ce0bf6fc9ced7f24a378438c5f62403e383",
+  "metadata_matches_upload_log": true,
+  "artifact_zip_independently_extracted": false,
+  "audit": {
+    "status": "PASS",
+    "max_absolute_identity_error": 4.336808689942018e-19
+  },
+  "result": {
+    "status": "RECORDED_NESTING_FEMALE_ANALYSIS",
+    "source": "https://raw.githubusercontent.com/emilygsimmonds/Evolutionarily_Explicit_IPM/bfa67c5613162a36aa97a9edff2175695c7580dc/",
+    "code_sha256": "3e2a8a6f5544fd5a3b7f7e29145b03d163c8dbdbad1c125ee0ff866e8efe50b0",
+    "inputs": {
+      "descale.csv": {
+        "git_blob": "0c1d5fab8429486480b414768a7cdf75bce94c11",
+        "sha256": "bbb1f7f457defb508d1f7f261c66cfb7a439741e14d0fa22c9d1097b36717717",
+        "rows": 9566
+      },
+      "ped_data.csv": {
+        "git_blob": "075062418080ae0e6d22589579c00275069fd2a3",
+        "sha256": "9cfb387991b646ea40e343148ba7168ce635e5232b8b7d98340af0b636f4bcf4",
+        "rows": 93158
+      }
+    },
+    "candidate_audit": {
+      "unique_female_ids_with_any_record": 6199,
+      "exclude_age": 170,
+      "exclude_incomplete_or_invalid_parent_labels": 2570,
+      "exclude_missing_or_conflicting_pedigree": 233,
+      "exclude_clutch": 21,
+      "accepted": 3205,
+      "accepted_hatch_known": 3205
+    },
+    "panels": {
+      "primary_exact_clutch": {
+        "status": "PANEL",
+        "candidates": 3205,
+        "positive": 774,
+        "eggs": 27640,
+        "recruits": 982,
+        "year_min": 1961,
+        "year_max": 2010,
+        "years": 50,
+        "recorded_label_groups": [
+          2268,
+          2216
+        ],
+        "binary_entry": {
+          "status": "CONDITIONAL_REFERENCE",
+          "G": 0.0017675647381047977,
+          "B": 0.00026349914286646014,
+          "V": 0.001493216303258594,
+          "expected_G": 0.001756715446125054,
+          "G_over_expected": 1.0061758960471798,
+          "residual_square": 0.0014932665910484299,
+          "support": {
+            "strata": 555,
+            "movable_strata": 256,
+            "movable_candidates": 2560,
+            "movable_positives": 716
+          },
+          "draws": 1999,
+          "reference_tail": 0.379,
+          "mc_mean": 0.0017568149040304473,
+          "mc_se": 8.689478375525229e-7,
+          "central95": [
+            0.0016844786892525813,
+            0.0018375384018678054
+          ]
+        },
+        "count_weighted": {
+          "status": "DESCRIPTIVE_EXPECTATION",
+          "G": 0.0021631055720324963,
+          "B": 0.00029195515562369204,
+          "V": 0.001861687708118673,
+          "expected_G": 0.002153642863742365,
+          "G_over_expected": 1.004393814986431,
+          "residual_square": 0.0018711188391205905,
+          "support": {
+            "strata": 555,
+            "movable_strata": 257,
+            "movable_candidates": 2563,
+            "movable_positives": 719
+          }
+        },
+        "stage": {
+          "status": "DESCRIPTIVE_COUNT_WEIGHTED_STAGE",
+          "G_clutch": 0.00001954153856610811,
+          "G_recruits": 0.0021631055720324967,
+          "aligned_cross": -0.000011686232272510724,
+          "change_squared": 0.0021552502657388992,
+          "cosine": 0.06662731617344092
+        }
+      },
+      "hatch_subset_exact_clutch_hatch_tertiles": {
+        "status": "PANEL",
+        "candidates": 3205,
+        "positive": 774,
+        "eggs": 27640,
+        "recruits": 982,
+        "year_min": 1961,
+        "year_max": 2010,
+        "years": 50,
+        "recorded_label_groups": [
+          2268,
+          2216
+        ],
+        "binary_entry": {
+          "status": "DESCRIPTIVE_EXPECTATION",
+          "G": 0.0017675647381047977,
+          "B": 0.0006379979619119255,
+          "V": 0.0011310194650205937,
+          "expected_G": 0.0017690174269325192,
+          "G_over_expected": 0.9991788159881271,
+          "residual_square": 0.001120633722344526,
+          "support": {
+            "strata": 1183,
+            "movable_strata": 370,
+            "movable_candidates": 1745,
+            "movable_positives": 617
+          }
+        },
+        "count_weighted": {
+          "status": "DESCRIPTIVE_EXPECTATION",
+          "G": 0.0021631055720324963,
+          "B": 0.0007771207626287823,
+          "V": 0.0013870444504183455,
+          "expected_G": 0.0021641652130471277,
+          "G_over_expected": 0.9995103696297107,
+          "residual_square": 0.0013620574114770179,
+          "support": {
+            "strata": 1183,
+            "movable_strata": 376,
+            "movable_candidates": 1758,
+            "movable_positives": 630
+          }
+        },
+        "stage": {
+          "status": "DESCRIPTIVE_COUNT_WEIGHTED_STAGE",
+          "G_clutch": 0.00001954153856610811,
+          "G_recruits": 0.0021631055720324967,
+          "aligned_cross": -0.000011686232272510724,
+          "change_squared": 0.0021552502657388992,
+          "cosine": 0.06662731617344092
+        }
+      },
+      "hatch_subset_exact_clutch": {
+        "status": "PANEL",
+        "candidates": 3205,
+        "positive": 774,
+        "eggs": 27640,
+        "recruits": 982,
+        "year_min": 1961,
+        "year_max": 2010,
+        "years": 50,
+        "recorded_label_groups": [
+          2268,
+          2216
+        ],
+        "binary_entry": {
+          "status": "DESCRIPTIVE_EXPECTATION",
+          "G": 0.0017675647381047977,
+          "B": 0.00026349914286646014,
+          "V": 0.001493216303258594,
+          "expected_G": 0.001756715446125054,
+          "G_over_expected": 1.0061758960471798,
+          "residual_square": 0.0014932665910484299,
+          "support": {
+            "strata": 555,
+            "movable_strata": 256,
+            "movable_candidates": 2560,
+            "movable_positives": 716
+          }
+        },
+        "count_weighted": {
+          "status": "DESCRIPTIVE_EXPECTATION",
+          "G": 0.0021631055720324963,
+          "B": 0.00029195515562369204,
+          "V": 0.001861687708118673,
+          "expected_G": 0.002153642863742365,
+          "G_over_expected": 1.004393814986431,
+          "residual_square": 0.0018711188391205905,
+          "support": {
+            "strata": 555,
+            "movable_strata": 257,
+            "movable_candidates": 2563,
+            "movable_positives": 719
+          }
+        },
+        "stage": {
+          "status": "DESCRIPTIVE_COUNT_WEIGHTED_STAGE",
+          "G_clutch": 0.00001954153856610811,
+          "G_recruits": 0.0021631055720324967,
+          "aligned_cross": -0.000011686232272510724,
+          "change_squared": 0.0021552502657388992,
+          "cosine": 0.06662731617344092
+        }
+      }
+    },
+    "limits": [
+      "Independent source but social parent labels, recorded nesting females and local recruitment only.",
+      "First-year single-attempt inclusion is selected; no full adult denominator or actual survival.",
+      "Conditional reference is not causal; related females and habitats can violate exchangeability.",
+      "No individual IDs or family-specific values exported."
+    ]
+  }
+}
