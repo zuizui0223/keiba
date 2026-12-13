@@ -1,0 +1,49 @@
+{
+  "analysis": "Independent natural cohort source intake only; blocked",
+  "run_id": 49043733908,
+  "job_id": 150855975369,
+  "analysis_commit": "5584fcd4f7acd3ec41b65eb6ab63f19e3cb40c9b",
+  "artifact_id": 16645234387,
+  "artifact_zip_digest": "sha256:111f74e6d2e438bb34812cc3c5707259682cb30b18e6aacb972bc493974e09cc",
+  "artifact_metadata_matches_upload_log": true,
+  "artifact_zip_independently_extracted": false,
+  "result": {
+    "status": "EXTERNAL_NATURAL_COHORT_INTAKE",
+    "files": [
+      {
+        "doi": "10.5061/dryad.q83bk3jjw",
+        "file": "README.txt",
+        "url": "https://datadryad.org/downloads/file_stream/1449380",
+        "mode": "one_official_download",
+        "status": "HOLD_INTAKE",
+        "error_type": "HTTPError",
+        "http_status": 403
+      },
+      {
+        "doi": "10.5061/dryad.q83bk3jjw",
+        "file": "LH_data.csv",
+        "url": "https://datadryad.org/downloads/file_stream/1449381",
+        "mode": "one_official_download",
+        "status": "HOLD_INTAKE",
+        "error_type": "HTTPError",
+        "http_status": 403
+      },
+      {
+        "doi": "10.5061/dryad.q83bk3jjw",
+        "file": "Genetic_pedigree.csv",
+        "url": "https://datadryad.org/downloads/file_stream/1449382",
+        "mode": "one_official_download",
+        "status": "HOLD_INTAKE",
+        "error_type": "HTTPError",
+        "http_status": 403
+      }
+    ],
+    "source_files_accepted": 0,
+    "empirical_effects_fitted": 0,
+    "limits": [
+      "No raw records retained or logged.",
+      "Do not infer field definitions, follow-up or candidate completeness from headers."
+    ]
+  },
+  "decision": "Stop automated retries; private local normal-download handoff only."
+}
