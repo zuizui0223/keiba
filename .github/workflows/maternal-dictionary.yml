@@ -1,0 +1,25 @@
+name: Read pedigree dictionary only
+on:
+  push:
+    branches: [analysis/maternal-management-20261218]
+    paths: [".github/workflows/maternal-dictionary.yml"]
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - run: |
+          python - <<'PY'
+          import urllib.request as u, zipfile, io
+          for n in ('DATA_DICTIONARY.md','DATA_INVENTORY.json'):
+              with u.urlopen('https://www.kaggle.com/api/v1/datasets/download/charischerw/jra-pedigree-graph-study-2010-2025/'+n,timeout=40) as f:
+                  b=f.read(4000000)
+              if b.startswith(b'PK'): b=zipfile.ZipFile(io.BytesIO(b)).read(n)
+              t=b.decode()
+              print('DOC',n,len(t),[(k,t.lower().count(k)) for k in ['breeder','owner','farm','生産者','馬主','牧場','horse_id','pedigree']])
+              if n.endswith('.md'):
+                  for line in t.splitlines():
+                      if any(x in line.lower() for x in ['breeder','farm','生産者','牧場']):print('MATCH',line[:250])
+          PY
