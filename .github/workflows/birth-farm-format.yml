@@ -1,0 +1,18 @@
+name: birth-farm-format
+on:
+  push:
+    branches: [analysis/external-birth-farm-20261218]
+    paths: [".github/workflows/birth-farm-format.yml"]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python - <<'PY'
+          import re,urllib.request as u
+          s=u.urlopen(u.Request('https://www.keibalab.jp/db/horse/2009106253/',headers={'User-Agent':'KeibaResearch/1.0'}),timeout=25).read().decode()
+          for m in re.finditer(r'生産者/|ノーザンファーム|ジェンティルドンナ -|ドナブリーニ|生年月日',s):
+           print("AUDIT",s[m.start()-55:m.start()+140].replace('\n',' '))
+          PY
