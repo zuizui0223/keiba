@@ -44,6 +44,28 @@ def extract(s, name, year, dam):
     return 'ok',(int(m[1]),label,norm(m[3]))
 
 
+
+def register():
+    import tempfile,zipfile
+    with tempfile.TemporaryFile() as p:
+        link='https://www.kaggle.com/api/v1/datasets/download/noriyukifurufuru/japan-horse-racing-2010-2025'
+        digest=hashlib.sha256()
+        with urlopen(Request(link,headers={'User-Agent':UA}),timeout=90) as f:
+            while chunk:=f.read(1048576):
+                p.write(chunk)
+                digest.update(chunk)
+                if p.tell()>400000000: raise ValueError("size")
+        print("CHECK archive",digest.hexdigest(),flush=True)
+        with zipfile.ZipFile(p) as z,z.open('keiba_results.csv') as f:
+            r=pd.read_csv(f,usecols=['race_id','horse_id','horse_name'],dtype=str,keep_default_na=False)
+    r=r[r.horse_id.str.fullmatch(r'20(?:08|09|10)\d{6}')].copy()
+    r['year']=r.horse_id.str[:4].astype(int)
+    r=r.loc[(pd.to_numeric(r.race_id.str[:4],errors='coerce')-r.year).between(2,4)]
+    r['name']=r.horse_name.map(norm)
+    r=r[['name','year','horse_id']].drop_duplicates()
+    r=r.loc[~r.duplicated(['name','year'],False)&~r.duplicated('horse_id',False)]
+    return r.set_index(['name','year']).horse_id.to_dict()
+
 def acquire(ids, data):
     rp = RobotFileParser()
     try:
@@ -54,15 +76,18 @@ def acquire(ids, data):
         rp.parse([])
     meta = data.loc[data.horse.isin(ids),['horse','name','dam_name']].drop_duplicates()
     meta = meta.loc[~meta.horse.duplicated(False)].set_index('horse')
+    if all(h in cache for h in ids): return
+    reg = register()
     last = 0
     failures = 0
     for h,year in ids.items():
         if h in cache: continue
         cache[h] = None
-        if h not in meta.index or not re.fullmatch(str(int(year))+r'\d{6}',str(h)):
+        hid = reg.get((norm(meta.at[h,'name']),int(year))) if h in meta.index else None
+        if not hid:
             audit['id_format_or_metadata']+=1
             continue
-        path = '/db/horse/'+str(h)+'/'
+        path = '/db/horse/'+hid+'/'
         if not rp.can_fetch(UA,path): raise RuntimeError('robots')
         time.sleep(max(0,last+max(1,rp.crawl_delay(UA) or 0)-time.monotonic()))
         last = time.monotonic()
