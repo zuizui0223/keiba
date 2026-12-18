@@ -1,0 +1,37 @@
+name: Check Japanese pedigree archive fields
+on:
+  push:
+    branches: [analysis/maternal-management-20261218]
+    paths: [".github/workflows/maternal-pedigree-schema.yml"]
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - run: |
+          python - <<'PY'
+          import json, urllib.request as u, zipfile, tempfile, csv, io
+          for ref in ['noriyukifurufuru/japan-horse-racing-2010-2025','charischerw/jra-pedigree-graph-study-2010-2025','takamotoki/jra-horse-racing-dataset','ayuser/horse-racing-in-japan']:
+              try:
+                  with u.urlopen('https://www.kaggle.com/api/v1/datasets/list/'+ref,timeout=20) as f:
+                      files=json.load(f)['datasetFiles']
+                      print('FILES',ref,[(x['name'],x.get('totalBytes')) for x in files][:25],flush=True)
+                  if ref.startswith(('takamotoki','ayuser')): continue
+                  with tempfile.TemporaryFile() as p:
+                      with u.urlopen('https://www.kaggle.com/api/v1/datasets/download/'+ref,timeout=60) as f:
+                          while chunk:=f.read(1024*1024):
+                              p.write(chunk)
+                              if p.tell()>550000000: raise ValueError()
+                      with zipfile.ZipFile(p) as z:
+                          for n in z.namelist()[:40]:
+                              if n.lower().endswith('.csv'):
+                                  with z.open(n) as f: b=f.readline(16384)
+                                  for enc in ('utf-8-sig','cp932'):
+                                      try: h=b.decode(enc).lower()
+                                      except UnicodeError: continue
+                                      print('FIELDS',n,[x for x in ('owner','breeder','producer','farm','horse_id','生産','牧場','馬主','馬名','血統登録') if x in h])
+                                      break
+              except Exception as e: print('HOLD',ref,type(e).__name__)
+          PY

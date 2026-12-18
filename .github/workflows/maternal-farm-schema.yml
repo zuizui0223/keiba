@@ -1,0 +1,28 @@
+name: Public breeder field discovery
+on:
+  push:
+    branches: [analysis/maternal-management-20261218]
+    paths: [".github/workflows/maternal-farm-schema.yml"]
+permissions:
+  contents: read
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check public dataset metadata and SQLite schema keywords only
+        run: |
+          python - <<'PY'
+          import json, urllib.request as u, urllib.parse as p
+          for q in ('japan horse', 'jra', 'netkeiba'):
+              try:
+                  with u.urlopen('https://www.kaggle.com/api/v1/datasets/list?search='+p.quote(q),timeout=20) as f:
+                      print('CATALOG', [d.get('ref') for d in json.load(f)][:20])
+              except Exception as e: print('CATALOG_HOLD', type(e).__name__)
+          try:
+              url='https://huggingface.co/datasets/KBlueLeaf/jp-racing-horse/resolve/main/all_races_1990-2025.db'
+              with u.urlopen(u.Request(url,headers={'Range':'bytes=0-65535'}), timeout=45) as f:
+                  b=f.read(65536).decode('utf8','ignore').lower()
+                  print('SCHEMA',b.startswith('sqlite format'),[k for k in ('create table','breeder','farm','owner','生産','馬主','牧場') if k in b])
+          except Exception as e: print('SCHEMA_HOLD', type(e).__name__)
+          PY
