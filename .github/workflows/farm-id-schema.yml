@@ -1,0 +1,29 @@
+name: farm-id-schema
+on:
+  push:
+    branches: [analysis/external-birth-farm-20261218]
+    paths: [".github/workflows/farm-id-schema.yml"]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python - <<'PY'
+          import urllib.request as u,zipfile,csv,io,tempfile,collections
+          for ref,n in [('ayuser/horse-racing-in-japan','2010-2021.csv'),('noriyukifurufuru/japan-horse-racing-2010-2025','keiba_results.csv')]:
+           with tempfile.TemporaryFile() as p:
+            with u.urlopen("https://www.kaggle.com/api/v1/datasets/download/"+ref,timeout=90) as f:
+             while b:=f.read(1024*1024):p.write(b)
+            with zipfile.ZipFile(p) as z,z.open(n) as f:
+             rows=csv.DictReader(io.TextIOWrapper(f,encoding='utf-8-sig'))
+             print('AUDIT',rows.fieldnames)
+             c=collections.Counter()
+             for i,r in enumerate(rows):
+              h=r['horse_id']
+              c[(len(h),h.isdigit(),h.startswith(('19','20')),h.endswith('.0'))]+=1
+              if 'ジェンティルドンナ' in r.values():print('CHECK',h=='2009106253',h.startswith('2009'),len(h));break
+              if i>300000:break
+             print('AUDIT',c.most_common(8))
+          PY

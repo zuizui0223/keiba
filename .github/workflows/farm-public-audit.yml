@@ -1,0 +1,34 @@
+name: farm-public-audit
+on:
+  push:
+    branches: [analysis/external-birth-farm-20261218]
+    paths: [".github/workflows/farm-public-audit.yml"]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python - <<'PY'
+          from urllib.request import Request,urlopen
+          from urllib.robotparser import RobotFileParser
+          import re
+          for base,path in [('https://www.keibalab.jp','/db/horse/2009106253/'),('https://db.netkeiba.com','/horse/2009106253/'),('https://www.keiba.jp','/db/horse/2009106253/')]:
+           def get(url):return urlopen(Request(url,headers={'User-Agent':'KeibaResearch/1.0'}),timeout=12).read()
+           try:
+            r=RobotFileParser()
+            try:r.parse(get(base+'/robots.txt').decode().splitlines())
+            except Exception as e:
+             if getattr(e,'code',0)!=404: raise
+             r.parse([])
+            print('AUDIT',base,r.can_fetch('KeibaResearch',path),r.crawl_delay('*'))
+            if not r.can_fetch('KeibaResearch',path): continue
+            b=get(base+path)
+            for enc in ['utf8','euc_jp','cp932']:
+             s=b.decode(enc,'ignore')
+             if '生産者' in s:
+              m=s.index('生産者')
+              print('AUDIT',enc,s[m-20:m+250].replace('\n',' '), 'ジェンティルドンナ' in s)
+           except Exception as e:print('AUDIT',base,str(e)[:80])
+          PY
