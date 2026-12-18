@@ -30,8 +30,7 @@ def extract(s, name, year, dam):
     page = norm(html.unescape(s))
     if norm(name)+'('+str(int(year))+'年' not in page or '牝馬' not in page:
         return 'identity',None
-    if not norm(dam) or '、母'+norm(dam)+')' not in page:
-        return 'mother',None
+    match = bool(norm(dam) and '、母'+norm(dam)+')' in page)
     row = re.search(r'生産者[/／]産地</th>\s*<td[^>]*>(.*?)</td>',s,re.S)
     if not row:
         return 'missing',None
@@ -41,6 +40,7 @@ def extract(s, name, year, dam):
     label = re.sub(r'\(株\)|\(有\)|株式会社|有限会社|・','',norm(html.unescape(m[2])))
     if label in ('','-','不明','なし'):
         return 'no_label',None
+    if not match: return 'mother',None
     return 'ok',(int(m[1]),label,norm(m[3]))
 
 
@@ -55,6 +55,7 @@ def register():
                 p.write(chunk)
                 digest.update(chunk)
                 if p.tell()>400000000: raise ValueError("size")
+        assert digest.hexdigest()=='d520706123c42b92b256c406c8edbb9898150ddfe38457e26a8c579e323cb0c1'
         print("CHECK archive",digest.hexdigest(),flush=True)
         with zipfile.ZipFile(p) as z,z.open('keiba_results.csv') as f:
             r=pd.read_csv(f,usecols=['race_id','horse_id','horse_name'],dtype=str,keep_default_na=False)
@@ -114,7 +115,7 @@ def acquire(ids, data):
             conn.close()
             status = 'network'
         audit[status]+=1
-        failures = 0 if status=='ok' else failures+1
+        failures = 0 if status in ('ok','mother','no_code','no_label') else failures+1
         if failures>=15:
             print("CHECK",dict(audit),flush=True)
             raise RuntimeError('linkage hold')
