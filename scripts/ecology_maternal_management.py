@@ -36,7 +36,12 @@ def contrast(e, pairs, labels, draws=9999):
             z[np.arange(b)[:, None], ix[chosen]] = 1
         sims.extend((z[:, u]*z[:, v]).sum(axis=1))
     s = np.asarray(sims)
-    return dict(cells=len(n), movable_horses=int(movable[codes].sum()),
+    # Pairwise upper envelope with unchanged marginal probabilities.
+    head = np.sort(np.minimum(q[i],q[j])-mu)[::-1]
+    delta = float(obs.sum()-mu.sum())
+    cap = float(head.sum())
+    lower = int(np.searchsorted(head.cumsum(),delta)+1) if 0 < delta <= cap else None
+    return dict(pair_cap=cap, min_linked_pairs=lower, excess=delta, cells=len(n), movable_horses=int(movable[codes].sum()),
                 pairs=len(u), both_movable=int((movable[i]&movable[j]).sum()),
                 variable_pairs=int(variable.sum()), observed=int(obs.sum()),
                 expected=float(mu.sum()), variable_observed=int(obs[variable].sum()),
@@ -108,9 +113,30 @@ def analyze():
                               owner=[owner],owner_quartile=[owner,quart],
                               owner_quartile_starts_birth=[owner,quart,starts,birth]).items():
             ans[key] = contrast(y,pp,labs)
-            if key in ("rank20","owner_quartile"):
+            if key in ("rank20","owner_quartile","owner_quartile_starts_birth"):
                 ans[key+"_different"] = contrast(y,pp[diff],labs)
                 ans[key+"_different_sire_owner"] = contrast(y,pp[other],labs)
+        labels = [owner,quart,starts,birth]
+        codes = pd.factorize(pd.MultiIndex.from_arrays(labels))[0]
+        q = np.bincount(codes,weights=y)/np.bincount(codes)
+        free = (q[codes]>0)&(q[codes]<1)
+        ans["both_free"] = contrast(y,pp[free[u]&free[v]],labels)
+        # Only accept verified, privately supplied focal-horse birth-farm IDs.
+        farmfile = Path("tmp/private/verified_birth_farms.csv")
+        if farmfile.exists():
+            tab = pd.read_csv(farmfile, dtype=str,keep_default_na=False)
+            assert tab.horse.is_unique and tab.horse.str.strip().ne("").all()
+            mapping = tab.set_index("horse").birth_farm_id.str.strip()
+            farm = a.horse[ok].map(mapping)
+            valid = (farm.notna() & ~farm.str.lower().isin(["","0","-","unknown","不明","na","nan"])).to_numpy()
+            sub = (valid.cumsum()-1)[pp[valid[pp].all(axis=1)]]
+            assert len(sub)>0
+            labs = [l[valid] for l in labels]
+            f = farm.to_numpy()[valid]
+            ans["farm_coverage"] = int(valid.sum())
+            ans["matched_owner_only"] = contrast(y[valid],sub,labs)
+            ans["matched_owner_farm"] = contrast(y[valid],sub,labs+[f])
+            ans["different_farms"] = contrast(y[valid],sub[f[sub[:,0]]!=f[sub[:,1]]],labs+[f])
         out[lane] = ans
         print("LANE",lane,json.dumps(ans, allow_nan=False),flush=True)
     print("AUDIT",json.dumps({k:v for k,v in out.items() if k not in ["last","stable"]}))
