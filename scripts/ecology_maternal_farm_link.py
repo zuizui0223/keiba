@@ -67,10 +67,19 @@ def register():
     return r.set_index(['name','year']).horse_id.to_dict()
 
 def acquire(ids, data):
+    if all(h in cache for h in ids): return
+    import http.client
     rp = RobotFileParser()
     try:
-        with urlopen(Request(ROOT+'/robots.txt',headers={'User-Agent':UA}),timeout=25) as r:
-            rp.parse(r.read().decode().splitlines())
+        for attempt in range(4):
+            try:
+                with urlopen(Request(ROOT+'/robots.txt',headers={'User-Agent':UA}),timeout=10) as r:
+                    rp.parse(r.read().decode().splitlines())
+                break
+            except HTTPError: raise
+            except OSError:
+                if attempt==3: raise
+                time.sleep(4)
     except HTTPError as err:
         if err.code!=404: raise
         rp.parse([])
@@ -78,6 +87,7 @@ def acquire(ids, data):
     meta = meta.loc[~meta.horse.duplicated(False)].set_index('horse')
     if all(h in cache for h in ids): return
     reg = register()
+    conn = http.client.HTTPSConnection('www.keibalab.jp',timeout=10)
     last = 0
     failures = 0
     for h,year in ids.items():
@@ -92,19 +102,23 @@ def acquire(ids, data):
         time.sleep(max(0,last+max(1,rp.crawl_delay(UA) or 0)-time.monotonic()))
         last = time.monotonic()
         try:
-            with urlopen(Request(ROOT+path,headers={'User-Agent':UA}),timeout=12) as r:
-                s = r.read(2500000).decode('utf8','replace')
+            conn.request('GET',path,headers={'User-Agent':UA})
+            with conn.getresponse() as r:
+                if r.status in (403,429): raise RuntimeError('access stop')
+                s = r.read().decode('utf8','replace')
             status,cache[h] = extract(s,meta.at[h,'name'],year,meta.at[h,'dam_name'])
         except HTTPError as err:
             if err.code in (403,429): raise RuntimeError('access stop') from None
             status = 'http'+str(err.code)
-        except (OSError,ValueError):
+        except (OSError,ValueError,http.client.HTTPException):
+            conn.close()
             status = 'network'
         audit[status]+=1
         failures = 0 if status=='ok' else failures+1
         if failures>=15:
             print("CHECK",dict(audit),flush=True)
             raise RuntimeError('linkage hold')
+    conn.close()
     print("CHECK",len(ids),dict(audit),flush=True)
 
 
