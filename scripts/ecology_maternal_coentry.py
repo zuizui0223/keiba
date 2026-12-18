@@ -74,6 +74,24 @@ def test():
     assert r['both']['expected'] == 1 and r['represented_dams']['expected'] == 2
 
 
+def exhaustive():
+    from itertools import product
+    rng=np.random.default_rng(77)
+    for k in range(30):
+        d=rng.integers(0,5,9)
+        s=rng.integers(0,3,9)
+        c=[np.arange(4),np.arange(4,9)]
+        e=rng.integers(0,2,9)
+        out=count_stats(e,d,s,c,2)
+        rows=[]
+        for x,y in product(*(combinations(i,int(e[i].sum())) for i in c)):
+            z=x+y
+            pairs=[(i,j) for i,j in combinations(z,2) if d[i]==d[j]]
+            rows.append([len(pairs),sum(s[i]!=s[j] for i,j in pairs),len(set(d[list(z)]))])
+        assert np.allclose(np.mean(rows,axis=0),[out[n]['expected'] for n in ('both','different_sire_both','represented_dams')])
+    print('30 exhaustive checks passed')
+
+
 def run(path):
     import ecology_family_opportunity_comparison as old
     old.horse_panel(path)
@@ -94,5 +112,6 @@ def run(path):
 
 if __name__ == '__main__':
     test()
+    exhaustive()
     if len(sys.argv) > 1:
         run(Path(sys.argv[1]))
