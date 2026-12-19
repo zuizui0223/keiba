@@ -1,0 +1,49 @@
+name: Cross-check external maternal identities
+on:
+  push:
+    branches: [analysis/maternal-dam-crosscheck-20261219]
+    paths:
+      - "scripts/ecology_maternal_dam_crosscheck.py"
+      - ".github/workflows/maternal-dam-crosscheck.yml"
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3
+      - name: Acquire unchanged original horse archive
+        run: |
+          mkdir -p tmp/private
+          chmod 700 tmp/private
+          PYTHONPATH=scripts python - <<'PY'
+          from pathlib import Path
+          from ecology_japan_archive_forward import download
+          download(Path("tmp/private/old.zip"))
+          PY
+      - name: Inspect verified archive headers only
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import zipfile, csv, io
+          from pathlib import Path
+          from ecology_japan_selection_speed_stability import download_new,ZIP,sha,MEMBER
+          def header(p,m):
+              with zipfile.ZipFile(p) as z,z.open(m) as f:
+                  print('HEADER', next(csv.reader(io.TextIOWrapper(f,encoding='utf-8-sig'))),flush=True)
+          header('tmp/private/old.zip','2010-2021.csv')
+          p=Path('tmp/private/new.zip')
+          download_new(p)
+          assert sha(p)==ZIP
+          header(p,MEMBER)
+          PY
+      - run: python scripts/ecology_maternal_dam_crosscheck.py
+      - if: always()
+        run: rm -rf tmp/private
