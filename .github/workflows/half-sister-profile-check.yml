@@ -1,0 +1,35 @@
+name: Check alternate public race profile fields
+on:
+  push:
+    branches: [analysis/half-sister-contrast-20261219]
+    paths: ['.github/workflows/half-sister-profile-check.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python - <<'PY'
+          from urllib.request import Request,urlopen
+          from urllib.robotparser import RobotFileParser
+          import re
+          for host,path in [('sports.yahoo.co.jp','/keiba/directory/horse/2009106253'),('keiba.jp','/db/horse/2009106253/'),('umanity.jp','/racedata/db/horse_top.php?code=2009106253')]:
+           def get(p):return urlopen(Request('https://'+host+p,headers={'User-Agent':'KeibaResearch/1.0'}),timeout=12).read()
+           try:
+            r=RobotFileParser()
+            try:r.parse(get('/robots.txt').decode().splitlines())
+            except Exception as e:
+             if getattr(e,'code',0)!=404:raise
+             r.parse([])
+            print('PROBE',host,r.can_fetch('KeibaResearch',path),r.crawl_delay('*'))
+            if not r.can_fetch('KeibaResearch',path):continue
+            b=get(path)
+            for enc in ['utf8','euc_jp','cp932']:
+             s=re.sub(r'\s+',' ',b.decode(enc,'ignore'))
+             if '生産者' in s:
+              for m in re.finditer('生産者|ノーザンファーム|ドナブリーニ|生年月日|<title>',s):
+               print("PROBE",host,enc,s[m.start()-50:m.start()+170])
+              break
+           except Exception as e:print('PROBE',host,str(e)[:100])
+          PY
