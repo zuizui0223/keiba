@@ -1,4 +1,4 @@
-name: External pre-birth history: owner-conditioned fast diagnostic
+name: External pre-birth history owner-conditioned fast diagnostic
 on:
   push:
     branches: [analysis/half-sister-registration-history-20261228]
