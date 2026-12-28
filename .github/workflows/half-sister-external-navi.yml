@@ -1,10 +1,10 @@
 name: External pre-birth maternal graded-race history
 on:
   push:
-    branches: [analysis/analysis/half-sister-registration-history-20261228]
+    branches: [analysis/half-sister-registration-history-20261228]
     paths:
       - "scripts/ecology_half_sister_external_navi.py"
-      - "scripts/ecology_half_sister_history.py"
+      - "scripts/ecology_half_sister_external_history.py"
       - ".github/workflows/half-sister-external-navi.yml"
 permissions:
   contents: read
