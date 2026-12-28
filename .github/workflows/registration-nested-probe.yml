@@ -1,0 +1,19 @@
+name: Historical horse and pedigree nested field audit
+on:
+  push:
+    branches: [analysis/half-sister-registration-history-20261228]
+    paths:
+      - scripts/ecology_registration_nested_probe.py
+      - .github/workflows/registration-nested-probe.yml
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/ecology_registration_nested_probe.py

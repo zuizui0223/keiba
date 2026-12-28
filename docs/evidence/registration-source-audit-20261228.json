@@ -1,0 +1,47 @@
+{
+  "source_runs": [
+    52209754169,
+    52209929027
+  ],
+  "status": "schema_verified_not_a_birth_census",
+  "retrieved_utc": "2026-12-28",
+  "aggregate_logs": [
+    [
+      "2026-12-28T02:29:06.8970468Z HF_META {\"sha\": \"7bad21b3be3eba550f262abcf4e682a94cb85d4d\", \"license\": \"apache-2.0\", \"files\": [\".gitattributes\", \"README.md\", \"all_races_1990-2025.db\", \"all_races_2005-2024.db\", \"db.py\"]}",
+      "2026-12-28T02:29:07.3743848Z HF_FILES [{\"path\": \".gitattributes\", \"size\": 2579, \"sha256\": null}, {\"path\": \"README.md\", \"size\": 31, \"sha256\": null}, {\"path\": \"all_races_1990-2025.db\", \"size\": 1036701696, \"sha256\": \"7c6717f6f081f957721396d1e0e7296b4be3eeaa2fe1a657b41a4b5358474be9\"}, {\"path\": \"all_races_2005-2024.db\", \"size\": 717680640, \"sha256\": \"7828af205838d148f6bca70870d4ab152ea6b54430093dcf3159d23583252eab\"}, {\"path\": \"db.py\", \"size\": 3906, \"sha256\": null}]",
+      "2026-12-28T02:29:10.6836263Z SCHEMA {\"sha256\": \"7c6717f6f081f957721396d1e0e7296b4be3eeaa2fe1a657b41a4b5358474be9\", \"bytes\": 1036701696, \"tables\": {\"horse\": {\"columns\": [\"id\", \"hid\", \"born\", \"name\", \"info\", \"races\"], \"rows\": 236232}, \"race\": {\"columns\": [\"id\", \"rid\", \"place_id\", \"date\", \"name\", \"course\", \"course_sit\", \"weather\", \"distance\", \"horses\"], \"rows\": 450648}}}",
+      "2026-12-28T02:29:12.6822427Z SCHEMA {\"sha256\": \"7828af205838d148f6bca70870d4ab152ea6b54430093dcf3159d23583252eab\", \"bytes\": 717680640, \"tables\": {\"horse\": {\"columns\": [\"id\", \"hid\", \"born\", \"name\", \"info\", \"races\"], \"rows\": 145736}, \"race\": {\"columns\": [\"id\", \"rid\", \"place_id\", \"date\", \"name\", \"course\", \"course_sit\", \"weather\", \"distance\", \"horses\"], \"rows\": 320619}}}",
+      "2026-12-28T02:29:13.2297369Z ZENODO_META {\"doi\": \"10.5281/zenodo.24487902\", \"license\": {\"id\": \"cc-by-4.0\"}, \"files\": [{\"key\": \"ImArthz/AEDS2_jra_analysis-v1.0.23.zip\", \"size\": 33831131, \"checksum\": \"md5:ebe5a7c26a4851e62c563a9851c8cf1e\"}]}"
+    ],
+    [
+      "2026-12-28T02:30:29.7746439Z NESTED_INFO [[\"missing_or_invalid\", 236232]]",
+      "2026-12-28T02:30:29.7747590Z NESTED_RACES [[\"[\\\"list\\\", 16, \\\"int\\\"]\", 127015], [\"[\\\"list\\\", 17, \\\"str\\\"]\", 86987], [\"empty\", 22226], [\"missing_or_invalid\", 4]]",
+      "2026-12-28T02:30:29.7750846Z BIRTHS [[\"1981\", 1], [\"1982\", 5], [\"1983\", 61], [\"1984\", 235], [\"1985\", 715], [\"1986\", 1473], [\"1987\", 3410], [\"1988\", 4298], [\"1989\", 4877], [\"1990\", 5331], [\"1991\", 5604], [\"1992\", 5981], [\"1993\", 6330], [\"1994\", 6985], [\"1995\", 7942], [\"1996\", 8197], [\"1997\", 8063], [\"1998\", 7866], [\"1999\", 7676], [\"2000\", 7449], [\"2001\", 7416], [\"2002\", 7150], [\"2003\", 6996], [\"2004\", 6779], [\"2005\", 6658], [\"2006\", 6482], [\"2007\", 6524], [\"2008\", 6429], [\"2009\", 6472], [\"2010\", 6290], [\"2011\", 6272], [\"2012\", 6063], [\"2013\", 6121], [\"2014\", 6182], [\"2015\", 6141], [\"2016\", 6267], [\"2017\", 6452], [\"2018\", 6571], [\"2019\", 6623], [\"2020\", 6809], [\"2021\", 6932], [\"2022\", 6100]]",
+      "2026-12-28T02:30:29.9417945Z RACE_YEARS ('1990/01/05', '2025/03/27')",
+      "2026-12-28T02:30:55.3405168Z ZENODO_HEADER ImArthz-AEDS2_jra_analysis-0cc1003/data/csv/horses.csv [\"horse_id\", \"name\", \"sex\", \"birth_year\", \"birth_date\", \"color\", \"breeder\", \"owner\", \"total_earnings\", \"total_starts\", \"total_wins\", \"profile_scraped\"]",
+      "2026-12-28T02:30:55.3406435Z ZENODO_HEADER ImArthz-AEDS2_jra_analysis-0cc1003/data/csv/pedigree.csv [\"horse_id\", \"horse_name\", \"sire_id\", \"sire_name\", \"dam_id\", \"dam_name\", \"grandsire_id\", \"grandsire_name\", \"dam_sire_id\", \"dam_sire_name\"]",
+      "2026-12-28T02:30:55.3407580Z ZENODO_HEADER ImArthz-AEDS2_jra_analysis-0cc1003/data/csv/pedigree_tree.csv [\"horse_id\", \"horse_name\", \"ancestor_id\", \"ancestor_name\", \"generation\", \"line\"]",
+      "2026-12-28T02:30:55.3409072Z ZENODO_HEADER ImArthz-AEDS2_jra_analysis-0cc1003/data/csv/race_entries.csv [\"race_id\", \"horse_name\", \"horse_id\", \"position\", \"finish_time\", \"jockey\", \"trainer\", \"weight\", \"odds\", \"horse_weight\", \"age\", \"sex\", \"passing_positions\", \"margin\"]",
+      "2026-12-28T02:30:55.3410363Z ZENODO_HEADER ImArthz-AEDS2_jra_analysis-0cc1003/data/csv/races.csv [\"race_id\", \"year\", \"date\", \"race_name\", \"track\", \"grade\", \"grade_weight\", \"surface\", \"distance\", \"going\", \"weather\", \"num_runners\", \"url\"]"
+    ]
+  ],
+  "official_reference": "https://www.bajikyo.or.jp/pdf/25_umakankei.pdf#page=9",
+  "domestic_mated_domestic_born_thoroughbred_type": [
+    {
+      "year": 2008,
+      "live_births": 7274,
+      "pedigree_registered": 6949
+    },
+    {
+      "year": 2009,
+      "live_births": 7388,
+      "pedigree_registered": 7141
+    },
+    {
+      "year": 2010,
+      "live_births": 7033,
+      "pedigree_registered": 6821
+    }
+  ],
+  "scope": "national totals for domestic matings and domestic births only; excludes carry-in/foreign imports; no individual farm inference"
+}
