@@ -1,0 +1,21 @@
+name: Inspect Sports Navi profile fields
+on:
+  push:
+    branches: [analysis/half-sister-common-anchor-20261228]
+    paths: ['.github/workflows/common-anchor-navi-format.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python - <<'PY'
+          import re,urllib.request
+          p='https://sports.yahoo.co.jp/keiba/directory/horse/2009106253'
+          with urllib.request.urlopen(urllib.request.Request(p,headers={'User-Agent':'KeibaResearch/1.0'}),timeout=20) as r:
+              s=re.sub(r'\s+',' ',r.read().decode())
+          for m in re.finditer(r'<title>|生年月日|生産者|産地|gen1st--sire|gen1st--dam|牝馬|牝',s):
+              if m.group()=='牝' and 'profile' not in s[m.start()-150:m.start()]:continue
+              print("CHECK",s[m.start()-75:m.start()+220])
+          PY

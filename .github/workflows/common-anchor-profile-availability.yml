@@ -1,0 +1,21 @@
+name: Check availability of public profile sources
+on:
+  push:
+    branches: [analysis/half-sister-common-anchor-20261228]
+    paths: ['.github/workflows/common-anchor-profile-availability.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python - <<'PY'
+          import urllib.request
+          for host in ('https://keiba.jp','https://www.keibalab.jp','https://sports.yahoo.co.jp'):
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(host+'/robots.txt',headers={'User-Agent':'KeibaResearch/1.0'}),timeout=12) as r:
+                      print('CHECK',host,r.status,len(r.read()),flush=True)
+              except Exception as e:
+                  print('CHECK',host,type(e).__name__,str(e)[:120],flush=True)
+          PY
