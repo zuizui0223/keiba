@@ -1,0 +1,24 @@
+name: Half-sister sequential stage risk sets
+on:
+  push:
+    branches:
+      - analysis/half-sister-stage-risksets-20261228
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  stage-risksets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy pandas scipy
+      - name: Synthetic mechanics and published JAIRS benchmark
+        run: python scripts/ecology_half_sister_stage_risksets.py --self-test
+      - name: Explicit missing-data gate
+        run: |
+          if python scripts/ecology_half_sister_stage_risksets.py > gate.txt 2>&1; then exit 1; fi
+          grep HOLD_AUTHORIZED_CENSUS_REQUIRED gate.txt
+          echo 'Empirical stage analysis HOLD: authorized individual data not provided.'
