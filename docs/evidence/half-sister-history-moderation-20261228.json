@@ -1,0 +1,30 @@
+{
+  "run_id": 52206358688,
+  "job_id": 161439659247,
+  "analysis_commit": "9fc21d9ada6a63cbe13994ee64542899f8e0453d",
+  "status": "success",
+  "history_dams_by_cutoff": {
+    "2010": 0,
+    "2011": 6029,
+    "2012": 6121,
+    "2014": 6139
+  },
+  "lanes": {
+    "last_main": {
+      "path": "docs/evidence/half-sister-history-moderation-last-main-20261228.json",
+      "commit": "371ffe21b83547735a6ad35e62678f430959fdf7"
+    },
+    "last_fine": {
+      "path": "docs/evidence/half-sister-history-moderation-last-fine-20261228.json",
+      "commit": "76982c428c7a48b587306d10097a8f4db22ad1ac"
+    },
+    "stable_main": {
+      "path": "docs/evidence/half-sister-history-moderation-stable-main-20261228.json",
+      "commit": "c235b53a9eac81a79585413e9226dd990c290614"
+    },
+    "stable_fine": {
+      "path": "docs/evidence/half-sister-history-moderation-stable-fine-20261228.json",
+      "commit": "94f54a0ebf53e49dd69db15264015a26acaf84df"
+    }
+  }
+}
