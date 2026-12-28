@@ -17,6 +17,7 @@ def load_bundle(root):
     start,end=meta["live_birth_coverage"]
     require(start<=1990 and end>=2018 and meta.get("live_birth_census_complete") is True,"BIRTH_COVERAGE")
     require(meta.get("breeder_year_census_complete") is True,"BREEDER_DENOMINATOR")
+    require(meta.get("race_history_complete_through",0)>=2009,"PRIOR_RACE_COVERAGE")
     f=pd.read_csv(root/"live_foals.csv",dtype={"foal_id":str,"dam_id":str,"sire_id":str,"breeder_id":str},keep_default_na=False)
     b=pd.read_csv(root/"breeder_year.csv",dtype={"breeder_id":str},keep_default_na=False)
     c=pd.read_csv(root/"crosswalk.csv",dtype=str,keep_default_na=False)
@@ -97,11 +98,64 @@ def matched_stage(p):
     else:out["service_gap"]=None
     return out
 
+def adjusted_stages(p,draws=9999):
+    """Owner-fixed marginal stage contrasts on common anchors, not causal mediation."""
+    from scipy.optimize import minimize
+    from ecology_half_sister_history_navi import kernel,sample
+    p=p.reset_index(drop=True)
+    a=[];b=[];c=[];same=[]
+    for i,t in p.iterrows():
+        pool=p.loc[p.owner.ne(t.owner)&p.birth.ne(t.birth)]
+        m=pool.loc[pool.dam_id.eq(t.dam_id)&pool.sire_id.ne(t.sire_id)]
+        n=pool.loc[pool.sire_id.eq(t.sire_id)&pool.dam_id.ne(t.dam_id)]
+        def score(j,k):
+            return abs(p.perf.iloc[j]-p.perf.iloc[k])/.1+abs(np.log(p.starts.iloc[j]/p.starts.iloc[k]))+abs(p.birth.iloc[j]-p.birth.iloc[k])
+        for k in (False,True):
+            mm=m.loc[m.breeder_id.eq(t.breeder_id)] if k else m
+            nn=n.loc[n.breeder_id.eq(t.breeder_id)] if k else n
+            if len(mm) and len(nn):
+                _,j,l=min((score(j,l),j,l) for j in mm.index for l in nn.index)
+                a.append(i);b.append(j);c.append(l);same.append(k)
+    if not a:return {"status":"HOLD_NO_TRIPLES"}
+    a,b,c,same=map(np.asarray,(a,b,c,same))
+    historical=p.prior_raced_fraction.fillna(0).to_numpy()
+    cols=[p.perf,np.log(p.starts),p.birth==2009,p.birth==2010,p.log_actual_scale,p.log_prior_live,p.prior_live.gt(0),historical]
+    X=np.column_stack(cols).astype(float)
+    X=X[:,X.std(0)>1e-10];X=(X-X.mean(0))/X.std(0)
+    # Ridge only stabilizes nuisance coefficients; fixed owner-total reference stays exact.
+    out={}
+    stages={"live":p.live_6_8,"racing":p.y}
+    if p.served_5_7.notna().all():stages["service"]=p.served_5_7
+    for stage,vals in stages.items():
+        y=vals.to_numpy(int)
+        groups=[(ix,int(y[ix].sum())) for ix in p.groupby("owner").indices.values() if 0<y[ix].sum()<len(ix)]
+        if not groups:
+            out[stage]={"status":"HOLD_NO_MOVABLE_OWNER"};continue
+        def obj(beta):
+            eta=X@beta;loss=.0005*(beta@beta);r=np.zeros(len(y))
+            for ix,m in groups:
+                f,q,_=kernel(eta[ix],m);loss+=f-y[ix]@eta[ix];r[ix]=q-y[ix]
+            return loss,X.T@r+.001*beta
+        opt=minimize(obj,np.zeros(X.shape[1]),jac=True,method="BFGS",options={"gtol":1e-5})
+        require(float(np.max(abs(opt.jac)))<.001,"STAGE_FIT")
+        q=y.astype(float);z=np.tile(y.astype(np.int8),(draws,1));rng=np.random.default_rng(184019);free=np.zeros(len(y),bool)
+        for ix,m in groups:
+            _,q[ix],pr=kernel(X[ix]@opt.x,m);z[:,ix]=sample(pr,rng,draws);free[ix]=True
+            require(np.all(z[:,ix].sum(1)==m),"OWNER_TOTAL")
+        r=(y[a]-q[a])*((y[b]-q[b])-(y[c]-q[c]))
+        ref=(z[:,a]-q[a])*((z[:,b]-q[b])-(z[:,c]-q[c]))
+        def run(mask):
+            if mask.sum()<20:return {"n":int(mask.sum()),"status":"HOLD_SUPPORT"}
+            obs=r[mask].mean();sim=ref[:,mask].mean(1)
+            return dict(n=int(mask.sum()),gap=float(obs),null95=np.quantile(sim,[.025,.975]).tolist(),tail=float((1+(np.abs(sim-sim.mean())>=abs(obs-sim.mean())-1e-12).sum())/(draws+1)))
+        out[stage]={"all_unrestricted":run(~same),"same_breeder":run(same),"movable_unrestricted":run(~same&free[a]&free[b]&free[c]),"movable_same_breeder":run(same&free[a]&free[b]&free[c])}
+    return out
+
 def selftest():
     from tempfile import TemporaryDirectory
     with TemporaryDirectory() as d:
         d=Path(d)
-        (d/"manifest.json").write_text(json.dumps(dict(permission_confirmed=True,source_reference="SYNTHETIC",live_birth_census_complete=True,breeder_year_census_complete=True,live_birth_coverage=[1990,2018],service_census_complete=True,service_coverage=[2013,2017])))
+        (d/"manifest.json").write_text(json.dumps(dict(permission_confirmed=True,source_reference="SYNTHETIC",live_birth_census_complete=True,breeder_year_census_complete=True,live_birth_coverage=[1990,2018],race_history_complete_through=2009,service_census_complete=True,service_coverage=[2013,2017])))
         f=pd.DataFrame([
         ("A","D","S1","B",2008,2010),("B","D","S2","B",2009,2011),("C","E","S1","B",2010,2012),
         ("old","D","S3","B",1998,2000),("future","D","S4","B",2007,2009),
@@ -128,5 +182,5 @@ if __name__=="__main__":
     if args.self_test:selftest()
     elif args.bundle and args.panel:
         panel=pd.read_csv(args.panel,dtype={"source_id":str,"dam_id":str,"sire_id":str,"owner":str})
-        p=features(panel,load_bundle(args.bundle));print("AUTHORIZED_STAGE_DESCRIPTIVE",json.dumps(matched_stage(p),allow_nan=False))
+        p=features(panel,load_bundle(args.bundle));print("AUTHORIZED_STAGE_DESCRIPTIVE",json.dumps(matched_stage(p),allow_nan=False));print("AUTHORIZED_STAGE_ADJUSTED",json.dumps(adjusted_stages(p),allow_nan=False))
     else:raise SystemExit("HOLD_AUTHORIZED_CENSUS_REQUIRED")
