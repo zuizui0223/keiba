@@ -348,9 +348,10 @@ def check():
 def fit(y, owner, pairs, different, perf, starts, year, cuts, lane, model, ids, mothers, data, sires, history):
     x = np.column_stack([perf, np.log(starts), year==2009, year==2010]+
                         [np.maximum(perf-k,0) for k in np.quantile(perf,cuts)])
-    if model.endswith("_external"):
+    if model.endswith("_linkage") or model.endswith("_external"):
         known,count,score=arrays(mothers,history["external"])
-        x=np.column_stack([x,known,np.log1p(count),score])
+        x=np.column_stack([x,known])
+        if model.endswith("_external"):x=np.column_stack([x,np.log1p(count),score])
     x=x[:,x.std(axis=0)>1e-10]
     x = (x-x.mean(axis=0))/x.std(axis=0)
     groups = [(ix,int(y[ix].sum())) for ix in pd.Series(owner).groupby(owner).indices.values()
@@ -466,7 +467,7 @@ def analyze():
         diff = owner[u]!=owner[v]
         other = diff & (sire[ok][u]!=sire[ok][v])
         assert len(pp)==(953 if lane=="last" else 884)
-        for model,cuts in [('main',[.25,.5,.75]),('main_external',[.25,.5,.75])]:
+        for model,cuts in [('main',[.25,.5,.75]),('main_linkage',[.25,.5,.75]),('main_external',[.25,.5,.75])]:
             ans = fit(e[ok].astype(int),owner,pp,other,a.perf.to_numpy(float)[ok],
                       a.n.to_numpy(float)[ok],a.birth.to_numpy()[ok],cuts,lane,model,a.loc[ok].set_index("horse").birth,dam[ok],data,sire[ok],history)
             print("FIT",lane,model,json.dumps(ans,allow_nan=False),flush=True)
