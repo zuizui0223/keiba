@@ -171,6 +171,13 @@ def selftest():
         assert q.loc[0,"prior_live"]==2 and q.loc[0,"prior_raced"]==1
         assert q.loc[1,"live_6_8"] and q.loc[1,"y"]==0
         assert matched_stage(q)["n"]==1
+        rep=[]
+        for k in range(24):
+            z=q.copy();z["dam_id"]=z.dam_id+str(k);z["sire_id"]=z.sire_id+str(k)
+            z["live_6_8"]=[True,k%2==0,k%3==0];z["y"]=[k%2==0,k%4==0,k%6==0];z["served_5_7"]=[True,k%3!=0,k%2==0]
+            rep.append(z)
+        adj=adjusted_stages(pd.concat(rep,ignore_index=True),draws=199)
+        assert adj["racing"]["all_unrestricted"]["n"]==24 and adj["racing"]["same_breeder"]["n"]==24
         f.iloc[:-1].to_csv(d/"live_foals.csv",index=False)
         try:load_bundle(d)
         except ValueError as ex:assert "PARITY" in str(ex)
